@@ -97,6 +97,61 @@ Language gap in macro-F1: EN 0.75, FR 0.72, **ES 0.62**.
 Early attention-gap finding (30 days): BBC, Guardian and NYT give **38%** of their country-tagged world news to Ukraine and Russia
 and **0%** to Sudan, DR Congo, Somalia, Syria and Lebanon. See [reports/eda_summary.md](reports/eda_summary.md).
 
+## Assignment 3 — what changed after the Assignment 2 feedback
+
+Full write-ups: [persona tests](docs/persona_tests.md) · [NGO interview guide](docs/ngo_interview_guide.md) ·
+[error and bias log](docs/error_bias_log.md). Numbers: [reports/colab_finetune_gpu.json](reports/colab_finetune_gpu.json),
+[reports/sensitivity.json](reports/sensitivity.json), [reports/framing.json](reports/framing.json), [reports/personas.json](reports/personas.json).
+
+| feedback | what we did |
+|---|---|
+| Fine-tune the transformer on a GPU with the full data | Colab T4, all 89,560 training excerpts: **XLM-RoBERTa micro-F1 0.821 / macro-F1 0.779**, now our best model (+4 points over TF-IDF). Rows 8–9 below. |
+| Try XLM-RoBERTa as one model instead of the language router | It **beats the router in all three languages** (EN 0.817 / TR 0.760 / AR 0.742 vs 0.792 / 0.695 / 0.704). See *Turkish and Arabic*. |
+| Sensitivity analysis of the weights (must) | Done for both rankings, below. |
+| (our plan) Arabic news sources | Al Jazeera Arabic and Al-Araby Al-Jadeed added, with an Arabic place-name list that handles attached prefixes (*للسودان* → Sudan, *جنوب السودان* → South Sudan). On a live test 76 of 187 Al-Araby headlines were tagged with a country. |
+| NGO interview if possible, plus persona tests | Four persona tests done (they found five real problems). Interview guide written; interviews are run by the team. |
+
+### Sensitivity of the rankings
+
+Code: [src/sensitivity.py](src/sensitivity.py). We changed every choice we made and compared the new ranking with the default
+(Spearman ρ of the whole ranking, and how many of the top 10 stay in the top 10).
+
+| what we changed | ρ (median / worst) | top 10 kept (median / worst) |
+|---|---|---|
+| Priority: all 7 weights × random 0.5–1.5, 2,000 draws | 0.986 / 0.866 | 10 / 7 |
+| Priority: one weight at a time set to 0, ½ or ×2 (worst: sector weight = 0) | — / 0.868 | — / 7 (aid weight = 0) |
+| Silence: the three need-recipe weights × random 0.5–1.5 | 1.000 / 0.997 | 10 / 9 |
+| Silence: leave out one Western outlet (14 outlets) | — / 0.986 | — / 9 |
+| Silence: only the first or the last 15 days | 0.961 and 0.979 | 9 and 9 |
+
+**Reading.** The top 6 of the priority ranking (Palestine, Sudan, Yemen, DR Congo, Somalia, Nigeria) stay in the top 10 in every
+draw; ranks 9–10 are fragile (Syria stays in 86% of draws, South Sudan in 78%). So the tool should be read as "these are the
+top crises", not "this is crisis #9". Silence depends far less on our weights than on the data; Timor-Leste (#10) is the only
+unstable entry (63%).
+
+![sensitivity](reports/figures/sensitivity_ranks.png)
+
+### Framing: how do headlines report deaths?
+
+Our core question since Assignment 1 is whether some victims are made invisible. Assignment 2 measured *how much* is reported;
+this measures *how*. For every headline about deaths in Palestine, Ukraine or Sudan we ask: is the killer named ("Israeli
+strike kills 4", "Russian attack kills 14"), is the verb "killed" with nobody named ("drone strike kills 36"), or is there no
+killing verb at all ("100 dead", "died")? Rules in English and Turkish ([src/framing.py](src/framing.py)), applied to 41 RSS
+headlines and 792 GDELT headlines (URL slugs) from the same 30 days. **Validation:** the rules agree with 100 hand-labelled
+headlines in 93% of cases ([reports/framing_validation.csv](reports/framing_validation.csv)); slug and full headline agree in 78%.
+
+![framing](reports/figures/framing.png)
+
+* **Sudan's dead have no killer.** Only **15%** of Sudan death headlines name who killed (95% CI 10–22%), against 70% for
+  Palestine and 66% for Ukraine. This holds for Western (2 of 8), Arab (4 of 20) and other outlets alike. Sudan is the most
+  *silent* crisis in our ranking, and when it is reported, responsibility is missing. Small samples per outlet group, but
+  the gap is large.
+* **Western vs other media on Palestine: no clear gap in headlines.** Western outlets name the killer in 64% of Palestine death
+  headlines (n=28), Arab outlets in 74%, Turkish in 87%; the intervals overlap. Western outlets also name Russia less often for
+  Ukraine (53%, n=74). So in headlines we do **not** find the "Ukrainians are killed, Palestinians die" pattern; it may exist in
+  article text, which we did not analyse.
+* **Not measured:** whether victims are named and who is quoted. These need full article text, not headlines.
+
 ## Assignment 2 — what changed and what we tried
 
 **Report (PDF):** [docs/gundogar_bilgen_assignment2.pdf](docs/gundogar_bilgen_assignment2.pdf) · **Video (2:38):** [Google Drive](https://drive.google.com/file/d/1lPLXOffwEZDrbJRBoWqMd4cP7gibOF5S/view?usp=sharing) · Full numbers: [reports/model_comparison.json](reports/model_comparison.json),
@@ -286,7 +341,7 @@ For a daily refresh run `python update.py`; add `--full` once a week.
 * **Western-attention metric.** Since Assignment 2 it comes from GDELT (24 Western outlets, 30 days). The list of "Western" outlets is our choice and is listed in `src/sources/gdelt.py`; the coverage ratio is an indicator, not a verdict.
 * **Geocoder bias.** GDELT places most Gaza stories in Israel. We re-attribute stories by the place named in the URL, with the same rule for every country.
 * **Gazetteer tagging.** Demonyms are used only when no place is named, so reports are attributed to the place where people are affected. A known limitation: "Afghan returnees from Pakistan" is tagged as Pakistan only.
-* **Language bias.** The classifier is weaker on Spanish (macro-F1 0.62). Turkish and Arabic go to a multilingual model (micro-F1 ≈ 0.70, measured on machine translations). No Arabic-language news source is collected yet; that is planned for Assignment 3. We report per-language F1.
+* **Language bias.** The classifier is weaker on Spanish (macro-F1 0.62). Turkish and Arabic go to a multilingual model (micro-F1 ≈ 0.70, measured on machine translations). Two Arabic-language outlets (Al Jazeera Arabic, Al-Araby Al-Jadeed) were added in Assignment 3 with an Arabic gazetteer; they enter the data from the next update, so the 30-day analyses in this README do not include them yet. We report per-language F1.
 * **Self-training drift.** Pseudo-labels are capped and require high confidence; an F1 guard applies; human corrections win.
 * **Hallucination.** The LLM is fact-restricted and its output validated; a human must approve every campaign.
 * **NGO country policy.** The profile has an *excluded countries* setting (default: Israel, the project team's choice). Excluded countries are shown grey with the label "out of scope by NGO policy". The underlying data is not altered, so the choice stays transparent.
@@ -310,6 +365,10 @@ src/campaign.py        LLM campaign + project writer (OpenCode CLI or API), vali
 src/compare_models.py  Assignment 2: 7-model comparison → reports/model_comparison.json
 src/multilingual_eval.py  Assignment 2: EN/TR/AR test set + evaluation
 src/attention_analysis.py Assignment 2: GDELT media attention vs need vs OCHA FTS funding
+src/sensitivity.py     Assignment 3: sensitivity of both rankings to our weights and data choices
+src/framing.py         Assignment 3: how headlines report deaths (killer named / not named / no killing verb)
+src/personas.py        Assignment 3: persona (scenario) tests of the ranking
+notebooks/02_colab_finetune_gpu.ipynb  Assignment 3: XLM-RoBERTa / DistilBERT fine-tuning on a Colab GPU
 src/regions.py         province profiles (violence, climate, elevation, news)
 src/catalog.py         crop–climate table + sustainable project catalogue + matching
 src/build_dashboard.py → web/data/dashboard.json
@@ -317,5 +376,5 @@ src/eda.py             figures + reports/eda_summary.md
 web/                   MapLibre GL map UI
 data/llm_drafts/       saved, labelled LLM campaign drafts (shown when the LLM is unreachable)
 data/regions/          saved province profiles (top 32 countries) so Project ideas works in a fresh clone
-docs/                  concept note, Assignment 1 slides, Assignment 2 video script
+docs/                  reports, scripts, persona tests, NGO interview guide, error and bias log
 ```

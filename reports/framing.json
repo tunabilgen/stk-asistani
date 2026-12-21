@@ -1,0 +1,842 @@
+{
+ "rules": {
+  "kill": "\\b(?:kill(?:s|ed|ing)?|massacre[sd]?|slaughter(?:s|ed)?|murder(?:s|ed)?|shot dead|gunned down)\\b|öldür|katlett|katliam",
+  "die": "\\b(?:die[sd]?|dying|dead|deaths?|death toll|lives lost|lose (?:their )?lives|perish(?:ed)?)\\b|öldü\\b|ölü\\b|hayatını kaybet|can verdi|şehit",
+  "actor": {
+   "palestine": "\\b(?:israel\\w*|idf|settlers?|hamas|army|troops|forces|soldiers?)\\b|israil|siyonist|yerleşimci",
+   "ukraine": "\\b(?:russia\\w*|moscow|putin|kremlin|ukrain\\w* (?:strike|drone|attack|forces|army)|army|troops|forces)\\b|rus\\b|rusya",
+   "sudan": "\\b(?:rsf|rapid support|paramilitar\\w*|militia\\w*|army|saf|forces|sudanese army)\\b|hdk"
+  },
+  "topic": {
+   "palestine": "\\b(?:gaza\\w*|palestin\\w*|west bank|rafah|khan younis|jenin|nablus)\\b|gazze|filistin|batı şeria",
+   "ukraine": "\\b(?:ukrain\\w*|kyiv|kharkiv|odesa|dnipro\\w*|zaporizh\\w*|kherson)\\b|ukrayna",
+   "sudan": "\\b(?:sudan\\w*|darfur|khartoum|el ?fasher|kordofan)\\b"
+  }
+ },
+ "n_death_headlines": {
+  "rss": 41,
+  "gdelt_slugs": 792
+ },
+ "slug_vs_title_agreement_rss": 0.78,
+ "by_topic_all_outlets": [
+  {
+   "family": "all",
+   "topic": "palestine",
+   "n": 311,
+   "actor": 0.704,
+   "actor_ci": [
+    0.651,
+    0.752
+   ],
+   "no_actor": 0.164,
+   "no_actor_ci": [
+    0.127,
+    0.209
+   ],
+   "agentless": 0.132,
+   "agentless_ci": [
+    0.099,
+    0.174
+   ]
+  },
+  {
+   "family": "all",
+   "topic": "sudan",
+   "n": 151,
+   "actor": 0.152,
+   "actor_ci": [
+    0.104,
+    0.218
+   ],
+   "no_actor": 0.636,
+   "no_actor_ci": [
+    0.557,
+    0.708
+   ],
+   "agentless": 0.212,
+   "agentless_ci": [
+    0.154,
+    0.284
+   ]
+  },
+  {
+   "family": "all",
+   "topic": "ukraine",
+   "n": 371,
+   "actor": 0.655,
+   "actor_ci": [
+    0.605,
+    0.702
+   ],
+   "no_actor": 0.108,
+   "no_actor_ci": [
+    0.08,
+    0.143
+   ],
+   "agentless": 0.237,
+   "agentless_ci": [
+    0.197,
+    0.283
+   ]
+  }
+ ],
+ "by_family_and_topic": [
+  {
+   "family": "Arab / Middle East",
+   "topic": "palestine",
+   "n": 74,
+   "actor": 0.743,
+   "actor_ci": [
+    0.633,
+    0.829
+   ],
+   "no_actor": 0.122,
+   "no_actor_ci": [
+    0.065,
+    0.215
+   ],
+   "agentless": 0.135,
+   "agentless_ci": [
+    0.075,
+    0.231
+   ]
+  },
+  {
+   "family": "Arab / Middle East",
+   "topic": "sudan",
+   "n": 20,
+   "actor": 0.2,
+   "actor_ci": [
+    0.081,
+    0.416
+   ],
+   "no_actor": 0.65,
+   "no_actor_ci": [
+    0.433,
+    0.819
+   ],
+   "agentless": 0.15,
+   "agentless_ci": [
+    0.052,
+    0.36
+   ]
+  },
+  {
+   "family": "Arab / Middle East",
+   "topic": "ukraine",
+   "n": 11,
+   "actor": 0.909,
+   "actor_ci": [
+    0.623,
+    0.984
+   ],
+   "no_actor": 0.091,
+   "no_actor_ci": [
+    0.016,
+    0.377
+   ],
+   "agentless": 0.0,
+   "agentless_ci": [
+    0.0,
+    0.259
+   ]
+  },
+  {
+   "family": "Israeli",
+   "topic": "palestine",
+   "n": 3,
+   "actor": 1.0,
+   "actor_ci": [
+    0.438,
+    1.0
+   ],
+   "no_actor": 0.0,
+   "no_actor_ci": [
+    0.0,
+    0.562
+   ],
+   "agentless": 0.0,
+   "agentless_ci": [
+    0.0,
+    0.562
+   ]
+  },
+  {
+   "family": "NGO",
+   "topic": "sudan",
+   "n": 1,
+   "actor": 1.0,
+   "actor_ci": [
+    0.207,
+    1.0
+   ],
+   "no_actor": 0.0,
+   "no_actor_ci": [
+    0.0,
+    0.793
+   ],
+   "agentless": 0.0,
+   "agentless_ci": [
+    0.0,
+    0.793
+   ]
+  },
+  {
+   "family": "NGO",
+   "topic": "ukraine",
+   "n": 1,
+   "actor": 1.0,
+   "actor_ci": [
+    0.207,
+    1.0
+   ],
+   "no_actor": 0.0,
+   "no_actor_ci": [
+    0.0,
+    0.793
+   ],
+   "agentless": 0.0,
+   "agentless_ci": [
+    0.0,
+    0.793
+   ]
+  },
+  {
+   "family": "Turkish",
+   "topic": "palestine",
+   "n": 30,
+   "actor": 0.867,
+   "actor_ci": [
+    0.703,
+    0.947
+   ],
+   "no_actor": 0.0,
+   "no_actor_ci": [
+    -0.0,
+    0.114
+   ],
+   "agentless": 0.133,
+   "agentless_ci": [
+    0.053,
+    0.297
+   ]
+  },
+  {
+   "family": "Turkish",
+   "topic": "sudan",
+   "n": 6,
+   "actor": 0.5,
+   "actor_ci": [
+    0.188,
+    0.812
+   ],
+   "no_actor": 0.333,
+   "no_actor_ci": [
+    0.097,
+    0.7
+   ],
+   "agentless": 0.167,
+   "agentless_ci": [
+    0.03,
+    0.564
+   ]
+  },
+  {
+   "family": "Turkish",
+   "topic": "ukraine",
+   "n": 17,
+   "actor": 0.706,
+   "actor_ci": [
+    0.469,
+    0.867
+   ],
+   "no_actor": 0.059,
+   "no_actor_ci": [
+    0.01,
+    0.27
+   ],
+   "agentless": 0.235,
+   "agentless_ci": [
+    0.096,
+    0.473
+   ]
+  },
+  {
+   "family": "Western",
+   "topic": "palestine",
+   "n": 28,
+   "actor": 0.643,
+   "actor_ci": [
+    0.458,
+    0.793
+   ],
+   "no_actor": 0.214,
+   "no_actor_ci": [
+    0.102,
+    0.395
+   ],
+   "agentless": 0.143,
+   "agentless_ci": [
+    0.057,
+    0.315
+   ]
+  },
+  {
+   "family": "Western",
+   "topic": "sudan",
+   "n": 8,
+   "actor": 0.25,
+   "actor_ci": [
+    0.071,
+    0.591
+   ],
+   "no_actor": 0.75,
+   "no_actor_ci": [
+    0.409,
+    0.929
+   ],
+   "agentless": 0.0,
+   "agentless_ci": [
+    0.0,
+    0.324
+   ]
+  },
+  {
+   "family": "Western",
+   "topic": "ukraine",
+   "n": 74,
+   "actor": 0.527,
+   "actor_ci": [
+    0.415,
+    0.637
+   ],
+   "no_actor": 0.162,
+   "no_actor_ci": [
+    0.095,
+    0.262
+   ],
+   "agentless": 0.311,
+   "agentless_ci": [
+    0.217,
+    0.423
+   ]
+  },
+  {
+   "family": "other",
+   "topic": "palestine",
+   "n": 176,
+   "actor": 0.665,
+   "actor_ci": [
+    0.592,
+    0.73
+   ],
+   "no_actor": 0.205,
+   "no_actor_ci": [
+    0.152,
+    0.27
+   ],
+   "agentless": 0.131,
+   "agentless_ci": [
+    0.089,
+    0.188
+   ]
+  },
+  {
+   "family": "other",
+   "topic": "sudan",
+   "n": 116,
+   "actor": 0.112,
+   "actor_ci": [
+    0.067,
+    0.182
+   ],
+   "no_actor": 0.647,
+   "no_actor_ci": [
+    0.556,
+    0.728
+   ],
+   "agentless": 0.241,
+   "agentless_ci": [
+    0.173,
+    0.327
+   ]
+  },
+  {
+   "family": "other",
+   "topic": "ukraine",
+   "n": 268,
+   "actor": 0.675,
+   "actor_ci": [
+    0.617,
+    0.729
+   ],
+   "no_actor": 0.097,
+   "no_actor_ci": [
+    0.067,
+    0.138
+   ],
+   "agentless": 0.228,
+   "agentless_ci": [
+    0.181,
+    0.281
+   ]
+  }
+ ],
+ "rss_only": [
+  {
+   "family": "Arab / Middle East",
+   "topic": "palestine",
+   "n": 10,
+   "actor": 0.7,
+   "actor_ci": [
+    0.397,
+    0.892
+   ],
+   "no_actor": 0.2,
+   "no_actor_ci": [
+    0.057,
+    0.51
+   ],
+   "agentless": 0.1,
+   "agentless_ci": [
+    0.018,
+    0.404
+   ]
+  },
+  {
+   "family": "Arab / Middle East",
+   "topic": "sudan",
+   "n": 2,
+   "actor": 0.0,
+   "actor_ci": [
+    0.0,
+    0.658
+   ],
+   "no_actor": 0.5,
+   "no_actor_ci": [
+    0.095,
+    0.905
+   ],
+   "agentless": 0.5,
+   "agentless_ci": [
+    0.095,
+    0.905
+   ]
+  },
+  {
+   "family": "NGO",
+   "topic": "sudan",
+   "n": 1,
+   "actor": 1.0,
+   "actor_ci": [
+    0.207,
+    1.0
+   ],
+   "no_actor": 0.0,
+   "no_actor_ci": [
+    0.0,
+    0.793
+   ],
+   "agentless": 0.0,
+   "agentless_ci": [
+    0.0,
+    0.793
+   ]
+  },
+  {
+   "family": "NGO",
+   "topic": "ukraine",
+   "n": 1,
+   "actor": 1.0,
+   "actor_ci": [
+    0.207,
+    1.0
+   ],
+   "no_actor": 0.0,
+   "no_actor_ci": [
+    0.0,
+    0.793
+   ],
+   "agentless": 0.0,
+   "agentless_ci": [
+    0.0,
+    0.793
+   ]
+  },
+  {
+   "family": "Turkish",
+   "topic": "palestine",
+   "n": 7,
+   "actor": 0.571,
+   "actor_ci": [
+    0.25,
+    0.842
+   ],
+   "no_actor": 0.0,
+   "no_actor_ci": [
+    0.0,
+    0.354
+   ],
+   "agentless": 0.429,
+   "agentless_ci": [
+    0.158,
+    0.75
+   ]
+  },
+  {
+   "family": "Turkish",
+   "topic": "sudan",
+   "n": 2,
+   "actor": 0.0,
+   "actor_ci": [
+    0.0,
+    0.658
+   ],
+   "no_actor": 1.0,
+   "no_actor_ci": [
+    0.342,
+    1.0
+   ],
+   "agentless": 0.0,
+   "agentless_ci": [
+    0.0,
+    0.658
+   ]
+  },
+  {
+   "family": "Turkish",
+   "topic": "ukraine",
+   "n": 4,
+   "actor": 0.25,
+   "actor_ci": [
+    0.046,
+    0.699
+   ],
+   "no_actor": 0.25,
+   "no_actor_ci": [
+    0.046,
+    0.699
+   ],
+   "agentless": 0.5,
+   "agentless_ci": [
+    0.15,
+    0.85
+   ]
+  },
+  {
+   "family": "Western",
+   "topic": "ukraine",
+   "n": 2,
+   "actor": 1.0,
+   "actor_ci": [
+    0.342,
+    1.0
+   ],
+   "no_actor": 0.0,
+   "no_actor_ci": [
+    0.0,
+    0.658
+   ],
+   "agentless": 0.0,
+   "agentless_ci": [
+    0.0,
+    0.658
+   ]
+  },
+  {
+   "family": "other",
+   "topic": "palestine",
+   "n": 1,
+   "actor": 0.0,
+   "actor_ci": [
+    0.0,
+    0.793
+   ],
+   "no_actor": 0.0,
+   "no_actor_ci": [
+    0.0,
+    0.793
+   ],
+   "agentless": 1.0,
+   "agentless_ci": [
+    0.207,
+    1.0
+   ]
+  },
+  {
+   "family": "other",
+   "topic": "sudan",
+   "n": 10,
+   "actor": 0.1,
+   "actor_ci": [
+    0.018,
+    0.404
+   ],
+   "no_actor": 0.5,
+   "no_actor_ci": [
+    0.237,
+    0.763
+   ],
+   "agentless": 0.4,
+   "agentless_ci": [
+    0.168,
+    0.687
+   ]
+  },
+  {
+   "family": "other",
+   "topic": "ukraine",
+   "n": 1,
+   "actor": 1.0,
+   "actor_ci": [
+    0.207,
+    1.0
+   ],
+   "no_actor": 0.0,
+   "no_actor_ci": [
+    0.0,
+    0.793
+   ],
+   "agentless": 0.0,
+   "agentless_ci": [
+    0.0,
+    0.793
+   ]
+  }
+ ],
+ "validation": {
+  "n": 100,
+  "agreement": 0.93,
+  "confusion_hand_x_rule": {
+   "actor": {
+    "actor": 16,
+    "agentless": 0,
+    "no_actor": 1,
+    "none": 0
+   },
+   "agentless": {
+    "actor": 0,
+    "agentless": 7,
+    "no_actor": 0,
+    "none": 3
+   },
+   "no_actor": {
+    "actor": 0,
+    "agentless": 0,
+    "no_actor": 11,
+    "none": 0
+   },
+   "none": {
+    "actor": 0,
+    "agentless": 3,
+    "no_actor": 0,
+    "none": 59
+   }
+  },
+  "disagreements": [
+   {
+    "title": "Gaza's patients face death as Israel restricts Rafah crossing",
+    "hand": "none",
+    "rule": "agentless"
+   },
+   {
+    "title": "In this West Bank village, Israel won’t let Palestinians visit their dead",
+    "hand": "none",
+    "rule": "agentless"
+   },
+   {
+    "title": "Tasees places South Darfur market strike toll at 188 — MSF receives 36 bodies in Nyala",
+    "hand": "agentless",
+    "rule": "none"
+   },
+   {
+    "title": "South Sudan independence figure Joseph Lagu dies aged 94",
+    "hand": "none",
+    "rule": "agentless"
+   },
+   {
+    "title": "Two Egyptians killed in Khartoum as Sudan probes deadly strikes on miners by Egyptian forces",
+    "hand": "no_actor",
+    "rule": "actor"
+   },
+   {
+    "title": "Sudan: China deploys anti-drone systems in Abyei after deadly attack",
+    "hand": "agentless",
+    "rule": "none"
+   },
+   {
+    "title": "EU leaders vow support for Ukraine after deadly Dnipro rail attack",
+    "hand": "agentless",
+    "rule": "none"
+   }
+  ]
+ },
+ "examples": {
+  "palestine": [
+   {
+    "source": "Middle East Eye",
+    "title": "Israel killed 1,574 Palestinians since 2025 ‘ceasefire’, Gaza ministry says",
+    "frame": "actor"
+   },
+   {
+    "source": "The New Arab",
+    "title": "How Israel evades responsibility for Gaza’s flour massacre",
+    "frame": "actor"
+   },
+   {
+    "source": "Middle East Monitor",
+    "title": "Israel kills 4 Palestinians in strike on government post in Gaza despite ceasefire",
+    "frame": "actor"
+   },
+   {
+    "source": "TRT Haber",
+    "title": "BM: İsrail, Ekim 2023'ten bu yana Gazze'de yaklaşık 300 gazeteciyi ve medya çalışanını öldürdü",
+    "frame": "actor"
+   },
+   {
+    "source": "AA Türkçe",
+    "title": "BM: İsrail, Ekim 2023'ten bu yana Gazze'de yaklaşık 300 gazeteciyi ve medya çalışanını öldürdü",
+    "frame": "actor"
+   },
+   {
+    "source": "Yeni Şafak (TR)",
+    "title": "Gazze'de çocukluğun en ağır yükü: 6 yaşındaki şehit kardeşlerine veda ettiler",
+    "frame": "agentless"
+   },
+   {
+    "source": "Yeni Şafak (TR)",
+    "title": "İsrail'in Gazze'de düzenlediği saldırılarda 5 kişi hayatını kaybetti: 38 kişi yaralandı",
+    "frame": "agentless"
+   },
+   {
+    "source": "Anadolu Agency",
+    "title": "Israeli drone fire kills Palestinian in northwestern Gaza despite ceasefire",
+    "frame": "actor"
+   },
+   {
+    "source": "Yeni Şafak",
+    "title": "Gaza Health Ministry says 466 died from starvation since 2024",
+    "frame": "agentless"
+   },
+   {
+    "source": "Daily Sabah",
+    "title": "Israel kills Gazan woman, while settler violence plagues West Bank",
+    "frame": "actor"
+   },
+   {
+    "source": "The New Arab",
+    "title": "Israeli strike kills mother, leaves Gaza girl trapped in flames",
+    "frame": "actor"
+   },
+   {
+    "source": "The New Arab",
+    "title": "Gaza's patients face death as Israel restricts Rafah crossing",
+    "frame": "agentless"
+   }
+  ],
+  "ukraine": [
+   {
+    "source": "Anadolu Agency",
+    "title": "UN nuclear watchdog says employee of Ukraine's Zaporizhzhia nuclear plant killed in drone attack",
+    "frame": "no_actor"
+   },
+   {
+    "source": "Daily Sabah",
+    "title": "Some 13 killed when Russian drone strikes trains in central Ukraine",
+    "frame": "actor"
+   },
+   {
+    "source": "Africanews",
+    "title": "Ukraine: Russian strike kills two teenage girls in Chernihiv",
+    "frame": "actor"
+   },
+   {
+    "source": "MSF",
+    "title": "Ukraine: Senseless Russian attack kills and wounds several people in Dnipropetrovsk",
+    "frame": "actor"
+   },
+   {
+    "source": "BBC World",
+    "title": "Russian drone attack on Ukrainian train station kills at least 14, officials say",
+    "frame": "actor"
+   },
+   {
+    "source": "New York Times",
+    "title": "Russian Strike on Ukrainian Train Station Kills 14",
+    "frame": "actor"
+   },
+   {
+    "source": "Hürriyet",
+    "title": "Rusya Ukrayna'da tren istasyonunu vurdu: 13 ölü, 10 yaralı",
+    "frame": "agentless"
+   },
+   {
+    "source": "Cumhuriyet",
+    "title": "Ukrayna'da üç kente İHA saldırısı: 19 kişi öldü",
+    "frame": "agentless"
+   }
+  ],
+  "sudan": [
+   {
+    "source": "Daily Sabah",
+    "title": "Sudan market drone strike kills at least 36 as Darfur crisis deepens",
+    "frame": "no_actor"
+   },
+   {
+    "source": "Daily Sabah",
+    "title": "Tit-for-tat Sudan drone strikes kill 21, cause mass power outages",
+    "frame": "no_actor"
+   },
+   {
+    "source": "The New Arab",
+    "title": "Over 100 dead after drone strike on market in Sudan's Darfur",
+    "frame": "agentless"
+   },
+   {
+    "source": "The New Arab",
+    "title": "Darfur market strike killed civilians selling food to fighters",
+    "frame": "no_actor"
+   },
+   {
+    "source": "Radio Dabanga",
+    "title": "El Fasher massacre one year on: Sudanese human rights groups demand truth about crimes, attrocities at fall of seige",
+    "frame": "no_actor"
+   },
+   {
+    "source": "Radio Dabanga",
+    "title": "Drone strikes ‘kill 100+’ in South Darfur market as Sudan power stations targeted",
+    "frame": "no_actor"
+   },
+   {
+    "source": "Africanews",
+    "title": "South Sudan independence figure Joseph Lagu dies aged 94",
+    "frame": "agentless"
+   },
+   {
+    "source": "MSF",
+    "title": "People killed and 150 injured in Sudanese Armed Forces strike on Nyala",
+    "frame": "actor"
+   },
+   {
+    "source": "Radio Dabanga",
+    "title": "Drone attack kills two in North Darfur as Red Crescent volunteer killed in Blue Nile",
+    "frame": "no_actor"
+   },
+   {
+    "source": "Radio Dabanga",
+    "title": "Two Egyptians killed in Khartoum as Sudan probes deadly strikes on miners by Egyptian forces",
+    "frame": "actor"
+   },
+   {
+    "source": "Radio Dabanga",
+    "title": "Sudanese refugee killed as fire destroys shelters in eastern Chad",
+    "frame": "no_actor"
+   },
+   {
+    "source": "Radio Dabanga",
+    "title": "Malnutrition deaths reach 1,852 in areas controlled by SLM-AW",
+    "frame": "agentless"
+   }
+  ]
+ }
+}

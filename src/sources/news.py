@@ -34,6 +34,9 @@ FEEDS = {
     "Africanews": ("independent", "https://www.africanews.com/feed/rss"),
     "MSF": ("independent", "https://www.msf.org/rss/all"),
     "Amnesty International": ("independent", "https://www.amnesty.org/en/feed/"),
+    # Arabic-language outlets (Assignment 3); sector labels via the multilingual model
+    "Al Jazeera Arabic": ("independent", "https://www.aljazeera.net/aljazeerarss/a7c186be-1baa-4bd4-9d80-a84db769f779/73d0e1b4-532f-45ef-b135-bfdff8b8cab9"),
+    "Al-Araby Al-Jadeed": ("independent", "https://www.alaraby.co.uk/rss"),
     "BBC World": ("western", "https://feeds.bbci.co.uk/news/world/rss.xml"),
     "The Guardian": ("western", "https://www.theguardian.com/world/rss"),
     "New York Times": ("western", "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"),
@@ -163,6 +166,26 @@ TR_PLACES = {
 for _iso, _ws in TR_PLACES.items():
     PLACES.setdefault(_iso, []).extend(_ws)
 
+# Arabic exonyms. Arabic attaches clitics (و ف ب ل ك) and the article ال to the word, so these get their own pattern.
+AR_PLACES = {
+    "PSE": ["غزة", "فلسطين", "الضفة الغربية", "رفح", "خان يونس", "جنين", "نابلس", "رام الله"],
+    "SDN": ["(?<!جنوب )السودان", "دارفور", "الخرطوم", "الفاشر", "كردفان", "أم درمان"], "SSD": ["جنوب السودان"],
+    "SYR": ["سوريا", "سورية", "حلب", "إدلب", "دمشق", "حمص"], "YEM": ["اليمن", "صنعاء", "الحديدة", "تعز", "مأرب"],
+    "LBN": ["لبنان", "بيروت"], "COD": ["الكونغو"], "SOM": ["الصومال", "مقديشو"], "ETH": ["إثيوبيا", "اثيوبيا", "تيغراي"],
+    "AFG": ["أفغانستان", "افغانستان", "كابل"], "MMR": ["ميانمار", "الروهينغا"], "UKR": ["أوكرانيا", "اوكرانيا", "كييف"],
+    "IRQ": ["العراق", "بغداد", "الموصل"], "IRN": ["إيران", "ايران", "طهران"], "LBY": ["ليبيا", "بنغازي"],
+    "EGY": ["مصر", "القاهرة"], "ISR": ["إسرائيل", "اسرائيل", "تل أبيب"], "TCD": ["تشاد"], "NER": ["النيجر"],
+    "NGA": ["نيجيريا"], "HTI": ["هايتي"], "PAK": ["باكستان"], "JOR": ["الأردن"], "TUR": ["تركيا"],
+    "RUS": ["روسيا", "موسكو"], "SAU": ["السعودية"], "BFA": ["بوركينا فاسو"],
+}
+
+
+def _ar(w):  # optional clitics before the word; "ال" may shrink to "ل" after the preposition ل (للسودان)
+    look, w = (w[:w.index(")") + 1], w[w.index(")") + 1:]) if w.startswith("(?") else ("", w)
+    core = "(?:ال|ل)?" + re.escape(w[2:]) if w.startswith("ال") else re.escape(w)
+    return look + r"(?<!\w)[وفبلك]{0,2}" + core + r"(?!\w)"
+
+
 DEMONYMS = {"PSE": ["palestinian"], "SDN": ["sudanese"], "AFG": ["afghan"], "SYR": ["syrian"],
             "YEM": ["yemeni"], "LBN": ["lebanese"], "SOM": ["somali"], "ETH": ["ethiopian"],
             "MMR": ["rohingya"], "HTI": ["haitian"], "UKR": ["ukrainian"], "IRQ": ["iraqi"],
@@ -176,8 +199,12 @@ _PL = [(iso, re.compile(r"\b(" + "|".join(map(_rx, ws)) + r")\b", re.I)) for iso
 _DM = [(iso, re.compile(r"\b(" + "|".join(map(re.escape, ws)) + r")s?\b", re.I)) for iso, ws in DEMONYMS.items()]
 
 
+_AR = [(iso, re.compile("|".join(map(_ar, ws)))) for iso, ws in AR_PLACES.items()]
+
+
 def tag_countries(text: str) -> list[str]:
     found = [iso for iso, p in _PL if p.search(text)]
+    found += [iso for iso, p in _AR if iso not in found and p.search(text)]
     if not found:
         found = [iso for iso, p in _DM if p.search(text)]
     if "PSE" in found and "ISR" in found:

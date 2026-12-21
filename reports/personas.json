@@ -1,0 +1,117 @@
+{
+ "small Turkish NGO (food + shelter, Israel excluded by its policy)": {
+  "top10": [
+   "Palestine",
+   "Sudan",
+   "Yemen",
+   "Dem. Rep. Congo",
+   "Somalia",
+   "Nigeria",
+   "Burundi",
+   "Madagascar",
+   "Syria",
+   "S. Sudan"
+  ],
+  "expected_crises_rank": {
+   "Sudan": 2,
+   "Palestine": 1,
+   "Yemen": 3,
+   "Dem. Rep. Congo": 4,
+   "Afghanistan": 21,
+   "Myanmar": 30,
+   "Syria": 9,
+   "Ukraine": 16,
+   "S. Sudan": 10,
+   "Haiti": 11,
+   "Ethiopia": 39,
+   "Somalia": 5
+  }
+ },
+ "international NGO (health, WASH, nutrition)": {
+  "top10": [
+   "Palestine",
+   "Sudan",
+   "Yemen",
+   "Dem. Rep. Congo",
+   "Somalia",
+   "Burundi",
+   "Nigeria",
+   "Madagascar",
+   "Syria",
+   "S. Sudan"
+  ],
+  "expected_crises_rank": {
+   "Sudan": 2,
+   "Palestine": 1,
+   "Yemen": 3,
+   "Dem. Rep. Congo": 4,
+   "Afghanistan": 21,
+   "Myanmar": 33,
+   "Syria": 9,
+   "Ukraine": 16,
+   "S. Sudan": 10,
+   "Haiti": 11,
+   "Ethiopia": 38,
+   "Somalia": 5
+  }
+ },
+ "donor (aid gap and neglect weights at maximum)": {
+  "top10": [
+   "Palestine",
+   "Sudan",
+   "Dem. Rep. Congo",
+   "Yemen",
+   "Somalia",
+   "Nigeria",
+   "Madagascar",
+   "Burundi",
+   "Syria",
+   "Haiti"
+  ],
+  "expected_crises_rank": {
+   "Sudan": 2,
+   "Palestine": 1,
+   "Yemen": 4,
+   "Dem. Rep. Congo": 3,
+   "Afghanistan": 23,
+   "Myanmar": 27,
+   "Syria": 9,
+   "Ukraine": 17,
+   "S. Sudan": 11,
+   "Haiti": 10,
+   "Ethiopia": 95,
+   "Somalia": 5
+  }
+ },
+ "journalist (silence lens: what is under-reported?)": {
+  "top10": [
+   "Sudan",
+   "Burundi",
+   "S. Sudan",
+   "Dem. Rep. Congo",
+   "Somalia",
+   "Chad",
+   "Madagascar",
+   "Niger",
+   "Haiti",
+   "Timor-Leste"
+  ],
+  "expected_crises_rank": {
+   "Sudan": 1,
+   "Palestine": 15,
+   "Yemen": 52,
+   "Dem. Rep. Congo": 4,
+   "Afghanistan": 45,
+   "Myanmar": 58,
+   "Syria": 19,
+   "Ukraine": 105,
+   "S. Sudan": 3,
+   "Haiti": 9,
+   "Ethiopia": 44,
+   "Somalia": 5
+  }
+ },
+ "_check": {
+  "top10_shared_by_food_vs_health_persona": 10
+ }
+}
