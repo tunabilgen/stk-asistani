@@ -1,0 +1,288 @@
+{
+ "note": "Default NGO profile (food, health, shelter; Israel excluded). Seed 11.",
+ "priority_one_at_a_time": {
+  "acute:zero": {
+   "spearman": 0.995,
+   "top10_overlap": 9
+  },
+  "acute:half": {
+   "spearman": 1.0,
+   "top10_overlap": 9
+  },
+  "acute:double": {
+   "spearman": 0.999,
+   "top10_overlap": 9
+  },
+  "prot:zero": {
+   "spearman": 0.969,
+   "top10_overlap": 9
+  },
+  "prot:half": {
+   "spearman": 0.993,
+   "top10_overlap": 10
+  },
+  "prot:double": {
+   "spearman": 0.985,
+   "top10_overlap": 10
+  },
+  "sector:zero": {
+   "spearman": 0.868,
+   "top10_overlap": 9
+  },
+  "sector:half": {
+   "spearman": 0.984,
+   "top10_overlap": 9
+  },
+  "sector:double": {
+   "spearman": 0.985,
+   "top10_overlap": 10
+  },
+  "aid:zero": {
+   "spearman": 1.0,
+   "top10_overlap": 7
+  },
+  "aid:half": {
+   "spearman": 1.0,
+   "top10_overlap": 10
+  },
+  "aid:double": {
+   "spearman": 1.0,
+   "top10_overlap": 8
+  },
+  "trend:zero": {
+   "spearman": 0.999,
+   "top10_overlap": 9
+  },
+  "trend:half": {
+   "spearman": 1.0,
+   "top10_overlap": 10
+  },
+  "trend:double": {
+   "spearman": 0.999,
+   "top10_overlap": 10
+  },
+  "neglect:zero": {
+   "spearman": 0.927,
+   "top10_overlap": 10
+  },
+  "neglect:half": {
+   "spearman": 0.971,
+   "top10_overlap": 10
+  },
+  "neglect:double": {
+   "spearman": 0.923,
+   "top10_overlap": 9
+  },
+  "forgot:zero": {
+   "spearman": 1.0,
+   "top10_overlap": 9
+  },
+  "forgot:half": {
+   "spearman": 1.0,
+   "top10_overlap": 10
+  },
+  "forgot:double": {
+   "spearman": 1.0,
+   "top10_overlap": 10
+  }
+ },
+ "priority_random_weights": {
+  "draws": 2000,
+  "spearman_median": 0.986,
+  "spearman_min": 0.866,
+  "top10_overlap_median": 10,
+  "top10_overlap_min": 7,
+  "default_top10": [
+   {
+    "iso3": "PSE",
+    "name": "Palestine",
+    "rank": 1,
+    "rank_p5": 1,
+    "rank_p95": 1,
+    "share_in_top10": 1.0
+   },
+   {
+    "iso3": "SDN",
+    "name": "Sudan",
+    "rank": 2,
+    "rank_p5": 2,
+    "rank_p95": 2,
+    "share_in_top10": 1.0
+   },
+   {
+    "iso3": "YEM",
+    "name": "Yemen",
+    "rank": 3,
+    "rank_p5": 3,
+    "rank_p95": 4,
+    "share_in_top10": 1.0
+   },
+   {
+    "iso3": "COD",
+    "name": "Dem. Rep. Congo",
+    "rank": 4,
+    "rank_p5": 3,
+    "rank_p95": 5,
+    "share_in_top10": 1.0
+   },
+   {
+    "iso3": "SOM",
+    "name": "Somalia",
+    "rank": 5,
+    "rank_p5": 4,
+    "rank_p95": 7,
+    "share_in_top10": 1.0
+   },
+   {
+    "iso3": "NGA",
+    "name": "Nigeria",
+    "rank": 6,
+    "rank_p5": 5,
+    "rank_p95": 8,
+    "share_in_top10": 1.0
+   },
+   {
+    "iso3": "BDI",
+    "name": "Burundi",
+    "rank": 7,
+    "rank_p5": 5,
+    "rank_p95": 9,
+    "share_in_top10": 0.98
+   },
+   {
+    "iso3": "MDG",
+    "name": "Madagascar",
+    "rank": 8,
+    "rank_p5": 8,
+    "rank_p95": 10,
+    "share_in_top10": 0.968
+   },
+   {
+    "iso3": "SYR",
+    "name": "Syria",
+    "rank": 9,
+    "rank_p5": 6,
+    "rank_p95": 12,
+    "share_in_top10": 0.858
+   },
+   {
+    "iso3": "SSD",
+    "name": "S. Sudan",
+    "rank": 10,
+    "rank_p5": 7,
+    "rank_p95": 12,
+    "share_in_top10": 0.776
+   }
+  ]
+ },
+ "silence_check_vs_app": 1.0,
+ "silence_need_recipe": {
+  "draws": 2000,
+  "spearman_median": 1.0,
+  "spearman_min": 0.997,
+  "top10_overlap_median": 10,
+  "top10_overlap_min": 9,
+  "default_top10": [
+   {
+    "iso3": "SDN",
+    "name": "Sudan",
+    "rank": 1,
+    "rank_p5": 1,
+    "rank_p95": 1,
+    "share_in_top10": 1.0
+   },
+   {
+    "iso3": "BDI",
+    "name": "Burundi",
+    "rank": 2,
+    "rank_p5": 2,
+    "rank_p95": 2,
+    "share_in_top10": 1.0
+   },
+   {
+    "iso3": "SSD",
+    "name": "S. Sudan",
+    "rank": 3,
+    "rank_p5": 3,
+    "rank_p95": 3,
+    "share_in_top10": 1.0
+   },
+   {
+    "iso3": "COD",
+    "name": "Dem. Rep. Congo",
+    "rank": 4,
+    "rank_p5": 4,
+    "rank_p95": 4,
+    "share_in_top10": 1.0
+   },
+   {
+    "iso3": "SOM",
+    "name": "Somalia",
+    "rank": 5,
+    "rank_p5": 5,
+    "rank_p95": 6,
+    "share_in_top10": 1.0
+   },
+   {
+    "iso3": "TCD",
+    "name": "Chad",
+    "rank": 6,
+    "rank_p5": 5,
+    "rank_p95": 7,
+    "share_in_top10": 1.0
+   },
+   {
+    "iso3": "MDG",
+    "name": "Madagascar",
+    "rank": 7,
+    "rank_p5": 7,
+    "rank_p95": 8,
+    "share_in_top10": 1.0
+   },
+   {
+    "iso3": "NER",
+    "name": "Niger",
+    "rank": 8,
+    "rank_p5": 8,
+    "rank_p95": 10,
+    "share_in_top10": 1.0
+   },
+   {
+    "iso3": "HTI",
+    "name": "Haiti",
+    "rank": 9,
+    "rank_p5": 9,
+    "rank_p95": 9,
+    "share_in_top10": 1.0
+   },
+   {
+    "iso3": "TLS",
+    "name": "Timor-Leste",
+    "rank": 10,
+    "rank_p5": 10,
+    "rank_p95": 11,
+    "share_in_top10": 0.625
+   }
+  ]
+ },
+ "silence_leave_one_outlet_out": {
+  "outlets": 14,
+  "spearman_min": 0.986,
+  "top10_overlap_min": 9,
+  "most_influential": [
+   "theguardian.com",
+   "foxnews.com",
+   "bbc.co.uk"
+  ]
+ },
+ "silence_time_halves": {
+  "first_15_days": {
+   "spearman": 0.961,
+   "top10_overlap": 9
+  },
+  "last_15_days": {
+   "spearman": 0.979,
+   "top10_overlap": 9
+  }
+ }
+}
