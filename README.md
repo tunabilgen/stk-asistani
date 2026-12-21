@@ -256,7 +256,7 @@ than TF-IDF, so the app still runs the router; switching it to XLM-R is the next
 (Claude, without seeing the model's output; [file](reports/real_tr_headlines.csv)). Only 6 are humanitarian. The app's model
 gave a sector to 35, so most of its tags on general news are false (2 of 40 sector tags correct). The reason is not the
 language: the model was trained only on humanitarian text and has no "not humanitarian" answer. Machine-translated test
-sets hide this. Fix: a relevance filter before the sector model, trained with ordinary news as negative examples.
+sets hide this. These tags are shown on news items but do not enter the ranking (sector need comes from indicators, not news). Fix: a relevance filter before the sector model, trained with ordinary news as negative examples.
 
 ### Need-relative silence
 

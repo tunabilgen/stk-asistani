@@ -22,7 +22,7 @@ Sudan, Palestine, Yemen, DR Congo, Afghanistan, Myanmar, Syria, Ukraine, South S
    people affected**, and conflict intensity is scaled by the maximum (Ukraine = 1.0), which squeezes every other war
    (Myanmar's civil war scores 0.03). A small country with a high rate can outrank a large crisis.
 2. **Sector personalisation is weak (persona 1 vs 2).** A food NGO and a health NGO get the same top 10. The sector scores of a
-   country are strongly correlated (they all grow with the same overall need), so the sector weight moves countries only
+   country are different mixes of the same three indicators (hunger, conflict, civilian harm), so they move together, so the sector weight moves countries only
    below rank 10. The sensitivity analysis agrees: setting the sector weight to zero keeps 9 of the top 10.
 3. **Chronic hunger without conflict (persona 4).** Timor-Leste and Zambia enter the silence top 12 only through the Global
    Hunger Index. Chronic undernutrition is real need, but it is a development problem rather than a humanitarian crisis that
