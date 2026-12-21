@@ -50,23 +50,21 @@ def make_campaign():
     sectors = [s for s in q.get("sectors", []) if s in SECTORS]
     events = [e for e in d["events"]
               if q["iso3"] in (e.get("iso3s") or []) or e.get("iso3") == q["iso3"]]
+    try:  # province detail makes the draft specific; the campaign still works without it
+        country["provinces"] = _ranked_provinces(country, set(sectors), (q.get("ngo") or {}).get("budget") or "medium",
+                                                 q.get("lang", "tr"))[1]
+    except Exception:
+        country["provinces"] = []
     return jsonify(campaign.generate(country, q.get("ngo", {}), sectors,
                                      q.get("mode", "direct"), events, q.get("lang", "tr")))
 
 
-@app.get("/api/regions/<iso3>")
-def regions_api(iso3):
+def _ranked_provinces(country, sectors, budget, lang):
+    """Provinces of a country with need score and feasible project ideas, neediest first."""
     from src import catalog, regions
     import math
-    d = dashboard()
-    country = next((c for c in d["countries"] if c["iso3"] == iso3), None)
-    if not country:
-        return jsonify({"error": "unknown country"}), 404
-    sectors = set(filter(None, request.args.get("sectors", "").split(",")))
-    budget = request.args.get("budget", "medium")
-    prof = regions.profile(iso3)
+    prof = regions.profile(country["iso3"])
     hunger = (country["ind"].get("ghi_2026") or 0) / 50
-    lang = request.args.get("lang", "tr")
     out = []
     for p in prof["provinces"]:
         v = p["violence"]
@@ -81,6 +79,17 @@ def regions_api(iso3):
             i["crops"] = [c["tr"] if lang == "tr" else c["en"] for c in i["crops"]]
         out.append({**p, "need": round(need, 3), "ideas": ideas})
     out.sort(key=lambda p: -p["need"])
+    return prof, out
+
+
+@app.get("/api/regions/<iso3>")
+def regions_api(iso3):
+    d = dashboard()
+    country = next((c for c in d["countries"] if c["iso3"] == iso3), None)
+    if not country:
+        return jsonify({"error": "unknown country"}), 404
+    sectors = set(filter(None, request.args.get("sectors", "").split(",")))
+    prof, out = _ranked_provinces(country, sectors, request.args.get("budget", "medium"), request.args.get("lang", "tr"))
     return jsonify({"iso3": iso3, "generated_at": prof["generated_at"], "provinces": out, "geometry": prof["geometry"]})
 
 

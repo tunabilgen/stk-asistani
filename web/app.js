@@ -69,7 +69,7 @@ const I18N = {
     modelInfo: "Sektör modeli: TF-IDF + lojistik regresyon, micro-F1 {f} (anahtar kelime yöntemi {b}). Can kaybı modeli macro-F1 {p}.",
     generating: "Kampanya önerisi hazırlanıyor…", serverNeeded: "Kampanya üretimi için sunucu gerekiyor: python app.py",
     campWhy: "Neden şimdi?", campWhere: "Nerede ve nasıl", campTargets: "Hedef gruplar", campActs: "Faaliyetler",
-    campPartners: "Önerilen ortaklar", campDonor: "Bağışçı mesajı", campPosts: "Sosyal medya", campRisks: "Riskler ve zarar vermeme",
+    campPartners: "Önerilen ortaklar", campDonor: "Bağışçı mesajı", campBudget: "Bütçe dağılımı (öneri)", campTimeline: "Zaman planı (öneri)", campPosts: "Sosyal medya", campRisks: "Riskler ve zarar vermeme",
     campKpis: "Başarı göstergeleri", campSources: "Kaynaklar", engine: "Üretici", copy: "Metni kopyala", copied: "Kopyalandı ✓",
     km: "km",
   },
@@ -142,7 +142,7 @@ const I18N = {
     modelInfo: "Sector model: TF-IDF + logistic regression, micro-F1 {f} (keyword baseline {b}). Casualty model macro-F1 {p}.",
     generating: "Drafting the campaign recommendation…", serverNeeded: "Campaign generation needs the server: python app.py",
     campWhy: "Why now?", campWhere: "Where and how", campTargets: "Target groups", campActs: "Activities",
-    campPartners: "Suggested partners", campDonor: "Donor message", campPosts: "Social media", campRisks: "Risks and do-no-harm",
+    campPartners: "Suggested partners", campDonor: "Donor message", campBudget: "Budget split (suggestion)", campTimeline: "Timeline (suggestion)", campPosts: "Social media", campRisks: "Risks and do-no-harm",
     campKpis: "Success indicators", campSources: "Sources", engine: "Engine", copy: "Copy text", copied: "Copied ✓",
     km: "km",
   },
@@ -765,6 +765,8 @@ async function generateCampaign(iso) {
     <h3>${t("campTargets")}</h3>${li(k.target_groups)}
     <h3>${t("campActs")}</h3>${li(k.activities, (a) => `<b>${esc(a.name ?? a)}</b>${a.description ? " — " + esc(a.description) : ""}`)}
     ${L(k.partners).length ? `<h3>${t("campPartners")}</h3>${li(k.partners, (p) => `<b>${esc(p.name)}</b>${p.reason ? " — " + esc(p.reason) : ""}`)}` : ""}
+    ${L(k.budget_split).length ? `<h3>${t("campBudget")}</h3>${li(k.budget_split, (b) => `<b>${esc(b.percent ?? "")}${String(b.percent ?? "").includes("%") ? "" : "%"}</b> — ${esc(b.item ?? b)}`)}` : ""}
+    ${L(k.timeline).length ? `<h3>${t("campTimeline")}</h3>${li(k.timeline, (x) => `<b>${esc(x.period ?? "")}</b> — ${esc(x.step ?? x)}`)}` : ""}
     ${k.donor_message ? `<h3>${t("campDonor")}</h3><p>${esc(k.donor_message)}</p>` : ""}
     ${L(k.social_posts).length ? `<h3>${t("campPosts")}</h3>${L(k.social_posts).map((p) => `<div class="post">${esc(p)}</div>`).join("")}` : ""}
     <h3>${t("campRisks")}</h3>${li(k.risks)}

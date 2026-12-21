@@ -174,9 +174,20 @@ Rules:
 - Respect dignity: no graphic or pitying language, no images of identifiable victims, no exaggeration.
 - Follow Do-No-Harm and Core Humanitarian Standard principles; mention key risks.
 - Write in the language requested (tr = Turkish, en = English).
+Be specific, not generic. A sentence that would fit any country is not allowed. In particular:
+- where: name 1-3 provinces from FACTS.provinces_ranked_by_need and justify each with its own figures
+  (deaths, civilian deaths, armed actors, news). For direct mode avoid "high" security provinces; if you
+  must work there, say it is only through a partner.
+- activities: concrete actions for those provinces, built on FACTS.provinces_ranked_by_need[].feasible_project_ideas
+  where they fit the NGO's sectors: who exactly (target group), what is delivered, how, and for how many months.
+- Fit the NGO's budget band (small < $50k, medium $50k-500k, large > $500k): a small NGO does one focused thing.
+- why_now: use the trend, recent reports and live events, each with its date or figure.
+- kpis: measurable, with a target and a time frame. risks: specific to these provinces and actors, each with a mitigation.
+- budget_split and timeline are planning suggestions, not data: say so in the first item.
 Return ONLY valid JSON with keys:
 title, summary, why_now (list), where (string), mode ("direct" or "partnership"),
 target_groups (list), activities (list of {name, description}), partners (list of {name, reason}),
+budget_split (list of {item, percent}), timeline (list of {period, step}),
 donor_message (string, <= 90 words), social_posts (list of 3 strings, <= 280 chars),
 risks (list), kpis (list), sources (list of URLs from FACTS)."""
 
@@ -217,6 +228,16 @@ def build_facts(country: dict, ngo: dict, sectors: list[str], mode: str, events:
         "recent_reports": [n for n in country.get("news", []) if n.get("group") != "western"][:8],
         "partner_candidates": [{"name": p["name"], "type": p.get("type"), "evidence": p.get("evidence")}
                                for p in country.get("partners", [])][:10],
+        "provinces_ranked_by_need": [
+            {"province": p["name"], "security": p["security"],
+             "conflict_deaths_12m": p["violence"].get("deaths_12m"),
+             "civilian_deaths_12m": p["violence"].get("civilian_12m"),
+             "armed_actors_12m": p["violence"].get("actors", []),
+             "last_violent_event": p["violence"].get("last_event"),
+             "feasible_project_ideas": [{"name": i["name"], "months": i.get("months"), "women_focused": i.get("women"),
+                                         "crops": i.get("crops", [])[:3]} for i in p.get("ideas", [])[:3]],
+             "independent_news": [n["title"] for n in p.get("news", [])[:2]]}
+            for p in country.get("provinces", [])[:6]],
     }
 
 
