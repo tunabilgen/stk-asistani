@@ -133,6 +133,8 @@ sectors equally, so it shows whether rare sectors (logistics, agriculture) also 
 | 6 | fine-tuned multilingual MiniLM | 0.413 | 0.422 | CPU only: 12k excerpts, 2 epochs, 73 min |
 | 7 | LLM zero-shot (DeepSeek V4.1 Flash, free) | 0.818 | 0.717 | **preliminary, 37 excerpts** (free-tier limit); model 4 on the same 37: 0.718 / 0.594 |
 | 7b | LLM zero-shot (Claude Opus 5.5) | 0.799 | 0.732 | **all 200 excerpts**; model 4 on the same 200: 0.784 / 0.701; on DeepSeek's 37: 0.847 / 0.725 |
+| 8 | **fine-tuned XLM-RoBERTa base** (Assignment 3) | **0.821** | **0.779** | Colab T4 GPU, all 89,560 training excerpts, 3 epochs, 51 min |
+| 9 | fine-tuned multilingual DistilBERT (Assignment 3) | 0.814 | 0.774 | same setup, 25 min |
 
 ![model comparison](reports/figures/model_comparison.png)
 
@@ -141,12 +143,20 @@ sectors equally, so it shows whether rare sectors (logistics, agriculture) also 
 ![confusion per sector](reports/figures/confusion_per_sector.png)
 
 **Why the linear models win here.** HumSet excerpts are long and full of sector words (*cholera, latrine, school*), so word
-n-grams already carry most of the signal; with 100k+ labelled training excerpts a linear model learns them well and
+n-grams already carry most of the signal; with ~90k labelled training excerpts a linear model learns them well and
 retrains in about a minute. SVM and logistic regression are tied (0.781 vs 0.780); we keep logistic regression because it gives
 probabilities, which the dashboard and the self-training step need. The frozen sentence-embedding model loses ~4 points
 because it compresses each excerpt into one 384-number vector. The fine-tuned transformer did badly **because of our
 compute budget, not the method**: on a laptop CPU we could only train on 10% of the data for 2 epochs, and the loss was still
 falling. We report it as a negative result instead of hiding it.
+
+**Assignment 3: the same idea with a GPU and all the data.** Following the feedback, we fine-tuned two multilingual
+transformers on a free Colab T4 GPU with the full training split, the same thresholds rule and the same test set
+([notebook](notebooks/02_colab_finetune_gpu.ipynb), [results](reports/colab_finetune_gpu.json)). **XLM-RoBERTa base is now the
+best model: micro-F1 0.821, macro-F1 0.779**, +4 points over TF-IDF (0.780 / 0.740) and better in 9 of 10 sectors (largest gains:
+livelihoods 0.74 vs 0.67, agriculture 0.65 vs 0.60; logistics is a tie, 0.52). So row 6 failed because of compute, as we said, not the
+method. (Assignment 2's MiniLM checkpoint is stored in a legacy format that current PyTorch refuses to load, so the second
+model is multilingual DistilBERT.)
 
 **The LLM, on all 200 (Claude Opus 5.5).** To finish the test without the DeepSeek quota, Claude Opus 5.5 labelled the
 same 200 excerpts with the same sector definitions, in a Claude Code session, without seeing the true labels
@@ -172,12 +182,20 @@ HumSet has no Turkish or Arabic text, so we machine-translated 300 English test 
 | keyword rules | 0.599 | 0.151 | 0.047 |
 | TF-IDF + LogReg (Assignment 1 model) | **0.792** | 0.336 | 0.200 |
 | multilingual embeddings + LogReg | 0.732 | **0.699** | **0.704** |
-| **app: language router** | **0.792** | **0.695** | **0.704** |
+| app: language router (Assignment 2) | 0.792 | 0.695 | 0.704 |
+| **fine-tuned XLM-RoBERTa, one model** (Assignment 3) | **0.817** | **0.760** | **0.742** |
+| fine-tuned multilingual DistilBERT, one model | 0.818 | 0.543 | 0.590 |
 
 The Assignment 1 model **could not read Turkish or Arabic** (0.34 / 0.20). The app now detects the language and sends
 EN/FR/ES text to TF-IDF and Turkish/Arabic text to the multilingual model, so it keeps the best score in every language
 ([src/sector_model.py](src/sector_model.py) `predict`). Limitation: the test texts are machine translations, which are cleaner than
 real Turkish or Arabic news.
+
+**One model instead of a router (Assignment 3).** The feedback asked whether one multilingual model could replace the router.
+Yes: fine-tuned XLM-RoBERTa, trained only on EN/FR/ES, beats the router in all three languages (EN 0.817 vs 0.792, TR 0.760 vs
+0.695, AR 0.742 vs 0.704). Multilingual DistilBERT, though as good in English, drops to 0.54 / 0.59 in Turkish and Arabic, so
+"multilingual" in the name does not guarantee transfer. Cost: XLM-R needs a GPU to train and is slower on a CPU at inference
+than TF-IDF, so the app still runs the router; switching it to XLM-R is the next step.
 
 ### Need-relative silence
 

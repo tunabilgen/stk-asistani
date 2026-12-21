@@ -1,0 +1,104 @@
+{
+ "xlm-roberta-base": {
+  "model": "FacebookAI/xlm-roberta-base",
+  "epochs": 3,
+  "max_len": 192,
+  "n_train": 89560,
+  "n_test": 12384,
+  "micro_f1": 0.8205,
+  "macro_f1": 0.7793,
+  "per_class_f1": {
+   "food": 0.835,
+   "health": 0.877,
+   "wash": 0.863,
+   "shelter": 0.804,
+   "education": 0.869,
+   "protection": 0.802,
+   "nutrition": 0.833,
+   "livelihoods": 0.742,
+   "agriculture": 0.649,
+   "logistics": 0.519
+  },
+  "by_language": {
+   "en": {
+    "micro_f1": 0.8301,
+    "macro_f1": 0.7781
+   },
+   "es": {
+    "micro_f1": 0.8025,
+    "macro_f1": 0.6986
+   },
+   "fr": {
+    "micro_f1": 0.8087,
+    "macro_f1": 0.7532
+   }
+  },
+  "en_tr_ar": {
+   "en": {
+    "micro_f1": 0.8165,
+    "macro_f1": 0.7663
+   },
+   "tr": {
+    "micro_f1": 0.7601,
+    "macro_f1": 0.6818
+   },
+   "ar": {
+    "micro_f1": 0.7423,
+    "macro_f1": 0.6744
+   }
+  },
+  "minutes": 50.5,
+  "gpu": "Tesla T4"
+ },
+ "distilbert-multilingual": {
+  "model": "distilbert/distilbert-base-multilingual-cased",
+  "epochs": 3,
+  "max_len": 192,
+  "n_train": 89560,
+  "n_test": 12384,
+  "micro_f1": 0.8141,
+  "macro_f1": 0.7737,
+  "per_class_f1": {
+   "food": 0.832,
+   "health": 0.87,
+   "wash": 0.857,
+   "shelter": 0.801,
+   "education": 0.86,
+   "protection": 0.794,
+   "nutrition": 0.831,
+   "livelihoods": 0.724,
+   "agriculture": 0.638,
+   "logistics": 0.531
+  },
+  "by_language": {
+   "en": {
+    "micro_f1": 0.8242,
+    "macro_f1": 0.7759
+   },
+   "es": {
+    "micro_f1": 0.7945,
+    "macro_f1": 0.686
+   },
+   "fr": {
+    "micro_f1": 0.8024,
+    "macro_f1": 0.7439
+   }
+  },
+  "en_tr_ar": {
+   "en": {
+    "micro_f1": 0.8177,
+    "macro_f1": 0.811
+   },
+   "tr": {
+    "micro_f1": 0.5429,
+    "macro_f1": 0.4167
+   },
+   "ar": {
+    "micro_f1": 0.5896,
+    "macro_f1": 0.4408
+   }
+  },
+  "minutes": 24.6,
+  "gpu": "Tesla T4"
+ }
+}

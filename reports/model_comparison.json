@@ -198,5 +198,55 @@
   "n_test": 37,
   "train_seconds": 0,
   "notes": "same excerpts as the LLM row, for a like-for-like comparison"
+ },
+ {
+  "model": "8. Fine-tuned XLM-RoBERTa base (GPU, full data)",
+  "micro_f1": 0.8205,
+  "macro_f1": 0.7793,
+  "per_class_f1": {
+   "food": 0.835,
+   "health": 0.877,
+   "wash": 0.863,
+   "shelter": 0.804,
+   "education": 0.869,
+   "protection": 0.802,
+   "nutrition": 0.833,
+   "livelihoods": 0.742,
+   "agriculture": 0.649,
+   "logistics": 0.519
+  },
+  "by_language_macro_f1": {
+   "en": 0.7781,
+   "es": 0.6986,
+   "fr": 0.7532
+  },
+  "n_test": 12384,
+  "train_seconds": 3030,
+  "notes": "FacebookAI/xlm-roberta-base, 89,560 training excerpts, 3 epochs, max 192 tokens, Colab Tesla T4"
+ },
+ {
+  "model": "9. Fine-tuned multilingual DistilBERT (GPU, full data)",
+  "micro_f1": 0.8141,
+  "macro_f1": 0.7737,
+  "per_class_f1": {
+   "food": 0.832,
+   "health": 0.87,
+   "wash": 0.857,
+   "shelter": 0.801,
+   "education": 0.86,
+   "protection": 0.794,
+   "nutrition": 0.831,
+   "livelihoods": 0.724,
+   "agriculture": 0.638,
+   "logistics": 0.531
+  },
+  "by_language_macro_f1": {
+   "en": 0.7759,
+   "es": 0.686,
+   "fr": 0.7439
+  },
+  "n_test": 12384,
+  "train_seconds": 1476,
+  "notes": "distilbert/distilbert-base-multilingual-cased, 89,560 training excerpts, 3 epochs, max 192 tokens, Colab Tesla T4"
  }
 ]
