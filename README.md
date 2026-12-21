@@ -252,6 +252,12 @@ Yes: fine-tuned XLM-RoBERTa, trained only on EN/FR/ES, beats the router in all t
 "multilingual" in the name does not guarantee transfer. Cost: XLM-R needs a GPU to train and is slower on a CPU at inference
 than TF-IDF, so the app still runs the router; switching it to XLM-R is the next step.
 
+**Real Turkish headlines (Assignment 3).** We took 100 real headlines from our Turkish feeds and labelled their sectors by hand
+(Claude, without seeing the model's output; [file](reports/real_tr_headlines.csv)). Only 6 are humanitarian. The app's model
+gave a sector to 35, so most of its tags on general news are false (2 of 40 sector tags correct). The reason is not the
+language: the model was trained only on humanitarian text and has no "not humanitarian" answer. Machine-translated test
+sets hide this. Fix: a relevance filter before the sector model, trained with ordinary news as negative examples.
+
 ### Need-relative silence
 
 Assignment 1 used *need × (1 − attention)*. That treats 10 articles about a catastrophe the same as 10 articles about a small
