@@ -318,7 +318,7 @@ official OpenCode command-line tool (`opencode run`), so the repository contains
    bundled with the desktop app automatically; elsewhere set `OPENCODE_BIN` if `opencode` is not on PATH.
 2. Put `LLM_ENGINE=opencode` in `.env`. The free model needed no login in our tests; for paid models run `opencode auth login`.
 
-Alternatives in [.env.example](.env.example): OpenCode Go or OpenRouter (key in your local `.env`, which git ignores).
+Alternatives in [.env.example](.env.example): OpenCode Go or OpenRouter (key in your local `.env`, which git ignores), or for a local demo `LLM_ENGINE=claude`, which runs your own signed-in Claude Code CLI (`claude -p`, no tools) and labels drafts `claude-code/<model>`. The repository default is no LLM engine connected.
 If the LLM is unreachable (e.g. the free daily quota is used up), the app shows the last saved draft for that country
 from [data/llm_drafts/](data/llm_drafts/), labelled with the model that wrote it and re-checked by the validator. Sudan (TR)
 was written by DeepSeek V4.1 Flash; Sudan (EN), South Sudan, DR Congo, Somalia and Palestine (TR) were written by Claude Opus 5.5

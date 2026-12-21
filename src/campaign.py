@@ -18,8 +18,8 @@ import time
 
 import requests
 
-from src.config import (LLM_API_KEY, LLM_BASE_URL, LLM_ENGINE, LLM_FALLBACK_MODELS, LLM_MODEL, OPENCODE_MODEL,
-                        ROOT, SECTORS, USER_AGENT)
+from src.config import (CLAUDE_MODEL, LLM_API_KEY, LLM_BASE_URL, LLM_ENGINE, LLM_FALLBACK_MODELS, LLM_MODEL,
+                        OPENCODE_MODEL, ROOT, SECTORS, USER_AGENT)
 
 DRAFTS = ROOT / "data" / "llm_drafts"  # last real LLM campaign per country+language, shown if the LLM is unreachable
 
@@ -31,7 +31,8 @@ _OPENCODE_CONFIG = json.dumps({"$schema": "https://opencode.ai/config.json",
                                          "glob": False, "list": False, "patch": False, "webfetch": False}})
 
 
-NO_LLM = "No LLM configured (.env: LLM_API_KEY, or LLM_ENGINE=opencode with OpenCode installed); template used."
+NO_LLM = ("No LLM configured (.env: LLM_API_KEY, or LLM_ENGINE=opencode / claude with that CLI installed); "
+          "template used.")
 
 
 def _opencode_bin() -> str | None:
@@ -44,11 +45,53 @@ def _opencode_bin() -> str | None:
 
 
 def llm_available() -> bool:
-    return bool(_opencode_bin()) if LLM_ENGINE == "opencode" else bool(LLM_API_KEY)
+    if LLM_ENGINE == "opencode":
+        return bool(_opencode_bin())
+    if LLM_ENGINE == "claude":
+        return bool(shutil.which("claude"))
+    return bool(LLM_API_KEY)
 
 
 def llm_models() -> list[str]:
-    return [OPENCODE_MODEL] if LLM_ENGINE == "opencode" else [LLM_MODEL, *LLM_FALLBACK_MODELS]
+    if LLM_ENGINE == "opencode":
+        return [OPENCODE_MODEL]
+    if LLM_ENGINE == "claude":
+        return [f"claude-code/{CLAUDE_MODEL}"]
+    return [LLM_MODEL, *LLM_FALLBACK_MODELS]
+
+
+def _run(cmd: list[str], timeout: int, stdin: str | None = None, cwd: str | None = None, env=None):
+    """subprocess.run with a timeout that also ends child processes. On Windows the npm launchers start
+    a child that keeps the pipes open, so a plain kill left the request hanging long after the timeout."""
+    p = subprocess.Popen(cmd, cwd=cwd, env=env, stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.PIPE,
+                         text=True, encoding="utf-8")
+    try:
+        out, err = p.communicate(stdin, timeout=timeout)
+    except subprocess.TimeoutExpired:
+        if os.name == "nt":
+            subprocess.run(["taskkill", "/T", "/F", "/PID", str(p.pid)], capture_output=True)
+        else:
+            p.kill()
+        p.communicate()
+        raise
+    return subprocess.CompletedProcess(cmd, p.returncode, out, err)
+
+
+def _claude(system: str, user: str, model: str, timeout: int) -> str:
+    """Local Claude Code CLI in print mode: no tools, no MCP servers, empty temporary folder, prompt via stdin."""
+    prompt = f"{system}\n\nReply with the JSON only.\n\n{user}"
+    with tempfile.TemporaryDirectory() as tmp:
+        p = _run([shutil.which("claude"), "-p", "--output-format", "json", "--model", model.split("/", 1)[-1],
+                  "--tools", "", "--strict-mcp-config", "--no-session-persistence",
+                  "--system-prompt", "You write JSON for an NGO tool. Follow the instructions in the message."],
+                 timeout, stdin=prompt, cwd=tmp)
+    try:
+        res = json.loads(p.stdout)
+    except ValueError:
+        raise RuntimeError(p.stderr.strip()[-300:] or f"claude exit {p.returncode}")
+    if p.returncode != 0 or res.get("is_error"):
+        raise RuntimeError(str(res.get("result") or p.stderr)[-300:])
+    return res["result"]
 
 
 def _texts(obj):
@@ -67,8 +110,7 @@ def _opencode(system: str, user: str, model: str, timeout: int) -> str:
     prompt = f"{system}\n\nDo not use any tools. Reply with the JSON only.\n\n{user}"
     env = {**os.environ, "OPENCODE_CONFIG_CONTENT": _OPENCODE_CONFIG}
     with tempfile.TemporaryDirectory() as tmp:
-        p = subprocess.run([_opencode_bin(), "run", "-m", model, "--format", "json", prompt],
-                           cwd=tmp, env=env, capture_output=True, text=True, encoding="utf-8", timeout=timeout)
+        p = _run([_opencode_bin(), "run", "-m", model, "--format", "json", prompt], timeout, cwd=tmp, env=env)
     events = []
     for line in p.stdout.splitlines():
         try:
@@ -87,7 +129,8 @@ PAUSE_MIN = {"limit": 12 * 60, "timeout": 60}  # skip the LLM after a quota erro
 
 def _paused_until() -> float:
     try:
-        return json.loads(PAUSE_FILE.read_text(encoding="utf-8"))["until"]
+        d = json.loads(PAUSE_FILE.read_text(encoding="utf-8"))
+        return d["until"] if d.get("engine", "opencode") == LLM_ENGINE else 0.0  # a pause belongs to one engine
     except (OSError, ValueError, KeyError):
         return 0.0
 
@@ -96,14 +139,15 @@ def _chat(system: str, user: str, model: str, temperature: float, max_tokens: in
     if time.time() < _paused_until():
         raise RuntimeError(f"paused after a quota/timeout error, retry after "
                            f"{time.strftime('%H:%M', time.localtime(_paused_until()))}")
-    if LLM_ENGINE == "opencode":
+    if LLM_ENGINE in ("opencode", "claude"):
         try:
-            text = _opencode(system, user, model, timeout)
+            text = (_opencode if LLM_ENGINE == "opencode" else _claude)(system, user, model, timeout)
         except Exception as e:
             kind = "timeout" if isinstance(e, subprocess.TimeoutExpired) else "limit" if "limit" in str(e).lower() else None
             if kind:  # the free OpenCode quota resets after about 12 hours
                 PAUSE_FILE.parent.mkdir(parents=True, exist_ok=True)
-                PAUSE_FILE.write_text(json.dumps({"until": time.time() + PAUSE_MIN[kind] * 60, "reason": str(e)[:200]}),
+                PAUSE_FILE.write_text(json.dumps({"until": time.time() + PAUSE_MIN[kind] * 60, "engine": LLM_ENGINE,
+                                                  "reason": str(e)[:200]}),
                                       encoding="utf-8")
             raise
     else:

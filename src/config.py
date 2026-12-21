@@ -34,6 +34,8 @@ LLM_FALLBACK_MODELS = [m for m in os.getenv(
 # (`opencode run`), which is how OpenCode Zen's free models may be used. No key in .env needed then.
 LLM_ENGINE = os.getenv("LLM_ENGINE", "api").lower()
 OPENCODE_MODEL = os.getenv("OPENCODE_MODEL", "opencode/deepseek-v4.1-flash-free")
+# "claude" = run the local Claude Code CLI (`claude -p`) with the user's own login; local use only, off by default
+CLAUDE_MODEL = os.getenv("CLAUDE_MODEL", "sonnet")
 LLM_API_KEY = os.getenv("LLM_API_KEY") or os.getenv("OPENROUTER_API_KEY") \
     or os.getenv("OPENCODE_API_KEY", "")
 
