@@ -32,7 +32,7 @@
 <div class="meta">AI for the SDGs · Capstone · Group 6: Ufuk Gündoğar, Tuna Bilgen · 21 December 2026</div>
 <div class="box">
 <b>GitHub repository (code, data, README):</b> <a href="https://github.com/tunabilgen/stk-asistani">https://github.com/tunabilgen/stk-asistani</a><br>
-<b>Supporting documents in the repository:</b> <a href="https://github.com/tunabilgen/stk-asistani/blob/main/docs/persona_tests.md">persona tests</a> ·
+<b>Supporting documents in the repository:</b> <a href="https://github.com/tunabilgen/stk-asistani/blob/main/docs/persona_tests.md">persona scenarios (run by Claude)</a> ·
 <a href="https://github.com/tunabilgen/stk-asistani/blob/main/docs/error_bias_log.md">error and bias log (20 items)</a> ·
 <a href="https://github.com/tunabilgen/stk-asistani/blob/main/docs/ngo_interview_guide.md">NGO interview guide</a> ·
 <a href="https://github.com/tunabilgen/stk-asistani/blob/main/notebooks/02_colab_finetune_gpu.ipynb">Colab GPU notebook</a>
@@ -54,7 +54,7 @@ Palestine, NASA EONET, USGS) and 28 news feeds → a sector classifier → count
 <tr><td>Fine-tune the transformer on a Colab GPU with the full data</td><td>XLM-RoBERTa base and multilingual DistilBERT on all 89,560 training excerpts (T4 GPU). <b>XLM-RoBERTa is now our best model</b> (micro-F1 0.821 vs 0.780 for TF-IDF).</td><td>3</td></tr>
 <tr><td>Try XLM-RoBERTa as a single model instead of the language router</td><td>One XLM-RoBERTa model <b>beats the router in English, Turkish and Arabic</b>.</td><td>3</td></tr>
 <tr><td>Sensitivity analysis of the weights (required)</td><td>Both rankings perturbed 2,000 times; weights, need recipe, outlet list and time window.</td><td>4</td></tr>
-<tr><td>NGO interviews if possible, persona tests</td><td>Four persona tests (they found five real problems); interview guide written for the team.</td><td>6</td></tr>
+<tr><td>NGO interviews if possible, persona tests</td><td>Not done with people. Four scripted persona scenarios, run by our AI assistant (Claude), found five problems; interview guide written for the team.</td><td>6</td></tr>
 <tr><td>(our own plan) How media report deaths</td><td>Framing analysis of death headlines, validated on 100 hand-labelled headlines.</td><td>5</td></tr>
 <tr><td>(our own plan) Arabic sources; real Turkish text</td><td>Two Arabic outlets with an Arabic gazetteer; the classifier checked on 100 real Turkish headlines.</td><td>3, 7</td></tr>
 </table>
@@ -127,11 +127,12 @@ So we do not find the "Ukrainians are killed, Palestinians die" pattern in headl
 not analyse; whether victims are named and who is quoted also need full text.</li>
 </ul>
 
-<h2>6) Testing with users: persona tests and interviews</h2>
+<h2>6) Testing with users: scripted persona scenarios and interviews</h2>
 <p>We could not yet arrange interviews with NGO staff. The <a href="https://github.com/tunabilgen/stk-asistani/blob/main/docs/ngo_interview_guide.md">interview guide</a>
 (consent text, four tasks with the tool, judgement questions, anonymous notes) is ready, and the interviews are run by our team.
-Meanwhile we played four users ourselves, each with the settings they would choose, and checked the output against
-the largest crises in OCHA's Global Humanitarian Overview. This is weaker than a real user test because we know how the tool works.</p>
+We also did not run user tests ourselves. Instead, our AI assistant (Claude) ran four scripted persona scenarios (<code>src/personas.py</code>):
+each applies the settings a typical user would choose, and the output is checked against the largest crises in OCHA's Global
+Humanitarian Overview. No person used the tool, so this is a check of the ranking, not a user test.</p>
 <table>
 <tr><th>persona</th><th>top 10 (abridged)</th><th>what we learned</th></tr>
 <tr><td>small Turkish NGO, food + shelter</td><td>Palestine, Sudan, Yemen, DR Congo, Somalia, Nigeria, Burundi, …</td><td>useful, but Afghanistan #21, Myanmar #30, Ethiopia #39</td></tr>
@@ -165,7 +166,7 @@ the tool yet.</p>
 better than everything we tried before, in every language. The rankings are stable against our own weights at the top, and fragile
 around rank 10. And beyond how little Sudan is covered, its deaths are reported without a perpetrator. Next: (1) serve XLM-RoBERTa in the
 app instead of the router; (2) add people in need and log scaling to the need score; (3) add a relevance filter before the sector
-model; (4) run the NGO interviews and repeat the persona tasks with real users.</p>
+model; (4) run the NGO interviews and run the persona tasks with real users.</p>
 
 </body>
 </html>

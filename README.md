@@ -101,7 +101,7 @@ and **0%** to Sudan, DR Congo, Somalia, Syria and Lebanon. See [reports/eda_summ
 
 **Final report (PDF):** [docs/gundogar_bilgen_assignment3.pdf](docs/gundogar_bilgen_assignment3.pdf) · **Slides (PDF):** [docs/final_presentation_slides.pdf](docs/final_presentation_slides.pdf)
 
-Full write-ups: [persona tests](docs/persona_tests.md) · [NGO interview guide](docs/ngo_interview_guide.md) ·
+Full write-ups: [persona scenarios](docs/persona_tests.md) · [NGO interview guide](docs/ngo_interview_guide.md) ·
 [error and bias log](docs/error_bias_log.md). Numbers: [reports/colab_finetune_gpu.json](reports/colab_finetune_gpu.json),
 [reports/sensitivity.json](reports/sensitivity.json), [reports/framing.json](reports/framing.json), [reports/personas.json](reports/personas.json).
 
@@ -111,7 +111,7 @@ Full write-ups: [persona tests](docs/persona_tests.md) · [NGO interview guide](
 | Try XLM-RoBERTa as one model instead of the language router | It **beats the router in all three languages** (EN 0.817 / TR 0.760 / AR 0.742 vs 0.792 / 0.695 / 0.704). See *Turkish and Arabic*. |
 | Sensitivity analysis of the weights (must) | Done for both rankings, below. |
 | (our plan) Arabic news sources | Al Jazeera Arabic and Al-Araby Al-Jadeed added, with an Arabic place-name list that handles attached prefixes (*للسودان* → Sudan, *جنوب السودان* → South Sudan). On a live test 76 of 187 Al-Araby headlines were tagged with a country. |
-| NGO interview if possible, plus persona tests | Four persona tests done (they found five real problems). Interview guide written; interviews are run by the team. |
+| NGO interview if possible, plus persona tests | Not done with people. Four scripted persona scenarios, run by our AI assistant (Claude), found five problems. Interview guide written; interviews are run by the team. |
 
 ### Sensitivity of the rankings
 
@@ -384,5 +384,5 @@ src/eda.py             figures + reports/eda_summary.md
 web/                   MapLibre GL map UI
 data/llm_drafts/       saved, labelled LLM campaign drafts (shown when the LLM is unreachable)
 data/regions/          saved province profiles (top 32 countries) so Project ideas works in a fresh clone
-docs/                  reports, scripts, persona tests, NGO interview guide, error and bias log
+docs/                  reports, persona scenarios, NGO interview guide, error and bias log
 ```

@@ -1,8 +1,9 @@
 # Persona (scenario) tests — Assignment 3
 
-**What this is and is not.** We could not yet test the tool with real NGO staff, so we played four typical users ourselves
-and checked whether the output would help them. This is weaker than a user test: we know how the tool works, so we cannot
-see where a new user gets confused. The interview guide for real users is in [ngo_interview_guide.md](ngo_interview_guide.md).
+**What this is and is not.** We could not yet test the tool with real NGO staff, and we did not run user tests ourselves either.
+These four scenarios were scripted and run by our AI assistant (Claude): each applies the settings a typical user would choose,
+and the output is checked against OCHA's largest crises. No person used the tool, so this is a check of the ranking, not a user test:
+it cannot show where a new user gets confused. The interview guide for real users is in [ngo_interview_guide.md](ngo_interview_guide.md).
 Reproduce: `python -m src.personas` → [reports/personas.json](../reports/personas.json).
 
 **Check used.** OCHA's Global Humanitarian Overview lists the largest crises by people in need. An expert would expect
