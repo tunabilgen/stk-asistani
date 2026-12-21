@@ -99,7 +99,7 @@ and **0%** to Sudan, DR Congo, Somalia, Syria and Lebanon. See [reports/eda_summ
 
 ## Assignment 3 — what changed after the Assignment 2 feedback
 
-**Final report (PDF):** [docs/gundogar_bilgen_assignment3.pdf](docs/gundogar_bilgen_assignment3.pdf) · **Video:** *link to be added*
+**Final report (PDF):** [docs/gundogar_bilgen_assignment3.pdf](docs/gundogar_bilgen_assignment3.pdf) · **Slides (PDF):** [docs/final_presentation_slides.pdf](docs/final_presentation_slides.pdf)
 
 Full write-ups: [persona tests](docs/persona_tests.md) · [NGO interview guide](docs/ngo_interview_guide.md) ·
 [error and bias log](docs/error_bias_log.md). Numbers: [reports/colab_finetune_gpu.json](reports/colab_finetune_gpu.json),
