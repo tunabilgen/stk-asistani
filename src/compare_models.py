@@ -256,7 +256,7 @@ def report():
         ax.text(r["macro_f1"] + 0.005, yy - 0.2, f"{r['macro_f1']:.3f}", va="center", fontsize=8)
     ax.set_yticks(y, [r["model"] for r in full], fontsize=9)
     ax.set_xlim(0, 1); ax.set_xlabel(f"F1 on the HumSet test set ({full[0]['n_test']:,} excerpts)")
-    ax.legend(loc="lower right", frameon=False); ax.spines[["top", "right"]].set_visible(False)
+    ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.09), ncol=2, frameon=False); ax.spines[["top", "right"]].set_visible(False)
     fig.tight_layout(); fig.savefig(FIGURES / "model_comparison.png", dpi=160)
     print("saved", FIGURES / "model_comparison.png")
 

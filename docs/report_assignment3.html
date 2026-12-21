@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Assignment 3 Final Report — STK Asistanı</title>
+<style>
+  @page { size: A4; margin: 15mm 17mm 14mm 17mm; }
+  body { font-family: "Times New Roman", Times, serif; font-size: 10.6pt; line-height: 1.3; color: #111; }
+  h1 { font-size: 15pt; margin: 0 0 2pt; }
+  h2 { font-size: 12.5pt; margin: 9pt 0 3pt; break-after: avoid; }
+  h3 { font-size: 11pt; margin: 6pt 0 2pt; break-after: avoid; }
+  p { margin: 0 0 4pt; text-align: justify; }
+  ol, ul { margin: 1pt 0 4pt; padding-left: 18pt; }
+  li { margin-bottom: 1pt; }
+  table { border-collapse: collapse; width: 100%; font-size: 9pt; margin: 2pt 0 5pt; break-inside: avoid; }
+  th, td { border: 1px solid #aaa; padding: 2pt 4pt; text-align: left; vertical-align: top; }
+  th { background: #eee; }
+  td.n { text-align: right; white-space: nowrap; }
+  figure { margin: 3pt 0 4pt; text-align: center; break-inside: avoid; }
+  figure img { max-width: 100%; }
+  figcaption { font-size: 8.5pt; color: #333; }
+  .box { border: 1px solid #999; padding: 4pt 7pt; margin: 4pt 0 5pt; font-size: 10pt; background: #fafafa; break-inside: avoid; }
+  .meta { font-size: 10pt; margin-bottom: 6pt; }
+  a { color: #1a4fa0; }
+  code { font-family: Consolas, monospace; font-size: 8.8pt; }
+  b.hl { background: #fff2b3; }
+</style>
+</head>
+<body>
+
+<h1>STK Asistanı — Assignment 3: Final Report</h1>
+<div class="meta">AI for the SDGs · Capstone · Group 6: Ufuk Gündoğar, Tuna Bilgen · 21 December 2026</div>
+<div class="box">
+<b>GitHub repository (code, data, README):</b> <a href="https://github.com/tunabilgen/stk-asistani">https://github.com/tunabilgen/stk-asistani</a><br>
+<b>Video (~5 min):</b> <b class="hl">[link to be added]</b><br>
+<b>Supporting documents in the repository:</b> <a href="https://github.com/tunabilgen/stk-asistani/blob/main/docs/persona_tests.md">persona tests</a> ·
+<a href="https://github.com/tunabilgen/stk-asistani/blob/main/docs/error_bias_log.md">error and bias log (20 items)</a> ·
+<a href="https://github.com/tunabilgen/stk-asistani/blob/main/docs/ngo_interview_guide.md">NGO interview guide</a> ·
+<a href="https://github.com/tunabilgen/stk-asistani/blob/main/notebooks/02_colab_finetune_gpu.ipynb">Colab GPU notebook</a>
+</div>
+
+<h2>1) Problem, users and SDGs</h2>
+<p>Small and medium NGOs decide where to campaign largely from what they see in the news, and the news follows its own
+interests, not human need. STK Asistanı ranks crises by need and by how much of the coverage they deserve they actually get,
+then helps an NGO plan a campaign there: sector need, province-level project ideas, verified partner candidates and an
+LLM-drafted campaign that a human approves. It serves <b>SDG 17.17</b> (effective civil-society partnerships) and, through
+the crises it surfaces, <b>16.1</b> (reduce violence and related deaths), <b>2.1</b> (end hunger) and <b>1.5 / 11.5</b>
+(resilience to disasters). The pipeline: independent data (UCDP conflict deaths, Global Hunger Index, IFRC appeals, Tech for
+Palestine, NASA EONET, USGS) and 28 news feeds → a sector classifier → country scores → an interactive map with a
+<i>Silence</i>, <i>Priority</i> and <i>Worsening</i> view → campaign drafts.</p>
+
+<h2>2) What we changed after the Assignment 2 feedback</h2>
+<table>
+<tr><th style="width:31%">feedback</th><th>what we did</th><th style="width:9%">section</th></tr>
+<tr><td>Fine-tune the transformer on a Colab GPU with the full data</td><td>XLM-RoBERTa base and multilingual DistilBERT on all 89,560 training excerpts (T4 GPU). <b>XLM-RoBERTa is now our best model</b> (micro-F1 0.821 vs 0.780 for TF-IDF).</td><td>3</td></tr>
+<tr><td>Try XLM-RoBERTa as a single model instead of the language router</td><td>One XLM-RoBERTa model <b>beats the router in English, Turkish and Arabic</b>.</td><td>3</td></tr>
+<tr><td>Sensitivity analysis of the weights (required)</td><td>Both rankings perturbed 2,000 times; weights, need recipe, outlet list and time window.</td><td>4</td></tr>
+<tr><td>NGO interviews if possible, persona tests</td><td>Four persona tests (they found five real problems); interview guide written for the team.</td><td>6</td></tr>
+<tr><td>(our own plan) How media report deaths</td><td>Framing analysis of death headlines, validated on 100 hand-labelled headlines.</td><td>5</td></tr>
+<tr><td>(our own plan) Arabic sources; real Turkish text</td><td>Two Arabic outlets with an Arabic gazetteer; the classifier checked on 100 real Turkish headlines.</td><td>3, 7</td></tr>
+</table>
+
+<h2>3) Model design: the sector classifier</h2>
+<p><b>Task.</b> Multi-label classification of humanitarian text into 10 sectors, trained on HumSet (EN/FR/ES). All models
+share one protocol: the same train/validation/test split, per-sector thresholds tuned on validation, and one run on the 12,384-excerpt
+test set. We report micro-F1 (all decisions pooled) and macro-F1 (the 10 sectors weighted equally, so rare sectors count).</p>
+<figure><img src="../reports/figures/model_comparison.png" style="width:74%"><figcaption>Fig. 1 — Sector classifier, HumSet test set. Rows 8–9 are new in Assignment 3. (The LLM rows, scored on 200 excerpts, are in the README.)</figcaption></figure>
+<p><b>GPU fine-tuning.</b> In Assignment 2 the fine-tuned transformer failed (0.41) because a laptop CPU allowed only 12,000 excerpts
+and 2 epochs; we said the cause was compute, not the method. With a Colab T4, the full training split and 3 epochs (AdamW, linear
+warm-up, mixed precision, class-weighted loss), <b>XLM-RoBERTa reaches micro-F1 0.821 / macro-F1 0.779</b> in 51 minutes: +4
+points over TF-IDF, better in 9 of 10 sectors, most in livelihoods (0.74 vs 0.67) and agriculture (0.65 vs 0.60); logistics
+stays the weakest sector for every model (0.52). Multilingual DistilBERT is close (0.814 / 0.774) at half the training time.
+(Assignment 2's MiniLM checkpoint uses a legacy file format that current PyTorch refuses to load for security reasons, so
+DistilBERT replaced it.)</p>
+<p><b>One model instead of a router.</b> HumSet has no Turkish or Arabic, so in Assignment 2 we built a router: TF-IDF for
+EN/FR/ES, a multilingual embedding model for TR/AR. The same 300 machine-translated test excerpts now show:</p>
+<table>
+<tr><th>micro-F1 on 300 excerpts</th><th>English</th><th>Turkish</th><th>Arabic</th></tr>
+<tr><td>TF-IDF + LogReg (Assignment 1 model)</td><td class="n">0.792</td><td class="n">0.336</td><td class="n">0.200</td></tr>
+<tr><td>language router (Assignment 2, in the app)</td><td class="n">0.792</td><td class="n">0.695</td><td class="n">0.704</td></tr>
+<tr><td><b>fine-tuned XLM-RoBERTa, one model</b></td><td class="n"><b>0.817</b></td><td class="n"><b>0.760</b></td><td class="n"><b>0.742</b></td></tr>
+<tr><td>fine-tuned multilingual DistilBERT, one model</td><td class="n">0.818</td><td class="n">0.543</td><td class="n">0.590</td></tr>
+</table>
+<p>XLM-RoBERTa never saw a Turkish or Arabic training example and still beats the router in all three languages, so the
+instructor's suggestion was right. DistilBERT is as good in English but collapses in Turkish and Arabic: "multilingual"
+pre-training does not by itself transfer a task across languages. The app still runs the router, because XLM-RoBERTa needs a GPU
+to train and is slower than TF-IDF on a laptop CPU; replacing the router is our first next step.</p>
+<p><b>Real Turkish headlines.</b> Machine translations are cleaner than real news, so we labelled the sectors of 100 real headlines
+from our Turkish feeds by hand (Claude, without seeing the model output). Only 6 are humanitarian, yet the app's model gave a
+sector to 35: 2 of its 40 tags are correct. The cause is not the language: the model was trained only on humanitarian text
+and has no "not humanitarian" answer. These tags are shown on news items but do not enter the ranking. The fix is a relevance
+filter trained with ordinary news as negatives. Clean test sets hid this problem; only real input showed it.</p>
+
+<h2>4) Sensitivity analysis of the rankings</h2>
+<p>Every weight in the tool is our choice, so we measured how much the rankings depend on those choices. We compared each
+perturbed ranking with the default by Spearman ρ (whole ranking) and by how many of the default top 10 stay in the top 10.</p>
+<table>
+<tr><th>what we changed</th><th>ρ median / worst</th><th>top 10 kept, median / worst</th></tr>
+<tr><td>Priority: all 7 user weights × random 0.5–1.5 (2,000 draws)</td><td class="n">0.986 / 0.866</td><td class="n">10 / 7</td></tr>
+<tr><td>Priority: one weight at a time set to 0, ½ or ×2</td><td class="n">worst 0.868 (sector = 0)</td><td class="n">worst 7 (aid gap = 0)</td></tr>
+<tr><td>Silence: the three need-recipe weights × random 0.5–1.5 (2,000 draws)</td><td class="n">1.000 / 0.997</td><td class="n">10 / 9</td></tr>
+<tr><td>Silence: leave out one of the 14 Western outlets</td><td class="n">worst 0.986</td><td class="n">worst 9</td></tr>
+<tr><td>Silence: only the first or only the last 15 days</td><td class="n">0.961 / 0.979</td><td class="n">9 / 9</td></tr>
+</table>
+<figure><img src="../reports/figures/sensitivity_ranks.png" style="width:88%"><figcaption>Fig. 2 — Rank of each default top-10 country across 2,000 random weightings (bar = 5th–95th percentile).</figcaption></figure>
+<p><b>Reading.</b> The top six of the priority ranking (Palestine, Sudan, Yemen, DR Congo, Somalia, Nigeria) stay in the top 10 in every
+draw; ranks 9–10 are fragile (Syria 86% of draws, South Sudan 78%). The silence ranking depends far more on the data than on our
+weights; its only unstable entry is Timor-Leste (63%). We therefore present the output as "these are the top crises", not as an exact
+order, and the interface shows the weights so users can see what drives a rank. High stability is not the same as correctness:
+section 6 shows errors that every weighting shares.</p>
+
+<h2>5) Framing: how do headlines report deaths?</h2>
+<p>Assignment 2 measured <i>how much</i> media cover each crisis. Our core question is also <i>how</i>: are some victims reported
+without anyone being responsible? For every headline about deaths in Palestine, Ukraine or Sudan we classify one of three frames:
+the killer is named ("Israeli strike kills 4", "Russian attack kills 14"); "killed" but nobody named ("drone strike kills 36");
+or no killing verb at all ("100 dead", "died"). Transparent rules in English and Turkish were applied to 41 RSS headlines and 792
+GDELT headlines (read from the URL) of the same 30 days. <b>Validation:</b> the rules agree with 100 hand-labelled headlines in
+93% of cases (disagreements: natural deaths counted, "deadly attack" missed); URL and full headline give the same frame in 78%.
+We chose rules over an LLM labeller (our Assignment 2 plan) because they are reproducible and free of quota limits.</p>
+<figure><img src="../reports/figures/framing.png" style="width:80%"><figcaption>Fig. 3 — Frames in death headlines, by conflict and outlet group (groups with n ≥ 25).</figcaption></figure>
+<ul>
+<li><b>Sudan's dead have no killer.</b> Only <b>15%</b> of Sudan death headlines name who killed (95% CI 10–22%), against 70% for Palestine
+and 66% for Ukraine, and the pattern holds in Western (2 of 8), Arab (4 of 20) and other outlets. Sudan is also first in our
+silence ranking: it gets 10% of the coverage its need would justify, and when it is covered, responsibility is usually missing.</li>
+<li><b>No clear Western gap on Palestine in headlines.</b> Western outlets name the killer in 64% of Palestine death headlines (n=28),
+Arab outlets in 74%, Turkish outlets in 87%; the intervals overlap. Western outlets also name Russia less often for Ukraine (53%, n=74).
+So we do not find the "Ukrainians are killed, Palestinians die" pattern in headlines. It may exist in article text, which we did
+not analyse; whether victims are named and who is quoted also need full text.</li>
+</ul>
+
+<h2>6) Testing with users: persona tests and interviews</h2>
+<p>We could not yet arrange interviews with NGO staff. The <a href="https://github.com/tunabilgen/stk-asistani/blob/main/docs/ngo_interview_guide.md">interview guide</a>
+(consent text, four tasks with the tool, judgement questions, anonymous notes) is ready, and the interviews are run by our team.
+Meanwhile we played four users ourselves, each with the settings they would choose, and checked the output against
+the largest crises in OCHA's Global Humanitarian Overview. This is weaker than a real user test because we know how the tool works.</p>
+<table>
+<tr><th>persona</th><th>top 10 (abridged)</th><th>what we learned</th></tr>
+<tr><td>small Turkish NGO, food + shelter</td><td>Palestine, Sudan, Yemen, DR Congo, Somalia, Nigeria, Burundi, …</td><td>useful, but Afghanistan #21, Myanmar #30, Ethiopia #39</td></tr>
+<tr><td>international NGO, health/WASH/nutrition</td><td>the same 10 countries</td><td>sector choice changes nothing in the top 10</td></tr>
+<tr><td>donor, aid-gap and neglect weights at max</td><td>Palestine, Sudan, DR Congo, Yemen, Somalia, …, Haiti</td><td>underfunded African crises rise, as intended</td></tr>
+<tr><td>journalist, silence view</td><td>Sudan, Burundi, South Sudan, DR Congo, Somalia, Chad, …, Timor-Leste</td><td>mostly right; Timor-Leste is chronic hunger, not a crisis</td></tr>
+</table>
+<p>The causes: (1) need is measured as <i>rates</i> (per 100k, hunger index) without the number of people affected, so large
+crises rank too low; (2) conflict intensity is divided by the maximum (Ukraine = 1.0), which squeezes other wars (Myanmar 0.03);
+(3) every sector's need is a different mix of the same three indicators, so a food NGO and a health NGO see the same list;
+(4) coverage counts articles whatever they say: Yemen looks well covered, but only 2 of its 47 Western articles have aid or hunger
+words in the URL, the rest are about the Iran war. None of these showed up in the sensitivity analysis, because all weightings share them.</p>
+
+<h2>7) Ethics, bias and limitations</h2>
+<p>We keep an <a href="https://github.com/tunabilgen/stk-asistani/blob/main/docs/error_bias_log.md">error and bias log</a> of 20 problems
+found since Assignment 1, with how each was found and its status. Fixed earlier: GDELT's geocoder filing Gaza stories under Israel,
+home-country news counted as foreign coverage, earthquakes in rich countries scored as emergencies, and a classifier that could not
+read Turkish or Arabic. Key safeguards: the ranking uses only independent sources (UN data serves as a benchmark, never as an input);
+every figure names its source; missing data is shown, not scored as zero; the LLM may use only the facts we pass, a validator
+checks every number and partner name, a human approves every draft, and drafts written by Claude after the free DeepSeek quota ran
+out are labelled as such. The example profile excludes Israel, a value choice copied from many Turkish NGOs; excluded countries
+appear grey with "out of scope by NGO policy" and the data is not altered. Two Arabic-language outlets (Al Jazeera Arabic,
+Al-Araby Al-Jadeed) are now connected with an Arabic place-name list; they enter the data from the next update.</p>
+<p><b>Open limitations.</b> The rates-not-people and max-scaling problems (section 6); out-of-domain sector tags (section 3); Turkish
+and Arabic accuracy is measured on translations; "Western media" is 24 English-language outlets we chose; framing uses headlines
+only, and its validation labels were made by Claude (blind to the rules) and still need a check by us; no real NGO user has tested
+the tool yet.</p>
+
+<h2>8) Conclusion and next steps</h2>
+<p>The tool works end to end on live data, and Assignment 3 made it more honest about what it knows. A single XLM-RoBERTa model is
+better than everything we tried before, in every language. The rankings are stable against our own weights at the top, and fragile
+around rank 10. And beyond how little Sudan is covered, its deaths are reported without a perpetrator. Next: (1) serve XLM-RoBERTa in the
+app instead of the router; (2) add people in need and log scaling to the need score; (3) add a relevance filter before the sector
+model; (4) run the NGO interviews and repeat the persona tasks with real users.</p>
+
+</body>
+</html>
