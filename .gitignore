@@ -27,3 +27,7 @@ models/self_train_run*.txt
 
 # run logs
 reports/_*.log
+
+# Presentation and video scripts stay local
+docs/presentation_script*.md
+docs/video_script*.md
