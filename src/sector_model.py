@@ -8,6 +8,7 @@ import json
 import re
 import sys
 import time
+from importlib.util import find_spec
 
 import joblib
 import numpy as np
@@ -200,7 +201,7 @@ def predict(texts: list[str]) -> list[dict]:
     m = load()
     langs = [detect_lang(t) for t in texts]
     out = [None] * len(texts)
-    ml_idx = [i for i, l in enumerate(langs) if l != "latin"] if ML_MODEL_PATH.exists() else []
+    ml_idx = [i for i, l in enumerate(langs) if l != "latin"] if ML_MODEL_PATH.exists() and find_spec("sentence_transformers") else []
     groups = [(m, [i for i in range(len(texts)) if i not in set(ml_idx)], "tfidf")]
     if ml_idx:
         mm, pr = _proba_multilingual([texts[i] for i in ml_idx])

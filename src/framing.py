@@ -9,7 +9,7 @@ Topics: Palestine, Ukraine, Sudan (the three large conflicts in our window). Out
 Corpora
   RSS   data/final/news_labelled.csv   2,026 full headlines (EN + TR), 30 Sep - 30 Oct 2026
   GDELT data/processed/gdelt_articles.parquet   URL slugs of 30 days (slugs usually repeat the headline)
-Validation: reports/framing_validation.csv, 100 RSS headlines labelled by hand vs these rules.
+Validation: reports/framing_validation.csv, 100 RSS headlines labelled one by one by Claude (blind to the rules) vs these rules.
 
 Usage:  python -m src.framing   -> reports/framing.json, reports/figures/framing.png
 """

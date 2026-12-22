@@ -64,7 +64,7 @@ const I18N = {
     sRadius: "Doğrudan müdahale yarıçapı", sWeights: "Önceliklendirme ağırlıkları",
     wAcute: "Güncel afet / acil", wProt: "Süregelen mağduriyet", wSector: "Alanımdaki ihtiyaç", wTrend: "Kötüleşen kriz bonusu",
     wAid: "Kişi başı yardım açığı", wNeglect: "Fonlama açığı (IFRC)", wForgot: "Görmezden gelinen kriz bonusu", sReset: "Varsayılana dön",
-    sModel: "Model ve veri", refresh: "Canlı veriyi yenile", refreshing: "Yenileniyor…",
+    sModel: "Model ve veri", refresh: "Canlı veriyi yenile", refreshSetup: "Yenileme için önce ham verilerin indirilmesi ve modellerin eğitilmesi gerekiyor (README: Run it). Uygulama kayıtlı verilerle çalışmaya devam ediyor.", refreshFail: "Veri yenilenemedi. Uygulama kayıtlı verilerle çalışmaya devam ediyor.", refreshing: "Yenileniyor…",
     llmOn: "Kampanya metni: {m}", llmOff: "Kampanya metni: şablon (LLM anahtarı yok)",
     modelInfo: "Sektör modeli: TF-IDF + lojistik regresyon, micro-F1 {f} (anahtar kelime yöntemi {b}). Can kaybı modeli macro-F1 {p}.",
     generating: "Kampanya önerisi hazırlanıyor…", serverNeeded: "Kampanya üretimi için sunucu gerekiyor: python app.py",
@@ -137,7 +137,7 @@ const I18N = {
     sRadius: "Direct response radius", sWeights: "Prioritisation weights",
     wAcute: "Current disaster / acute", wProt: "Protracted suffering", wSector: "Need in my sectors", wTrend: "Worsening crisis bonus",
     wAid: "Aid gap per person", wNeglect: "Funding gap (IFRC)", wForgot: "Ignored crisis bonus", sReset: "Reset to defaults",
-    sModel: "Model and data", refresh: "Refresh live data", refreshing: "Refreshing…",
+    sModel: "Model and data", refresh: "Refresh live data", refreshSetup: "Refreshing needs the raw data and trained models first (README: Run it). The app keeps working with the saved data.", refreshFail: "Refresh failed. The app keeps working with the saved data.", refreshing: "Refreshing…",
     llmOn: "Campaign text: {m}", llmOff: "Campaign text: template (no LLM key)",
     modelInfo: "Sector model: TF-IDF + logistic regression, micro-F1 {f} (keyword baseline {b}). Casualty model macro-F1 {p}.",
     generating: "Drafting the campaign recommendation…", serverNeeded: "Campaign generation needs the server: python app.py",
@@ -737,8 +737,13 @@ function renderSettings() {
   }));
   $("#refreshBtn").onclick = async (e) => {
     e.target.textContent = t("refreshing"); e.target.disabled = true;
-    try { await fetch("api/refresh", { method: "POST" }); location.reload(); }
-    catch { e.target.textContent = t("refresh"); e.target.disabled = false; alert(t("serverNeeded")); }
+    let msg = "serverNeeded";
+    try {
+      const r = await fetch("api/refresh", { method: "POST" });
+      if (r.ok) return location.reload();
+      msg = r.status === 409 ? "refreshSetup" : "refreshFail";
+    } catch {}
+    e.target.textContent = t("refresh"); e.target.disabled = false; alert(t(msg));
   };
 }
 

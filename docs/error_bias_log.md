@@ -18,7 +18,7 @@ user should know about it.
 | 11 | A3 | Choosing sectors barely changes the top 10 (food NGO and health NGO get the same list). Cause: each sector's need is a different mix of the same three indicators (hunger, conflict, civilian harm) (`src/build_dashboard.py`), so they move together | persona tests; sensitivity (sector weight 0 keeps 9 of 10) | **open**; fix: sector-specific need data (e.g. WASH or health indicators) |
 | 12 | A3 | Silence lens includes chronic hunger without crisis (Timor-Leste, Zambia) | persona tests | **open**; fix: mark "chronic, no acute crisis" |
 | 13 | A3 | Coverage is counted in articles, whatever they are about: Yemen is "well covered", but only 2 of its 47 Western articles have aid or hunger words in the URL; the rest are about the Iran war and Houthi attacks on Saudi Arabia | persona tests | **open**; fix: count only articles with a humanitarian sector |
-| 14 | A3 | Framing rules count natural deaths ("dies aged 94") and miss "deadly attack" | 100 hand-labelled headlines (93% agreement) | **open**, reported with the result |
+| 14 | A3 | Framing rules count natural deaths ("dies aged 94") and miss "deadly attack" | 100 headlines labelled by Claude, blind to the rules (93% agreement) | **open**, reported with the result |
 | 15 | A3 | Framing on GDELT uses URL slugs, which can be truncated; slug and headline agree on 78% of RSS items | RSS items have both | **open**, reported |
 | 16 | A3 | Framing validation labels were made by Claude (blind to the rules), not by us | — | **open**; the team spot-checks the 100 labels |
 | 17 | A2/A3 | LLM evaluation: Claude labelled in a chat session, not a scripted API run; DeepSeek only 37 excerpts | — | **open**, stated next to every LLM number |

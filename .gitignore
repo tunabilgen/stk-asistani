@@ -31,6 +31,7 @@ reports/_*.log
 # Presentation and video scripts stay local
 docs/presentation_script*.md
 docs/video_script*.md
+docs/qa_prep*.md
 
 # Local start scripts
 *.bat

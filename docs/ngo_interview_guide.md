@@ -3,7 +3,9 @@
 Goal: hear from people who actually decide where an NGO works whether STK Asistanı would help them, and what is wrong with
 it. 20–30 minutes, online or in person, in Turkish. One of us asks, the other takes notes. Target: 1–3 people (e.g. a
 programme or communications officer of a Turkish humanitarian NGO). If no interview is possible before the deadline,
-the report says so; persona tests ([persona_tests.md](persona_tests.md)) are our fallback, not a replacement.
+the report says so; the scripted persona scenarios ([persona_tests.md](persona_tests.md)) are our fallback, not a replacement.
+
+**Status (December 2026):** no interview has been held yet.
 
 ## Consent (read aloud first)
 

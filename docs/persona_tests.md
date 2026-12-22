@@ -1,4 +1,4 @@
-# Persona (scenario) tests — Assignment 3
+# Persona scenarios (scripted, run by Claude) — Assignment 3
 
 **What this is and is not.** We could not yet test the tool with real NGO staff, and we did not run user tests ourselves either.
 These four scenarios were scripted and run by our AI assistant (Claude): each applies the settings a typical user would choose,

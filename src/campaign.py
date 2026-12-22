@@ -164,6 +164,12 @@ def _chat(system: str, user: str, model: str, temperature: float, max_tokens: in
     text = re.sub(r"^```(json)?|```$", "", text.strip(), flags=re.M)
     return json.loads(text[text.find("{"): text.rfind("}") + 1])
 
+
+def _actors(violence: dict) -> list[str]:
+    """UCDP writes one-sided violence as "X – Civilians"; say so, or the LLM lists civilians as an armed actor."""
+    return [a.replace(" – Civilians", " (attacks on civilians)") for a in violence.get("actors") or []]
+
+
 SYSTEM = """You are "STK Asistanı", a humanitarian programming assistant for NGOs (STK).
 Write a campaign recommendation for the NGO, using ONLY the facts in the FACTS block.
 Rules:
@@ -183,7 +189,7 @@ Be specific, not generic. A sentence that would fit any country is not allowed. 
 - Fit the NGO's budget band (small < $50k, medium $50k-500k, large > $500k): a small NGO does one focused thing.
 - why_now: use the trend, recent reports and live events, each with its date or figure.
 - kpis: measurable, with a target and a time frame. risks: specific to these provinces and actors, each with a mitigation.
-- budget_split and timeline are planning suggestions, not data: say so in the first item.
+- budget_split and timeline are planning suggestions (the interface says so): real items only, no note rows; percents add up to 100.
 Return ONLY valid JSON with keys:
 title, summary, why_now (list), where (string), mode ("direct" or "partnership"),
 target_groups (list), activities (list of {name, description}), partners (list of {name, reason}),
@@ -232,7 +238,7 @@ def build_facts(country: dict, ngo: dict, sectors: list[str], mode: str, events:
             {"province": p["name"], "security": p["security"],
              "conflict_deaths_12m": p["violence"].get("deaths_12m"),
              "civilian_deaths_12m": p["violence"].get("civilian_12m"),
-             "armed_actors_12m": p["violence"].get("actors", []),
+             "armed_actors_12m": _actors(p["violence"]),
              "last_violent_event": p["violence"].get("last_event"),
              "feasible_project_ideas": [{"name": i["name"], "months": i.get("months"), "women_focused": i.get("women"),
                                          "crops": i.get("crops", [])[:3]} for i in p.get("ideas", [])[:3]],
@@ -243,7 +249,7 @@ def build_facts(country: dict, ngo: dict, sectors: list[str], mode: str, events:
 
 def _call_llm(facts: dict, lang: str, model: str) -> dict:
     return _chat(SYSTEM, f"LANGUAGE: {lang}\nFACTS:\n" + json.dumps(facts, ensure_ascii=False, default=str),
-                 model, 0.3, 2500, 180)
+                 model, 0.3, 3500, 180)
 
 
 def _numbers(s: str) -> set[str]:
@@ -368,10 +374,10 @@ def generate(country, ngo, sectors, mode, events, lang="tr") -> dict:
         saved = _load_draft(iso, lang, ngo_name)
         if saved:
             out, engine = saved["campaign"], f"{saved['engine']} (saved draft, {saved['generated']})"
-            warn = [(f"LLM şu an erişilemiyor; bu ülke için daha önce {saved['engine']} tarafından aynı talimat ve "
+            warn = [(f"LLM şu an erişilemiyor; bu ülke için daha önce {saved['engine']} tarafından bizim talimat ve "
                      "verilerle yazılmış taslak gösteriliyor. Sayılar bugünkü verilerle yeniden doğrulandı.") if lang == "tr" else
-                    (f"The LLM is unreachable right now; showing a draft written earlier by {saved['engine']} with the "
-                     "same instructions and data. Numbers are re-checked against today's data.")] + warn[-1:]
+                    (f"The LLM is unreachable right now; showing a draft written earlier by {saved['engine']} with "
+                     "our instructions and data. Numbers are re-checked against today's data.")] + warn[-1:]
         else:
             if llm_available():
                 warn.append("All LLMs failed; template used.")
@@ -415,7 +421,7 @@ def build_project_facts(country: dict, province: dict, project_key: str, ngo: di
             "security_level": province["security"],
             "conflict_deaths_last_12_months": province["violence"].get("deaths_12m"),
             "civilian_deaths_last_12_months": province["violence"].get("civilian_12m"),
-            "main_conflict_actors": province["violence"].get("actors"),
+            "main_conflict_actors": _actors(province["violence"]),
             "climate_last_year": province.get("climate"),
             "crops_matching_climate (verify with agronomist)": [
                 {"crop": c["tr"] if lang == "tr" else c["en"], "needs_irrigation": c["irrigation"]} for c in crops],

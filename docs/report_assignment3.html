@@ -55,7 +55,7 @@ Palestine, NASA EONET, USGS) and 28 news feeds → a sector classifier → count
 <tr><td>Try XLM-RoBERTa as a single model instead of the language router</td><td>One XLM-RoBERTa model <b>beats the router in English, Turkish and Arabic</b>.</td><td>3</td></tr>
 <tr><td>Sensitivity analysis of the weights (required)</td><td>Both rankings perturbed 2,000 times; weights, need recipe, outlet list and time window.</td><td>4</td></tr>
 <tr><td>NGO interviews if possible, persona tests</td><td>Not done with people. Four scripted persona scenarios, run by our AI assistant (Claude), found five problems; interview guide written for the team.</td><td>6</td></tr>
-<tr><td>(our own plan) How media report deaths</td><td>Framing analysis of death headlines, validated on 100 hand-labelled headlines.</td><td>5</td></tr>
+<tr><td>(our own plan) How media report deaths</td><td>Framing analysis of death headlines, checked against 100 headlines labelled by Claude, blind to the rules.</td><td>5</td></tr>
 <tr><td>(our own plan) Arabic sources; real Turkish text</td><td>Two Arabic outlets with an Arabic gazetteer; the classifier checked on 100 real Turkish headlines.</td><td>3, 7</td></tr>
 </table>
 
@@ -85,7 +85,7 @@ instructor's suggestion was right. DistilBERT is as good in English but collapse
 pre-training does not by itself transfer a task across languages. The app still runs the router, because XLM-RoBERTa needs a GPU
 to train and is slower than TF-IDF on a laptop CPU; replacing the router is our first next step.</p>
 <p><b>Real Turkish headlines.</b> Machine translations are cleaner than real news, so we labelled the sectors of 100 real headlines
-from our Turkish feeds by hand (Claude, without seeing the model output). Only 6 are humanitarian, yet the app's model gave a
+from our Turkish feeds (labels by Claude, without seeing the model output). Only 6 are humanitarian, yet the app's model gave a
 sector to 35: 2 of its 40 tags are correct. The cause is not the language: the model was trained only on humanitarian text
 and has no "not humanitarian" answer. These tags are shown on news items but do not enter the ranking. The fix is a relevance
 filter trained with ordinary news as negatives. Clean test sets hid this problem; only real input showed it.</p>
@@ -113,7 +113,7 @@ section 6 shows errors that every weighting shares.</p>
 without anyone being responsible? For every headline about deaths in Palestine, Ukraine or Sudan we classify one of three frames:
 the killer is named ("Israeli strike kills 4", "Russian attack kills 14"); "killed" but nobody named ("drone strike kills 36");
 or no killing verb at all ("100 dead", "died"). Transparent rules in English and Turkish were applied to 41 RSS headlines and 792
-GDELT headlines (read from the URL) of the same 30 days. <b>Validation:</b> the rules agree with 100 hand-labelled headlines in
+GDELT headlines (read from the URL) of the same 30 days. <b>Validation:</b> the rules agree with 100 headlines labelled by Claude (blind to the rules) in
 93% of cases (disagreements: natural deaths counted, "deadly attack" missed); URL and full headline give the same frame in 78%.
 We chose rules over an LLM labeller (our Assignment 2 plan) because they are reproducible and free of quota limits.</p>
 <figure><img src="../reports/figures/framing.png" style="width:80%"><figcaption>Fig. 3 — Frames in death headlines, by conflict and outlet group (groups with n ≥ 25).</figcaption></figure>
@@ -129,7 +129,7 @@ not analyse; whether victims are named and who is quoted also need full text.</l
 
 <h2>6) Testing with users: scripted persona scenarios and interviews</h2>
 <p>We could not yet arrange interviews with NGO staff. The <a href="https://github.com/tunabilgen/stk-asistani/blob/main/docs/ngo_interview_guide.md">interview guide</a>
-(consent text, four tasks with the tool, judgement questions, anonymous notes) is ready, and the interviews are run by our team.
+(consent text, four tasks with the tool, judgement questions, anonymous notes) is ready; no interview has been held yet.
 We also did not run user tests ourselves. Instead, our AI assistant (Claude) ran four scripted persona scenarios (<code>src/personas.py</code>):
 each applies the settings a typical user would choose, and the output is checked against the largest crises in OCHA's Global
 Humanitarian Overview. No person used the tool, so this is a check of the ranking, not a user test.</p>
@@ -163,7 +163,7 @@ the tool yet.</p>
 
 <h2>8) Conclusion and next steps</h2>
 <p>The tool works end to end on live data, and Assignment 3 made it more honest about what it knows. A single XLM-RoBERTa model is
-better than everything we tried before, in every language. The rankings are stable against our own weights at the top, and fragile
+better than both models in our app, in all three languages we tested. The rankings are stable against our own weights at the top, and fragile
 around rank 10. And beyond how little Sudan is covered, its deaths are reported without a perpetrator. Next: (1) serve XLM-RoBERTa in the
 app instead of the router; (2) add people in need and log scaling to the need score; (3) add a relevance filter before the sector
 model; (4) run the NGO interviews and run the persona tasks with real users.</p>

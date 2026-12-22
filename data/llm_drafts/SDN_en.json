@@ -1,71 +1,122 @@
 {
  "iso3": "SDN",
  "lang": "en",
- "engine": "claude-opus-5-5 (Claude Code)",
- "generated": "2026-10-30",
- "ngo_name": "Test STK",
- "note": "Written by Claude Opus 5.5 in a Claude Code session with the app's SYSTEM prompt and FACTS (src/campaign.py), because the free DeepSeek quota was used up.",
+ "engine": "claude-code/sonnet",
+ "generated": "2026-12-22",
+ "ngo_name": "Example NGO",
  "campaign": {
-  "title": "Sudan: Health and Food Support for the World's Most Overlooked Crisis",
-  "summary": "Sudan has the largest gap between need and media attention in our data. UCDP records 89,846 conflict deaths in the last three years, 73,961 of them civilians. The Global Hunger Index 2026 score is 42.45 (provisional, alarming). The IFRC Sudan appeal of 50,000,000 CHF is only 37.2% funded. Western outlets published just 2 items in the last 30 days. Recommendation: a partnership with the Sudanese Red Crescent, after due diligence, focused on food security (need score 0.8367) and health (0.7108).",
+  "title": "Mother-and-child nutrition in Khartoum and Western Darfur, delivered with the Sudanese Red Crescent",
+  "summary": "Example NGO is a medium-budget organisation working in Food Security, Health and Shelter. We recommend one focused 12-month programme of nutrition screening and supplementary food for mothers and young children, run in partnership. Khartoum (medium security) is the base. Western Darfur (high security) is covered only through the Sudanese Red Crescent. Food Security has the highest need score (0.84), followed by Health (0.71). Shelter (0.64) is not covered by this programme. The Global Hunger Index 2026 score of 42.45 is in the alarming range, but the GHI source marks it as a provisional category midpoint.",
   "why_now": [
-   "UCDP: 796 conflict deaths in the last 90 days of data; violence is easing but ongoing.",
-   "GHI rose from 26.0 (2018) to 42.45 (2026, provisional): hunger has clearly worsened.",
-   "The IFRC 'Sudan - Africa Complex Emergency' appeal is only 37.2% funded.",
-   "52 independent but only 2 Western news items in 30 days."
+   "Violence is easing but continuing: UCDP records about 276 deaths per month recently against a base of 764, a ratio of 0.37. UCDP also records 796 deaths in the last 90 days of data, and all 12 of the last 12 months were heavy months.",
+   "Hunger has worsened over time: the Global Hunger Index score rose from 26 in 2018 to 42.45 in 2026 (Concern/Welthungerhilfe; the 2026 value is a provisional category midpoint). A score of 35 or more is classed as alarming.",
+   "The IFRC Emergency Appeal 'Sudan - Africa Complex Emergency' (open since 2023-04-20) requests CHF 50,000,000 and is only 37.2% funded (about CHF 18.6 million received).",
+   "Radio Dabanga reported on 2026-10-29 on a Yale report on El Fasher's devastation a year after the RSF takeover. The same day it reported MSF calling for stronger security measures to protect its work in Central Darfur, and Sudan's accusation that drone attacks were launched from Ethiopia. Humanitarian access and security remain unstable.",
+   "Coverage is uneven: in the last 30 days there were 52 independent news items against 2 Western items in the data, so the crisis is under-reported in Western media."
   ],
-  "where": "Sudan (country level). Independent reports mention Central Darfur and El Fasher; these are context, not verified operation sites.",
+  "where": "1) Khartoum (security: medium). UCDP records 55 conflict deaths and 20 civilian deaths in 12 months, with the last violent event on 2026-08-23. Armed actors listed are Government of Sudan – SFA and Government of Sudan (attacks on civilians). Independent news mentions drone-attack allegations and a suspension of Egyptian truck traffic after an attack on Khartoum (date not given in the data). Mother-and-child nutrition is a feasible project here, and this is the province where the NGO can work with the most direct oversight. 2) Western Darfur (security: HIGH, partner-only). UCDP records 62,116 conflict deaths and 61,272 civilian deaths in 12 months, the highest of any ranked province. The last violent event was on 2026-08-31, and the armed actors are Government of Sudan – SFA and SFA (attacks on civilians). No independent news items for this province are in the data, which is itself an information gap. We would work there only through the Sudanese Red Crescent, with no direct deployment by Example NGO staff.",
   "mode": "partnership",
   "target_groups": [
-   "Food-insecure households",
-   "Families with poor access to basic health care",
-   "Communities affected by violence"
+   "Children under five in Khartoum and Western Darfur, screened for malnutrition (number of eligible children unknown; to be set from partner baseline data)",
+   "Pregnant and breastfeeding women, who are the focus of the mother-and-child nutrition model",
+   "Female-headed and displaced households identified by the partner's own community lists, with community feedback on selection"
   ],
   "activities": [
    {
-    "name": "Needs and protection assessment",
-    "description": "Confirm sites, access and markets with the partner before scaling up."
+    "name": "Mother-and-child nutrition in Khartoum (12 months)",
+    "description": "With the Sudanese Red Crescent, run nutrition screening of children under five and of pregnant and breastfeeding women at health points. Provide supplementary food to those who qualify and refer severe cases to existing health services. Example NGO's Health and Food Security teams support training, supply planning and monitoring from remote and periodic visits where security allows."
    },
    {
-    "name": "Food or cash assistance",
-    "description": "Based on market analysis; clear, published selection criteria."
+    "name": "Partner-led nutrition screening and supplementary food in Western Darfur (12 months)",
+    "description": "Fund the Sudanese Red Crescent to extend the same screening-and-supplementary-food model to Western Darfur, scaled to what its volunteers can safely reach. Example NGO provides funding, technical guidance and third-party or remote monitoring only. The partner may pause, relocate or adapt activities at any time based on its own security assessment."
    },
    {
-    "name": "Basic health access",
-    "description": "Support existing health facilities and referrals rather than building new ones."
-   },
-   {
-    "name": "Feedback and complaints channel",
-    "description": "In local language, following the Core Humanitarian Standard."
+    "name": "Short emergency food or cash top-up (3 months, only if triggered)",
+    "description": "If screening shows acute need or a new displacement, use a 3-month emergency food or cash transfer for the most affected screened households, chosen with the partner. This is a contingency within the same budget, not a separate programme."
    }
   ],
   "partners": [
    {
     "name": "Sudanese Red Crescent",
-    "reason": "Verified in the IFRC national societies directory; due diligence required before partnership."
+    "reason": "Listed as a verified Red Crescent / Red Cross National Society in the IFRC national societies directory, and the only verified candidate. It has the volunteer network and access experience needed for Western Darfur. Independent news (date not given) reports a Red Crescent volunteer killed in Blue Nile, which shows the risk its staff face. Full due diligence is required before any funding: legal status, financial controls, safeguarding, sanctions screening, and a capacity assessment for nutrition work."
    }
   ],
-  "donor_message": "In Sudan, 73,961 civilians have been killed in three years and hunger has worsened sharply (GHI 2026: 42.45). Yet the IFRC appeal is only 37.2% funded and Western media are almost silent. Help us reach families with food and basic health care through the Sudanese Red Crescent.",
+  "budget_split": [
+   {
+    "item": "Supplementary food and nutrition supplies",
+    "percent": 35
+   },
+   {
+    "item": "Partner implementation costs (screening staff, volunteers, transport)",
+    "percent": 25
+   },
+   {
+    "item": "Training, supervision and referral support",
+    "percent": 10
+   },
+   {
+    "item": "Monitoring, evaluation and community feedback mechanism",
+    "percent": 10
+   },
+   {
+    "item": "Security, risk management and due diligence",
+    "percent": 10
+   },
+   {
+    "item": "Programme management and administration",
+    "percent": 10
+   }
+  ],
+  "timeline": [
+   {
+    "period": "Months 1-2",
+    "step": "Due diligence on the Sudanese Red Crescent, security assessment, signed agreement and a Do-No-Harm review. Agree a baseline with the partner."
+   },
+   {
+    "period": "Months 3-4",
+    "step": "Train staff and volunteers, set up screening points, and start screening and supplementary feeding in Khartoum."
+   },
+   {
+    "period": "Months 5-6",
+    "step": "Begin Western Darfur activities through the partner, only if its security assessment allows. Run a first community feedback round."
+   },
+   {
+    "period": "Months 7-9",
+    "step": "Full delivery in both provinces. Hold a mid-term review and adapt targets and locations to access and security."
+   },
+   {
+    "period": "Months 10-12",
+    "step": "Continue delivery, evaluate results, hand over to local health services where possible, and report to donors."
+   }
+  ],
+  "donor_message": "Sudan's hunger score (Global Hunger Index 2026: 42.45, provisional) is in the alarming range, and the IFRC emergency appeal is only 37.2% funded. Example NGO proposes a focused 12-month nutrition programme for mothers and young children in Khartoum and, through the verified Sudanese Red Crescent, Western Darfur. Funds go to screening, supplementary food and independent monitoring, with strict Do-No-Harm and partner due diligence.",
   "social_posts": [
-   "Sudan: 89,846 conflict deaths in 3 years (UCDP). Western news items in the last 30 days: 2. #Sudan #SilentCrisis",
-   "Hunger in Sudan has worsened: the GHI score was 26.0 in 2018 and is 42.45 now. The IFRC appeal is 37.2% funded.",
-   "With the Sudanese Red Crescent: dignified, accountable food and health support."
+   "Sudan's Global Hunger Index score is 42.45 (2026, provisional), in the alarming range. The IFRC appeal is 37.2% funded. We are planning nutrition support for mothers and young children with the Sudanese Red Crescent.",
+   "Independent outlets published 52 items on Sudan in 30 days, against 2 from Western outlets. Reliable reporting shapes aid decisions. Our plan relies on independent sources such as UCDP and Radio Dabanga.",
+   "Our principle in Sudan: partner first, safety first. In high-risk areas we work only through the verified Sudanese Red Crescent, after due diligence, with community feedback and Do-No-Harm checks."
   ],
   "risks": [
-   "Insecurity and access limits; do not commit before access is confirmed.",
-   "Data gaps: provisional GHI value, no verified operation sites.",
-   "Diversion of aid; transparent targeting and complaints mechanism needed.",
-   "Budget and country experience of the NGO are unknown."
+   "Security in Western Darfur: UCDP records 62,116 conflict deaths there in 12 months, with the last event on 2026-08-31. Mitigation: partner-only delivery, no Example NGO staff deployed, partner authority to pause activities, and a flexible workplan.",
+   "Attacks on humanitarian staff: MSF called on 2026-10-29 for stronger protection in Central Darfur, and independent news reports a Red Crescent volunteer killed in Blue Nile. Mitigation: security funding line, volunteer insurance where possible, a duty-of-care protocol, and no activity without a partner security clearance.",
+   "Drone strikes and the risk of escalation, including the Sudan-Ethiopia accusations reported on 2026-10-29. Mitigation: avoid large gatherings, stagger distributions, use flexible sites and keep a contingency stock.",
+   "Partner and diversion risk: the Sudanese Red Crescent is verified in the IFRC directory, but its capacity for nutrition work is unassessed. Mitigation: due diligence before funding, tranche payments, third-party monitoring and a complaints channel.",
+   "Data gaps: the GHI 2026 value is a provisional midpoint, UCDP's latest events in the data end in August 2026, and the population size is unknown. Mitigation: set targets after the partner baseline and review them at the mid-term point.",
+   "Do-No-Harm: beneficiary lists could create tension or expose people. Mitigation: transparent selection criteria agreed with communities, data minimisation, and no photos of identifiable people."
   ],
   "kpis": [
-   "Households reached (by sex and age)",
-   "Food consumption score change",
-   "People referred to health services",
-   "Share of complaints closed"
+   "Planning target: screen at least 80% of children under five and pregnant and breastfeeding women registered at partner points within 12 months (absolute numbers to be set after the baseline).",
+   "At least 90% of those found eligible receive supplementary food within 2 weeks of screening, measured monthly.",
+   "At least 85% of severe cases are referred to a health facility, with follow-up recorded, within 12 months.",
+   "At least 70% of enrolled children show stable or improved nutrition status at exit, reported at the mid-term review (month 8) and at the final evaluation (month 12).",
+   "At least 80% of surveyed participants say they were treated with dignity and could raise complaints, in two feedback rounds (months 6 and 12).",
+   "Complete due diligence on the Sudanese Red Crescent and sign the agreement within 8 weeks of project start."
   ],
   "sources": [
+   "https://www.dabangasudan.org/en/all-news/article/sudan-war-yale-report-reveals-el-fashers-devastation-a-year-after-rsf-takeover",
    "https://www.dabangasudan.org/en/all-news/article/msf-calls-for-stronger-security-measures-to-protect-its-work-in-central-darfur",
-   "https://www.dabangasudan.org/en/all-news/article/sudan-war-yale-report-reveals-el-fashers-devastation-a-year-after-rsf-takeover"
+   "https://www.dabangasudan.org/en/all-news/article/sudan-accuses-ethiopia-of-launching-162-drone-attacks-from-its-territory",
+   "https://www.middleeastmonitor.com/20261029-sudan-accuses-ethiopia-of-allowing-drone-attacks-to-be-launched-from-its-territory/",
+   "http://en.yenisafak.com/world/egypt-us-officials-discuss-sudan-war-and-libya-peace-efforts-3724967"
   ]
  }
 }

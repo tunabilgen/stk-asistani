@@ -59,16 +59,16 @@ Regenerate everything: `python -m src.ingest && python -m src.build_dashboard &&
 | Step | How |
 |---|---|
 | 1. Ingest | `src/ingest.py` downloads all sources above (structured weekly, live daily) |
-| 2. Understand news | **Sector classifier** (TF-IDF + logistic regression on 115k HumSet excerpts) and a **crisis-dynamics classifier** (casualties / displacement / shock / access) |
+| 2. Understand news | **Sector classifier** (TF-IDF + logistic regression on HumSet, ~90k training excerpts of 115k) and a **crisis-dynamics classifier** (casualties / displacement / shock / access) |
 | 3. Keep learning | **Self-training**: confident predictions on new articles + human corrections from the UI; a new model is accepted only if expert-test F1 holds |
 | 4. Prioritise | Protracted suffering = half the worst civilian dimension (civilians killed per 100k or hunger) plus half the weighted mean of civilian harm (2), conflict intensity (1) and hunger (1.5). Acute = max(natural-hazard alert × vulnerability, where vulnerability = the higher of the hunger level (GHI does not score high-income countries, which have no hunger problem) and ongoing violence; an earthquake in a state that copes on its own, such as the USA, scores zero; a new IFRC appeal; recent violence from UCDP / Gaza MoH / news). Plus sector need, IFRC funding gap and an *ignored-by-Western-media* bonus. The user sets every weight |
 | 4a. Aid gap | Humanitarian aid (OECD) **per person in severe need**, recognised crises only; Türkiye's refugee-hosting costs excluded from aid to Syria; documented starvation deaths override budgets (aid not delivered) |
-| 4a. Trajectory | Last 3 months vs median of the 12 before and vs the previous quarter → **worsening / chronic / improving** (a drop while killing continues is never labelled as improvement); escalation is an additive bonus (never a penalty) and has its own lens |
-| 4b. Silence lens | **Need-relative silence** = need × (1 − min(coverage ratio, 1)), where coverage ratio = the country's share of Western foreign news ÷ its share of total need (GDELT, details below). One click re-ranks the map by the crises mainstream media leave unreported |
-| 4c. Place-specific projects | Per **province** (Natural Earth admin-1): violence (UCDP events → nearest province), last year's climate and elevation (Open-Meteo ERA5), news naming the province. A crop–climate table (21 crops) and a catalogue of 16 sustainable project types (farmers' cooperative with seed bank, orchard, greenhouse, women's tailoring workshop, food processing, small livestock pass-on, beekeeping, solar well, vocational training, mobile clinic, …) are matched to each province by security, climate, sector and budget. The LLM drafts a full proposal (activities, procurement, training, sustainability and exit, timeline, budget split, KPIs, risks, what to verify on site), using an optional field note from the NGO |
+| 4b. Trajectory | Last 3 months vs median of the 12 before and vs the previous quarter → **worsening / chronic / improving** (a drop while killing continues is never labelled as improvement); escalation is an additive bonus (never a penalty) and has its own lens |
+| 4c. Silence lens | **Need-relative silence** = need × (1 − min(coverage ratio, 1)), where coverage ratio = the country's share of Western foreign news ÷ its share of total need (GDELT, details below). One click re-ranks the map by the crises mainstream media leave unreported |
+| 4d. Place-specific projects | Per **province** (Natural Earth admin-1): violence (UCDP events → nearest province), last year's climate and elevation (Open-Meteo ERA5), news naming the province. A crop–climate table (21 crops) and a catalogue of 16 sustainable project types (farmers' cooperative with seed bank, orchard, greenhouse, women's tailoring workshop, food processing, small livestock pass-on, beekeeping, solar well, vocational training, mobile clinic, …) are matched to each province by security, climate, sector and budget. The LLM drafts a full proposal (activities, procurement, training, sustainability and exit, timeline, budget split, KPIs, risks, what to verify on site), using an optional field note from the NGO |
 | 5. Decide modality | Distance from home country and field-team countries → **direct** vs **partnership** (with an access-check note) |
 | 6. Find partners | The country's **Red Crescent / Red Cross society** (verified, IFRC directory) + organisations named in independent news (unverified) + due-diligence checklist |
-| 7. Draft campaign | **DeepSeek LLM** writes only from a FACTS block with named sources; the validator removes invented organisations and flags unsupported numbers; template fallback |
+| 7. Draft campaign | An **LLM** (DeepSeek by default, Claude in our live demo) writes only from a FACTS block with named sources; the validator removes invented organisations and flags unsupported numbers; template fallback |
 
 ```mermaid
 flowchart LR
@@ -99,7 +99,7 @@ and **0%** to Sudan, DR Congo, Somalia, Syria and Lebanon. See [reports/eda_summ
 
 ## Assignment 3 — what changed after the Assignment 2 feedback
 
-**Final report (PDF):** [docs/gundogar_bilgen_assignment3.pdf](docs/gundogar_bilgen_assignment3.pdf) · **Slides (PDF):** [docs/final_presentation_slides.pdf](docs/final_presentation_slides.pdf)
+**Final report (PDF):** [docs/gundogar_bilgen_assignment3.pdf](docs/gundogar_bilgen_assignment3.pdf) · **Slides (PDF, with appendix):** [docs/final_presentation_slides.pdf](docs/final_presentation_slides.pdf)
 
 Full write-ups: [persona scenarios](docs/persona_tests.md) · [NGO interview guide](docs/ngo_interview_guide.md) ·
 [error and bias log](docs/error_bias_log.md). Numbers: [reports/colab_finetune_gpu.json](reports/colab_finetune_gpu.json),
@@ -111,7 +111,7 @@ Full write-ups: [persona scenarios](docs/persona_tests.md) · [NGO interview gui
 | Try XLM-RoBERTa as one model instead of the language router | It **beats the router in all three languages** (EN 0.817 / TR 0.760 / AR 0.742 vs 0.792 / 0.695 / 0.704). See *Turkish and Arabic*. |
 | Sensitivity analysis of the weights (must) | Done for both rankings, below. |
 | (our plan) Arabic news sources | Al Jazeera Arabic and Al-Araby Al-Jadeed added, with an Arabic place-name list that handles attached prefixes (*للسودان* → Sudan, *جنوب السودان* → South Sudan). On a live test 76 of 187 Al-Araby headlines were tagged with a country. |
-| NGO interview if possible, plus persona tests | Not done with people. Four scripted persona scenarios, run by our AI assistant (Claude), found five problems. Interview guide written; interviews are run by the team. |
+| NGO interview if possible, plus persona tests | Not done with people. Four scripted persona scenarios, run by our AI assistant (Claude), found five problems. Interview guide written; no interview held yet. |
 
 ### Sensitivity of the rankings
 
@@ -139,8 +139,8 @@ Our core question since Assignment 1 is whether some victims are made invisible.
 this measures *how*. For every headline about deaths in Palestine, Ukraine or Sudan we ask: is the killer named ("Israeli
 strike kills 4", "Russian attack kills 14"), is the verb "killed" with nobody named ("drone strike kills 36"), or is there no
 killing verb at all ("100 dead", "died")? Rules in English and Turkish ([src/framing.py](src/framing.py)), applied to 41 RSS
-headlines and 792 GDELT headlines (URL slugs) from the same 30 days. **Validation:** the rules agree with 100 hand-labelled
-headlines in 93% of cases ([reports/framing_validation.csv](reports/framing_validation.csv)); slug and full headline agree in 78%.
+headlines and 792 GDELT headlines (URL slugs) from the same 30 days. **Validation:** the rules agree with 100 headlines
+labelled by Claude, blind to the rules, in 93% of cases ([reports/framing_validation.csv](reports/framing_validation.csv)); slug and full headline agree in 78%.
 
 ![framing](reports/figures/framing.png)
 
@@ -168,8 +168,8 @@ headlines in 93% of cases ([reports/framing_validation.csv](reports/framing_vali
 | Use ReliefWeb and OCHA FTS | Both added as **benchmarks only**, never in the ranking, so the ranking stays independent of the UN system. **ReliefWeb**: does the humanitarian system report on the crises the media ignore? (1,159 reports, 30 days). **OCHA FTS**: does UN money reach them? Results below. |
 | Add Turkish media and compare it with Western media | 8 Turkish outlets from across the political spectrum (TRT Haber, AA, Hürriyet, Yeni Şafak, Sabah, Cumhuriyet, BirGün, bianet) as RSS, plus 1,584 Turkish articles in GDELT. Comparison below. |
 | Test the classifier on Turkish and Arabic | New EN/TR/AR test set and a **language router** in the app (below). |
-| Interview 2–3 NGOs | We could not arrange interviews in this period. In Assignment 3 we replace them with structured **persona tests** (small Turkish NGO, international NGO, journalist, donor) and say clearly that this is a weaker form of user validation. |
-| Discuss ranking sensitivity | Planned for the Assignment 3 report; the weight sliders and the GDELT-vs-RSS check below are the first step. |
+| Interview 2–3 NGOs | We could not arrange interviews in this period. Still open. Assignment 3 adds only scripted **persona scenarios** (small Turkish NGO, international NGO, journalist, donor), which are not a user test. |
+| Discuss ranking sensitivity | Done in Assignment 3 (above). In Assignment 2 we only had the weight sliders and the GDELT-vs-RSS check below. |
 
 ### Models tried for the sector classifier
 
@@ -224,8 +224,8 @@ a useful lesson about small samples. The LLM helps most on Spanish (0.89 vs 0.77
 session, not a scripted API run.
 
 **The LLM.** On the first 37 test excerpts (the free OpenCode model stopped with a usage limit after that), the LLM with no
-training beat our model on the same excerpts by about 10 points (micro-F1 0.82 vs 0.72). 37 is too few to be sure; the run
-resumes from its cache (`python -m src.compare_models llm`) and we will report all 200 in Assignment 3. Even if the LLM is
+training beat our model on the same excerpts by about 10 points (micro-F1 0.82 vs 0.72). 37 is too few to be sure, so we
+repeated the test on all 200 with Claude (above); the DeepSeek run stays at 37. Even if the LLM is
 more accurate, it is too slow and rate-limited to label thousands of news items a day, so the app uses it only for drafting
 campaigns, where a human checks the output.
 
@@ -254,8 +254,8 @@ Yes: fine-tuned XLM-RoBERTa, trained only on EN/FR/ES, beats the router in all t
 "multilingual" in the name does not guarantee transfer. Cost: XLM-R needs a GPU to train and is slower on a CPU at inference
 than TF-IDF, so the app still runs the router; switching it to XLM-R is the next step.
 
-**Real Turkish headlines (Assignment 3).** We took 100 real headlines from our Turkish feeds and labelled their sectors by hand
-(Claude, without seeing the model's output; [file](reports/real_tr_headlines.csv)). Only 6 are humanitarian. The app's model
+**Real Turkish headlines (Assignment 3).** We took 100 real headlines from our Turkish feeds and had their sectors labelled
+(by Claude, without seeing the model's output; [file](reports/real_tr_headlines.csv)). Only 6 are humanitarian. The app's model
 gave a sector to 35, so most of its tags on general news are false (2 of 40 sector tags correct). The reason is not the
 language: the model was trained only on humanitarian text and has no "not humanitarian" answer. Machine-translated test
 sets hide this. These tags are shown on news items but do not enter the ranking (sector need comes from indicators, not news). Fix: a relevance filter before the sector model, trained with ordinary news as negative examples.
@@ -321,10 +321,25 @@ official OpenCode command-line tool (`opencode run`), so the repository contains
 Alternatives in [.env.example](.env.example): OpenCode Go or OpenRouter (key in your local `.env`, which git ignores), or for a local demo `LLM_ENGINE=claude`, which runs your own signed-in Claude Code CLI (`claude -p`, no tools) and labels drafts `claude-code/<model>`. The repository default is no LLM engine connected.
 If the LLM is unreachable (e.g. the free daily quota is used up), the app shows the last saved draft for that country
 from [data/llm_drafts/](data/llm_drafts/), labelled with the model that wrote it and re-checked by the validator. Sudan (TR)
-was written by DeepSeek V4.1 Flash; Sudan (EN), South Sudan, DR Congo, Somalia and Palestine (TR) were written by Claude Opus 5.5
-with the same SYSTEM prompt and FACTS after the free quota ran out. Without any draft the app falls back to a template.
+was written by DeepSeek V4.1 Flash; Sudan (EN) by Claude Sonnet through the app's own `claude` engine (this is the draft style shown
+in the live demo); South Sudan, DR Congo, Somalia and Palestine (TR) were written by Claude Opus 5.5
+in a Claude Code session, with an earlier version of the prompt and no province facts, after the free quota ran out. Without any draft the app falls back to a template.
 
-## Run it
+## Quick start
+
+The processed data, province profiles and some saved campaign drafts are in the repository, so the app runs without
+downloading data, training a model or an API key:
+
+```bash
+pip install flask pandas numpy requests python-dotenv scikit-learn joblib pyarrow
+python app.py                     # → http://localhost:8000
+```
+
+Without a connected LLM, *Generate campaign* shows the saved draft for that country (try **Sudan**) or a simple template.
+
+## Run it (full pipeline)
+
+This rebuilds everything from the sources. It is needed for *Refresh live data*.
 
 ```bash
 pip install -r requirements.txt
@@ -375,7 +390,7 @@ src/multilingual_eval.py  Assignment 2: EN/TR/AR test set + evaluation
 src/attention_analysis.py Assignment 2: GDELT media attention vs need vs OCHA FTS funding
 src/sensitivity.py     Assignment 3: sensitivity of both rankings to our weights and data choices
 src/framing.py         Assignment 3: how headlines report deaths (killer named / not named / no killing verb)
-src/personas.py        Assignment 3: persona (scenario) tests of the ranking
+src/personas.py        Assignment 3: scripted persona scenarios (ranking check, not a user test)
 notebooks/02_colab_finetune_gpu.ipynb  Assignment 3: XLM-RoBERTa / DistilBERT fine-tuning on a Colab GPU
 src/regions.py         province profiles (violence, climate, elevation, news)
 src/catalog.py         crop–climate table + sustainable project catalogue + matching
