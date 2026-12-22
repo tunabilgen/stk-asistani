@@ -377,7 +377,7 @@ def generate(country, ngo, sectors, mode, events, lang="tr") -> dict:
             warn = [(f"LLM şu an erişilemiyor; bu ülke için daha önce {saved['engine']} tarafından bizim talimat ve "
                      "verilerle yazılmış taslak gösteriliyor. Sayılar bugünkü verilerle yeniden doğrulandı.") if lang == "tr" else
                     (f"The LLM is unreachable right now; showing a draft written earlier by {saved['engine']} with "
-                     "our instructions and data. Numbers are re-checked against today's data.")] + warn[-1:]
+                     "our instructions and data. Numbers are re-checked against today's data.")] + [w.replace("; template used", "") for w in warn[-1:]]
         else:
             if llm_available():
                 warn.append("All LLMs failed; template used.")
