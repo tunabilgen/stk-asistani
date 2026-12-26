@@ -154,6 +154,20 @@ labelled by Claude, blind to the rules, in 93% of cases ([reports/framing_valida
   article text, which we did not analyse.
 * **Not measured:** whether victims are named and who is quoted. These need full article text, not headlines.
 
+## Paper analysis (in progress, preliminary)
+
+When UCDP knows who killed, does the headline say so? Summary in Turkish: `docs/ek_analizler_ozet.pdf`.
+Results are preliminary: headlines were coded by keyword rules written with AI help (Claude), and the
+`claude_review` column in `reports/paper_match_review.csv` is an AI check, not human labels. Two people will label a sample by hand.
+
+- `src/paper_code.py` - the rules: perpetrator of a UCDP event, and whether a headline names it (EN / TR / AR)
+- `src/paper_sources.py` - Reuters and AFP headlines cited by UCDP; `src/paper_robust.py` - stricter checks of that result
+- `src/paper_gdelt.py`, `src/paper_match.py`, `src/paper_analysis.py` - GDELT headlines matched to UCDP events, outlet comparison, regression
+- `src/paper_labels.py` - sheets for human labelling and their scores
+- Results: `reports/paper_*.json`, coded headlines: `reports/paper_headlines.csv`, `reports/paper_agency_headlines.csv`
+
+The UCDP input files are not in the repository; download GED 26.1 and the 2026 candidate releases from https://ucdp.uu.se/downloads/.
+
 ## Assignment 2 — what changed and what we tried
 
 **Report (PDF):** [docs/gundogar_bilgen_assignment2.pdf](docs/gundogar_bilgen_assignment2.pdf) · **Video (2:38):** [Google Drive](https://drive.google.com/file/d/1lPLXOffwEZDrbJRBoWqMd4cP7gibOF5S/view?usp=sharing) · Full numbers: [reports/model_comparison.json](reports/model_comparison.json),

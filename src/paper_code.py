@@ -1,0 +1,147 @@
+"""Paper analysis: shared coding rules. Who killed (from UCDP) and does a headline name that party? EN / TR / AR.
+
+Perpetrator of a UCDP event, with the evidence behind it:
+  coded     one-sided violence with a named actor, or a battle event where only one side has deaths
+  inferred  civilian / unknown deaths in a battle event, where geography leaves one party: Gaza and the West Bank
+            under attack from Israel, Ukrainian territory under attack from Russia. UCDP does not state this itself.
+  none      Sudan civilians killed in army-RSF fighting, both sides with deaths, or an actor UCDP codes as unknown (XXX)
+Sudan's RSF appears as "SFA" (Sudan Founding Alliance) in recent UCDP releases.
+"""
+import re
+
+import pandas as pd
+
+RUS, UKR, ISR = "Government of Russia (Soviet Union)", "Government of Ukraine", "Government of Israel"
+PARTY = {RUS: "RUS", UKR: "UKR", ISR: "ISR", "RSF": "RSF", "SFA": "RSF", "Government of Sudan": "SAF",
+         "Hamas": "PAL", "PIJ": "PAL"}
+
+# ---------- headline vocabulary ----------
+KILL = (r"\b(?:kill(?:s|ed|ing|ings)?|massacre[sd]?|slaughter(?:s|ed)?|murder(?:s|ed)?|shot dead|gunned down|execut(?:es|ed|ing)|slain)\b"
+        r"|öldür|katlet|katliam|قتل|يقتل|تقتل|مقتل|مجزرة|مجازر|اغتيال|اغتال|إعدام")
+DIE = (r"\b(?:die[sd]?|dying|dead|deadly|deaths?|death toll|lives lost|claims? (?:the )?li(?:fe|ves)|perish(?:ed)?|fatal(?:ities|ly)?|martyr(?:s|ed)?|bodies)\b"
+       r"|öldü\b|ölü\b|ölüm|hayatını kaybet|can verdi|şehit|can kayb|شهيد|شهداء|شهيدين|استشهاد|استشهد|يستشهد|وفاة|ضحايا|ضحية|مصرع|قتلى|قتيل|جثث|جثامين")
+ACTOR = {
+    "ISR": r"\b(?:israel\w*|idf|settlers?|zionis\w*|occupation(?:'s)?|netanyahu)\b|israil|siyonist|yerleşimci|işgalci|işgal güç|إسرائيل|اسرائيل|الاحتلال|احتلال|صهيون|مستوطن",
+    "RUS": r"\b(?:russia\w*|moscow|kremlin|putin|invaders|occupiers|enemy)\b|rusya|\brus\b|\bruslar|روسي|روسيا|موسكو",
+    "UKR": r"\bukrain\w*(?:'s)? (?:\w+ )?(?:strikes?|drones?|attacks?|shelling|forces|army|missiles?|troops)\b|\b(?:kyiv|kiev)(?:'s)? (?:strikes?|attacks?|drones?)\b"
+           r"|ukrayna(?:'n[ıi]n)? (?:saldır|iha|drone|insansız|ordu)|(?:هجوم|قصف|مسيّ?رات?|ضربات?) أوكراني",
+    "RSF": r"\b(?:rsf(?:'s)?|rapid support|paramilitar\w*|janjaweed|sfa|founding alliance|tasee?s|hemedti)\b|\bhdk\b|hızlı destek|الدعم السريع|الجنجويد|جنجويد|تأسيس|حميدتي",
+    "SAF": r"(?<!against )(?<!anti-)(?<!against the )\b(?:army|military(?! (?:hospital|school|base|rule|coup|takeover|government))|saf|armed forces|security forces|police|troops|soldiers|government (?:air ?)?(?:strikes?|forces)|warplanes?|burhan|sudanese (?:drones?|air) ?(?:attacks?|strikes?))\b|\bordu\w*|الجيش|القوات المسلحة|الطيران الحربي",
+    "PAL": r"\b(?:hamas|palestinian (?:gunm[ae]n|militants?|attackers?|assailants?)|islamic jihad|al-qassam)\b|hamas|حماس|القسام",
+}
+# "Israel says", "army denies": the party speaks or answers, which does not name it as the killer
+SPEAK = (r"['\"]?\s+(?:(?:says?|said)(?! (?:it |they(?:'ve)? |its \w+ )?(?:has |have |had )?kill)|claims?|accuses?|denies|denied|confirms?|reports?|vows?|condemns?|urges?|calls|demands?|rejects?|announces?|mourns?)\b")
+# "RSF media official killed in airstrike": the party is the victim
+VICTIM = r"\s+(?:[\w-]+ ){0,2}?(?:officials?|fighters?|soldiers?|commanders?|leaders?|members?|spokes\w+|operatives?|militants?) (?:\w+ )?(?:killed|dead|dies|died|shot dead)\b"
+WEAPON = (r"\b(?:air ?strikes?|strikes?|drones?|shelling|shells?|bomb(?:s|ing|ings|ed|ardment)?|missiles?|rockets?|attack(?:s|ed)?|raids?|gunfire|shooting|fire)\b"
+          r"|saldırı|bombard|hava harekat|füze|\biha\b|dron|kurşun|قصف|غارة|غارات|مسير|هجوم|صاروخ|نيران|رصاص")
+DRONE = r"\bdrones?\b|\buavs?\b|\bshaheds?\b|\biha\b|\bdron|insansız|مسير|مسيّر|درون"
+AIR = r"\b(?:air ?strikes?|air raids?|warplanes?|air ?raids?|missiles?|rockets?|glide bombs?|air bombs?|aerial)\b|hava saldırı|füze|غارة|غارات|صاروخ|صواريخ|طيران"
+ARTILLERY = r"\b(?:shell(?:s|ed|ing)?|artillery|mortars?)\b|topçu|havan|قصف مدفعي|مدفعية|قذائف"
+GROUND = r"\b(?:shot|shooting|gunfire|gunm[ae]n|open(?:s|ed)? fire|execut\w+|stab\w*|raid(?:s|ed)?|storm(?:s|ed)?|massacre[sd]?|troops|soldiers?)\b|kurşun|baskın|asker|رصاص|إعدام|اقتحام"
+
+
+def low(t):
+    return str(t).replace("İ", "i").replace("I", "ı" if re.search("[ğşİı]", str(t)) else "i").lower().replace("’", "'")
+
+
+def is_death(t):
+    t = low(t)
+    return bool(re.search(KILL, t) or re.search(DIE, t))
+
+
+def names(t, party):
+    """True if the headline names this party, other than only as a speaker."""
+    t = low(t)
+    pat = f"(?:{ACTOR[party]})"
+    return bool(re.search(pat, re.sub(pat + "(?:" + SPEAK + "|" + VICTIM + ")", " ", t)))
+
+
+def frame(t, party):
+    """actor = the UCDP perpetrator is named; no_actor = 'killed' but not by whom; agentless = no killing verb."""
+    if not is_death(t):
+        return None
+    if names(t, party):
+        return "actor"
+    return "no_actor" if re.search(KILL, low(t)) else "agentless"
+
+
+def weapon(t):
+    """Attack type as given in the text; the order matters (a 'drone strike' is a drone attack)."""
+    t = low(t)
+    for k, pat in (("drone", DRONE), ("air/missile", AIR), ("artillery", ARTILLERY), ("ground", GROUND)):
+        if re.search(pat, t):
+            return k
+    return "not stated"
+
+
+def perpetrator(r):
+    """(party, evidence) for one UCDP row, or (None, reason)."""
+    a, b, t = r["side_a"], r["side_b"], r["type_of_violence"]
+    if str(a).startswith("XXX"):
+        return None, "unknown to UCDP"
+    if t == 3:
+        return (PARTY[a], "coded") if a in PARTY else (None, "other actor")
+    if t != 1 or a not in PARTY:
+        return None, "other actor"
+    da, db, dc = r["deaths_a"], r["deaths_b"], r["deaths_civilians"] + r["deaths_unknown"]
+    if da and db:
+        return None, "both sides killed"
+    if a == ISR and b in ("Hamas", "PIJ") and not da and r["country"] == "Israel":
+        return "ISR", "coded" if db and not dc else "inferred"
+    if a == RUS and b == UKR:
+        if r["country"] != "Ukraine":
+            return ("UKR", "coded") if da and not dc else (None, "unclear")
+        if not da and (db or dc):
+            return "RUS", "coded" if db and not dc else "inferred"
+        return ("UKR", "coded") if da and not dc else (None, "unclear")
+    if dc:
+        return None, "civilians in two-sided fighting"
+    if db and b in PARTY and not da:
+        return PARTY[a], "coded"
+    if da and b in PARTY and not db:
+        return PARTY[b], "coded"
+    return None, "unclear"
+
+
+def wilson(k, n, z=1.96):
+    if not n:
+        return (None, None)
+    p = k / n
+    d = 1 + z * z / n
+    c, h = (p + z * z / (2 * n)) / d, z * (p * (1 - p) / n + z * z / (4 * n * n)) ** 0.5 / d
+    return round(c - h, 3), round(c + h, 3)
+
+
+def share(df, by):
+    """Share of headlines that name the perpetrator, per group, with a 95% Wilson interval."""
+    rows = []
+    for k, x in df.groupby(by):
+        n, a = len(x), int((x["frame"] == "actor").sum())
+        rows.append({**dict(zip(by, k if isinstance(k, tuple) else (k,))), "n": n, "named": round(a / n, 3), "ci": wilson(a, n),
+                     "killed_no_actor": round((x["frame"] == "no_actor").mean(), 3), "agentless": round((x["frame"] == "agentless").mean(), 3)})
+    return pd.DataFrame(rows)
+
+
+if __name__ == "__main__":  # self-check
+    assert frame("Israeli strike kills 4 in Gaza", "ISR") == "actor"
+    assert frame("Israel says 4 killed in Gaza", "ISR") == "no_actor"
+    assert frame("Drone strike kills 36 in Sudan", "RSF") == "no_actor"
+    assert frame("Five killed in RSF drone strikes on North Darfur", "RSF") == "actor"
+    assert frame("100 dead in El Fasher", "RSF") == "agentless"
+    assert frame("İsrail Gazze'de 5 kişiyi öldürdü", "ISR") == "actor"
+    assert frame("6 شهداء في غارات للاحتلال على غزة", "ISR") == "actor"
+    assert frame("مقتل 5 في هجوم بمسيرة على الأبيض", "RSF") == "no_actor"
+    assert frame("New aid convoy enters Gaza", "ISR") is None
+    assert frame("One killed in Sudan protest against military: medics", "SAF") == "no_actor"
+    assert frame("Protester shot dead by security forces in Omdurman", "SAF") == "actor"
+    assert frame("RSF media official killed in airstrike on Kordofan border", "RSF") == "no_actor"
+    assert frame("Alliance 'Tasees' Claims 21 Civilians Killed in West Kordofan Airstrikes", "RSF") == "no_actor"
+    assert frame("Sudanese drone attack killed over 150 people in Abyei market", "SAF") == "actor"
+    assert frame("Israel says it killed two Hamas members in Gaza", "ISR") == "actor"
+    assert frame("Sudan's army says they've killed RSF Darfur commander", "SAF") == "actor"
+    assert weapon("Drone strike kills 36") == "drone"
+    base = dict(country="Sudan", side_a="Government of Sudan", side_b="SFA", type_of_violence=1, deaths_a=0, deaths_b=0, deaths_civilians=5, deaths_unknown=0)
+    assert perpetrator(base)[0] is None
+    assert perpetrator({**base, "side_a": "SFA", "side_b": "Civilians", "type_of_violence": 3}) == ("RSF", "coded")
+    print("ok")

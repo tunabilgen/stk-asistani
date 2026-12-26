@@ -1,0 +1,854 @@
+{
+ "period": [
+  "2026-08-29",
+  "2026-11-30"
+ ],
+ "headlines": {
+  "event": 735,
+  "event_or_party": 2266,
+  "events": 181,
+  "real_titles": 0.399
+ },
+ "1_by_conflict": [
+  {
+   "conflict_area": "Palestine",
+   "n": 535,
+   "named": 0.936,
+   "ci": [
+    0.913,
+    0.954
+   ],
+   "killed_no_actor": 0.03,
+   "agentless": 0.034
+  },
+  {
+   "conflict_area": "Sudan",
+   "n": 20,
+   "named": 0.1,
+   "ci": [
+    0.028,
+    0.301
+   ],
+   "killed_no_actor": 0.6,
+   "agentless": 0.3
+  },
+  {
+   "conflict_area": "Ukraine",
+   "n": 180,
+   "named": 0.911,
+   "ci": [
+    0.86,
+    0.945
+   ],
+   "killed_no_actor": 0.039,
+   "agentless": 0.05
+  }
+ ],
+ "1_by_party": [
+  {
+   "conflict_area": "Palestine",
+   "party": "ISR",
+   "evidence": "coded",
+   "n": 120,
+   "named": 0.925,
+   "ci": [
+    0.864,
+    0.96
+   ],
+   "killed_no_actor": 0.025,
+   "agentless": 0.05
+  },
+  {
+   "conflict_area": "Palestine",
+   "party": "ISR",
+   "evidence": "inferred",
+   "n": 415,
+   "named": 0.94,
+   "ci": [
+    0.913,
+    0.959
+   ],
+   "killed_no_actor": 0.031,
+   "agentless": 0.029
+  },
+  {
+   "conflict_area": "Sudan",
+   "party": "RSF",
+   "evidence": "coded",
+   "n": 1,
+   "named": 0.0,
+   "ci": [
+    0.0,
+    0.793
+   ],
+   "killed_no_actor": 0.0,
+   "agentless": 1.0
+  },
+  {
+   "conflict_area": "Sudan",
+   "party": "RSF",
+   "evidence": "reported",
+   "n": 2,
+   "named": 0.5,
+   "ci": [
+    0.095,
+    0.905
+   ],
+   "killed_no_actor": 0.0,
+   "agentless": 0.5
+  },
+  {
+   "conflict_area": "Sudan",
+   "party": "SAF",
+   "evidence": "coded",
+   "n": 3,
+   "named": 0.0,
+   "ci": [
+    0.0,
+    0.562
+   ],
+   "killed_no_actor": 1.0,
+   "agentless": 0.0
+  },
+  {
+   "conflict_area": "Sudan",
+   "party": "SAF",
+   "evidence": "reported",
+   "n": 14,
+   "named": 0.071,
+   "ci": [
+    0.013,
+    0.315
+   ],
+   "killed_no_actor": 0.643,
+   "agentless": 0.286
+  },
+  {
+   "conflict_area": "Ukraine",
+   "party": "RUS",
+   "evidence": "inferred",
+   "n": 180,
+   "named": 0.911,
+   "ci": [
+    0.86,
+    0.945
+   ],
+   "killed_no_actor": 0.039,
+   "agentless": 0.05
+  }
+ ],
+ "1_three_plus_deaths": [
+  {
+   "conflict_area": "Palestine",
+   "n": 283,
+   "named": 0.954,
+   "ci": [
+    0.923,
+    0.973
+   ],
+   "killed_no_actor": 0.028,
+   "agentless": 0.018
+  },
+  {
+   "conflict_area": "Sudan",
+   "n": 17,
+   "named": 0.118,
+   "ci": [
+    0.033,
+    0.343
+   ],
+   "killed_no_actor": 0.529,
+   "agentless": 0.353
+  },
+  {
+   "conflict_area": "Ukraine",
+   "n": 59,
+   "named": 0.847,
+   "ci": [
+    0.735,
+    0.918
+   ],
+   "killed_no_actor": 0.051,
+   "agentless": 0.102
+  }
+ ],
+ "1_wider_match": [
+  {
+   "conflict_area": "Palestine",
+   "n": 1451,
+   "named": 0.844,
+   "ci": [
+    0.825,
+    0.862
+   ],
+   "killed_no_actor": 0.085,
+   "agentless": 0.071
+  },
+  {
+   "conflict_area": "Sudan",
+   "n": 51,
+   "named": 0.235,
+   "ci": [
+    0.14,
+    0.368
+   ],
+   "killed_no_actor": 0.451,
+   "agentless": 0.314
+  },
+  {
+   "conflict_area": "Ukraine",
+   "n": 764,
+   "named": 0.901,
+   "ci": [
+    0.877,
+    0.92
+   ],
+   "killed_no_actor": 0.063,
+   "agentless": 0.037
+  }
+ ],
+ "1_real_titles_only": [
+  {
+   "conflict_area": "Palestine",
+   "n": 242,
+   "named": 0.917,
+   "ci": [
+    0.876,
+    0.946
+   ],
+   "killed_no_actor": 0.021,
+   "agentless": 0.062
+  },
+  {
+   "conflict_area": "Sudan",
+   "n": 17,
+   "named": 0.059,
+   "ci": [
+    0.01,
+    0.27
+   ],
+   "killed_no_actor": 0.706,
+   "agentless": 0.235
+  },
+  {
+   "conflict_area": "Ukraine",
+   "n": 34,
+   "named": 0.853,
+   "ci": [
+    0.699,
+    0.936
+   ],
+   "killed_no_actor": 0.029,
+   "agentless": 0.118
+  }
+ ],
+ "1_english_only": [
+  {
+   "conflict_area": "Palestine",
+   "n": 430,
+   "named": 0.956,
+   "ci": [
+    0.932,
+    0.972
+   ],
+   "killed_no_actor": 0.035,
+   "agentless": 0.009
+  },
+  {
+   "conflict_area": "Sudan",
+   "n": 17,
+   "named": 0.118,
+   "ci": [
+    0.033,
+    0.343
+   ],
+   "killed_no_actor": 0.706,
+   "agentless": 0.176
+  },
+  {
+   "conflict_area": "Ukraine",
+   "n": 170,
+   "named": 0.929,
+   "ci": [
+    0.881,
+    0.959
+   ],
+   "killed_no_actor": 0.041,
+   "agentless": 0.029
+  }
+ ],
+ "2_by_outlet": [
+  {
+   "conflict_area": "Palestine",
+   "family": "Arab",
+   "n": 190,
+   "named": 0.947,
+   "ci": [
+    0.906,
+    0.971
+   ],
+   "killed_no_actor": 0.026,
+   "agentless": 0.026
+  },
+  {
+   "conflict_area": "Palestine",
+   "family": "Turkish",
+   "n": 91,
+   "named": 0.879,
+   "ci": [
+    0.796,
+    0.931
+   ],
+   "killed_no_actor": 0.022,
+   "agentless": 0.099
+  },
+  {
+   "conflict_area": "Palestine",
+   "family": "Western",
+   "n": 32,
+   "named": 0.906,
+   "ci": [
+    0.758,
+    0.968
+   ],
+   "killed_no_actor": 0.062,
+   "agentless": 0.031
+  },
+  {
+   "conflict_area": "Sudan",
+   "family": "Arab",
+   "n": 8,
+   "named": 0.0,
+   "ci": [
+    0.0,
+    0.324
+   ],
+   "killed_no_actor": 0.75,
+   "agentless": 0.25
+  },
+  {
+   "conflict_area": "Sudan",
+   "family": "Turkish",
+   "n": 2,
+   "named": 0.0,
+   "ci": [
+    0.0,
+    0.658
+   ],
+   "killed_no_actor": 0.0,
+   "agentless": 1.0
+  },
+  {
+   "conflict_area": "Sudan",
+   "family": "Western",
+   "n": 2,
+   "named": 0.0,
+   "ci": [
+    0.0,
+    0.658
+   ],
+   "killed_no_actor": 1.0,
+   "agentless": 0.0
+  },
+  {
+   "conflict_area": "Ukraine",
+   "family": "Arab",
+   "n": 7,
+   "named": 1.0,
+   "ci": [
+    0.646,
+    1.0
+   ],
+   "killed_no_actor": 0.0,
+   "agentless": 0.0
+  },
+  {
+   "conflict_area": "Ukraine",
+   "family": "Turkish",
+   "n": 20,
+   "named": 0.8,
+   "ci": [
+    0.584,
+    0.919
+   ],
+   "killed_no_actor": 0.0,
+   "agentless": 0.2
+  },
+  {
+   "conflict_area": "Ukraine",
+   "family": "Western",
+   "n": 21,
+   "named": 0.905,
+   "ci": [
+    0.711,
+    0.973
+   ],
+   "killed_no_actor": 0.095,
+   "agentless": 0.0
+  }
+ ],
+ "2_same_event": [
+  {
+   "a": "Western",
+   "b": "Turkish",
+   "area": "all",
+   "events": 14,
+   "n_a": 26,
+   "n_b": 32,
+   "a_named": 0.893,
+   "diff": 0.068,
+   "p": 0.4039
+  },
+  {
+   "a": "Western",
+   "b": "Turkish",
+   "area": "Palestine",
+   "events": 11,
+   "n_a": 23,
+   "n_b": 27,
+   "a_named": 0.955,
+   "diff": 0.041,
+   "p": 0.7121
+  },
+  {
+   "a": "Western",
+   "b": "Arab",
+   "area": "all",
+   "events": 17,
+   "n_a": 34,
+   "n_b": 82,
+   "a_named": 0.838,
+   "diff": -0.002,
+   "p": 1.0
+  },
+  {
+   "a": "Western",
+   "b": "Arab",
+   "area": "Palestine",
+   "events": 14,
+   "n_a": 31,
+   "n_b": 74,
+   "a_named": 0.946,
+   "diff": -0.003,
+   "p": 1.0
+  },
+  {
+   "a": "Turkish",
+   "b": "Arab",
+   "area": "all",
+   "events": 38,
+   "n_a": 73,
+   "n_b": 123,
+   "a_named": 0.887,
+   "diff": -0.015,
+   "p": 0.7686
+  },
+  {
+   "a": "Turkish",
+   "b": "Arab",
+   "area": "Palestine",
+   "events": 36,
+   "n_a": 70,
+   "n_b": 118,
+   "a_named": 0.909,
+   "diff": -0.016,
+   "p": 0.7736
+  }
+ ],
+ "2_same_event_english": [
+  {
+   "a": "Western",
+   "b": "Turkish",
+   "area": "all",
+   "events": 11,
+   "n_a": 22,
+   "n_b": 18,
+   "a_named": 0.909,
+   "diff": 0.03,
+   "p": 1.0
+  },
+  {
+   "a": "Western",
+   "b": "Turkish",
+   "area": "Palestine",
+   "events": 9,
+   "n_a": 20,
+   "n_b": 16,
+   "a_named": 1.0,
+   "diff": 0.037,
+   "p": 1.0
+  },
+  {
+   "a": "Western",
+   "b": "Arab",
+   "area": "all",
+   "events": 16,
+   "n_a": 33,
+   "n_b": 55,
+   "a_named": 0.828,
+   "diff": -0.008,
+   "p": 0.9668
+  },
+  {
+   "a": "Western",
+   "b": "Arab",
+   "area": "Palestine",
+   "events": 13,
+   "n_a": 30,
+   "n_b": 49,
+   "a_named": 0.942,
+   "diff": -0.01,
+   "p": 0.9658
+  },
+  {
+   "a": "Turkish",
+   "b": "Arab",
+   "area": "all",
+   "events": 25,
+   "n_a": 38,
+   "n_b": 73,
+   "a_named": 0.947,
+   "diff": 0.005,
+   "p": 0.9186
+  },
+  {
+   "a": "Turkish",
+   "b": "Arab",
+   "area": "Palestine",
+   "events": 23,
+   "n_a": 36,
+   "n_b": 70,
+   "a_named": 0.986,
+   "diff": 0.005,
+   "p": 0.9216
+  }
+ ],
+ "2_language": [
+  {
+   "conflict_area": "Palestine",
+   "lang": "ar",
+   "n": 34,
+   "named": 0.853,
+   "ci": [
+    0.699,
+    0.936
+   ],
+   "killed_no_actor": 0.029,
+   "agentless": 0.118
+  },
+  {
+   "conflict_area": "Palestine",
+   "lang": "en",
+   "n": 430,
+   "named": 0.956,
+   "ci": [
+    0.932,
+    0.972
+   ],
+   "killed_no_actor": 0.035,
+   "agentless": 0.009
+  },
+  {
+   "conflict_area": "Palestine",
+   "lang": "tr",
+   "n": 71,
+   "named": 0.859,
+   "ci": [
+    0.76,
+    0.922
+   ],
+   "killed_no_actor": 0.0,
+   "agentless": 0.141
+  },
+  {
+   "conflict_area": "Sudan",
+   "lang": "ar",
+   "n": 2,
+   "named": 0.0,
+   "ci": [
+    0.0,
+    0.658
+   ],
+   "killed_no_actor": 0.0,
+   "agentless": 1.0
+  },
+  {
+   "conflict_area": "Sudan",
+   "lang": "en",
+   "n": 17,
+   "named": 0.118,
+   "ci": [
+    0.033,
+    0.343
+   ],
+   "killed_no_actor": 0.706,
+   "agentless": 0.176
+  },
+  {
+   "conflict_area": "Sudan",
+   "lang": "tr",
+   "n": 1,
+   "named": 0.0,
+   "ci": [
+    0.0,
+    0.793
+   ],
+   "killed_no_actor": 0.0,
+   "agentless": 1.0
+  },
+  {
+   "conflict_area": "Ukraine",
+   "lang": "en",
+   "n": 170,
+   "named": 0.929,
+   "ci": [
+    0.881,
+    0.959
+   ],
+   "killed_no_actor": 0.041,
+   "agentless": 0.029
+  },
+  {
+   "conflict_area": "Ukraine",
+   "lang": "tr",
+   "n": 10,
+   "named": 0.6,
+   "ci": [
+    0.313,
+    0.832
+   ],
+   "killed_no_actor": 0.0,
+   "agentless": 0.4
+  }
+ ],
+ "1_conflict_test": [
+  {
+   "other": "Palestine",
+   "sudan_events": 6,
+   "other_events": 105,
+   "sudan_named": 0.182,
+   "other_named": 0.932,
+   "p": 5e-05
+  },
+  {
+   "other": "Ukraine",
+   "sudan_events": 6,
+   "other_events": 70,
+   "sudan_named": 0.182,
+   "other_named": 0.938,
+   "p": 5e-05
+  }
+ ],
+ "3_drivers": {
+  "Palestine + Ukraine": {
+   "n": 715,
+   "events": 175,
+   "omitted_share": 0.07,
+   "rows": [
+    {
+     "variable": "Ukraine",
+     "odds_ratio": 1.5,
+     "ci": [
+      0.74,
+      3.02
+     ],
+     "p": 0.2609
+    },
+    {
+     "variable": "attack: air/missile",
+     "odds_ratio": 1.09,
+     "ci": [
+      0.46,
+      2.61
+     ],
+     "p": 0.8439
+    },
+    {
+     "variable": "deaths (per doubling)",
+     "odds_ratio": 1.22,
+     "ci": [
+      0.96,
+      1.54
+     ],
+     "p": 0.0977
+    },
+    {
+     "variable": "outlet: Turkish",
+     "odds_ratio": 0.86,
+     "ci": [
+      0.31,
+      2.4
+     ],
+     "p": 0.7736
+    },
+    {
+     "variable": "outlet: Arab",
+     "odds_ratio": 0.33,
+     "ci": [
+      0.12,
+      0.94
+     ],
+     "p": 0.0385
+    },
+    {
+     "variable": "outlet: other",
+     "odds_ratio": 0.6,
+     "ci": [
+      0.24,
+      1.52
+     ],
+     "p": 0.2815
+    },
+    {
+     "variable": "headline: Turkish",
+     "odds_ratio": 4.15,
+     "ci": [
+      1.91,
+      9.02
+     ],
+     "p": 0.0003
+    },
+    {
+     "variable": "headline: Arabic",
+     "odds_ratio": 6.38,
+     "ci": [
+      1.52,
+      26.8
+     ],
+     "p": 0.0114
+    },
+    {
+     "variable": "days since event",
+     "odds_ratio": 1.18,
+     "ci": [
+      0.83,
+      1.68
+     ],
+     "p": 0.3528
+    }
+   ]
+  },
+  "Palestine": {
+   "n": 535,
+   "events": 105,
+   "omitted_share": 0.064,
+   "rows": [
+    {
+     "variable": "deaths (per doubling)",
+     "odds_ratio": 0.79,
+     "ci": [
+      0.44,
+      1.39
+     ],
+     "p": 0.4044
+    },
+    {
+     "variable": "outlet: Turkish",
+     "odds_ratio": 0.76,
+     "ci": [
+      0.23,
+      2.52
+     ],
+     "p": 0.6522
+    },
+    {
+     "variable": "outlet: Arab",
+     "odds_ratio": 0.28,
+     "ci": [
+      0.09,
+      0.84
+     ],
+     "p": 0.0237
+    },
+    {
+     "variable": "outlet: other",
+     "odds_ratio": 0.46,
+     "ci": [
+      0.14,
+      1.56
+     ],
+     "p": 0.2143
+    },
+    {
+     "variable": "headline: Turkish",
+     "odds_ratio": 2.67,
+     "ci": [
+      1.13,
+      6.31
+     ],
+     "p": 0.025
+    },
+    {
+     "variable": "headline: Arabic",
+     "odds_ratio": 6.68,
+     "ci": [
+      1.64,
+      27.15
+     ],
+     "p": 0.008
+    },
+    {
+     "variable": "days since event",
+     "odds_ratio": 1.23,
+     "ci": [
+      0.79,
+      1.92
+     ],
+     "p": 0.3583
+    }
+   ]
+  },
+  "Ukraine": {
+   "n": 180,
+   "events": 70,
+   "omitted_share": 0.089,
+   "rows": [
+    {
+     "variable": "attack: air/missile",
+     "odds_ratio": 6.5,
+     "ci": [
+      1.55,
+      27.26
+     ],
+     "p": 0.0104
+    },
+    {
+     "variable": "deaths (per doubling)",
+     "odds_ratio": 1.08,
+     "ci": [
+      0.82,
+      1.43
+     ],
+     "p": 0.5719
+    },
+    {
+     "variable": "outlet: Turkish",
+     "odds_ratio": 9.75,
+     "ci": [
+      1.11,
+      85.45
+     ],
+     "p": 0.0397
+    },
+    {
+     "variable": "outlet: other",
+     "odds_ratio": 1.8,
+     "ci": [
+      0.37,
+      8.74
+     ],
+     "p": 0.4685
+    },
+    {
+     "variable": "days since event",
+     "odds_ratio": 1.12,
+     "ci": [
+      0.59,
+      2.11
+     ],
+     "p": 0.7248
+    }
+   ]
+  }
+ }
+}

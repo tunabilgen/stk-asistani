@@ -1,0 +1,264 @@
+{
+ "checks": [
+  {
+   "check": "all",
+   "palestine_n": 356,
+   "palestine_named": 0.89,
+   "palestine_ci": [
+    0.854,
+    0.919
+   ],
+   "palestine_events": 183,
+   "palestine_event_mean": 0.884,
+   "sudan_n": 35,
+   "sudan_named": 0.514,
+   "sudan_ci": [
+    0.356,
+    0.67
+   ],
+   "sudan_events": 28,
+   "sudan_event_mean": 0.536,
+   "event_gap": 0.348,
+   "p": 5e-05
+  },
+  {
+   "check": "UCDP-coded perpetrator only",
+   "palestine_n": 94,
+   "palestine_named": 0.936,
+   "palestine_ci": [
+    0.868,
+    0.97
+   ],
+   "palestine_events": 55,
+   "palestine_event_mean": 0.945,
+   "sudan_n": 35,
+   "sudan_named": 0.514,
+   "sudan_ci": [
+    0.356,
+    0.67
+   ],
+   "sudan_events": 28,
+   "sudan_event_mean": 0.536,
+   "event_gap": 0.41,
+   "p": 5e-05
+  },
+  {
+   "check": "headline gives a number",
+   "palestine_n": 258,
+   "palestine_named": 0.907,
+   "palestine_ci": [
+    0.865,
+    0.937
+   ],
+   "palestine_events": 136,
+   "palestine_event_mean": 0.909,
+   "sudan_n": 23,
+   "sudan_named": 0.652,
+   "sudan_ci": [
+    0.449,
+    0.812
+   ],
+   "sudan_events": 20,
+   "sudan_event_mean": 0.6,
+   "event_gap": 0.309,
+   "p": 0.0003
+  },
+  {
+   "check": "number + coded",
+   "palestine_n": 51,
+   "palestine_named": 0.902,
+   "palestine_ci": [
+    0.79,
+    0.957
+   ],
+   "palestine_events": 32,
+   "palestine_event_mean": 0.901,
+   "sudan_n": 23,
+   "sudan_named": 0.652,
+   "sudan_ci": [
+    0.449,
+    0.812
+   ],
+   "sudan_events": 20,
+   "sudan_event_mean": 0.6,
+   "event_gap": 0.301,
+   "p": 0.00955
+  },
+  {
+   "check": "since 7 Oct 2023",
+   "palestine_n": 198,
+   "palestine_named": 0.859,
+   "palestine_ci": [
+    0.803,
+    0.9
+   ],
+   "palestine_events": 112,
+   "palestine_event_mean": 0.866,
+   "sudan_n": 32,
+   "sudan_named": 0.562,
+   "sudan_ci": [
+    0.393,
+    0.718
+   ],
+   "sudan_events": 25,
+   "sudan_event_mean": 0.6,
+   "event_gap": 0.266,
+   "p": 0.0013
+  },
+  {
+   "check": "since 2024",
+   "palestine_n": 33,
+   "palestine_named": 1.0,
+   "palestine_ci": [
+    0.896,
+    1.0
+   ],
+   "palestine_events": 28,
+   "palestine_event_mean": 1.0,
+   "sudan_n": 28,
+   "sudan_named": 0.643,
+   "sudan_ci": [
+    0.458,
+    0.793
+   ],
+   "sudan_events": 23,
+   "sudan_event_mean": 0.652,
+   "event_gap": 0.348,
+   "p": 0.0009
+  },
+  {
+   "check": "since 2024 + number",
+   "palestine_n": 27,
+   "palestine_named": 1.0,
+   "palestine_ci": [
+    0.875,
+    1.0
+   ],
+   "palestine_events": 24,
+   "palestine_event_mean": 1.0,
+   "sudan_n": 19,
+   "sudan_named": 0.789,
+   "sudan_ci": [
+    0.567,
+    0.915
+   ],
+   "sudan_events": 16,
+   "sudan_event_mean": 0.75,
+   "event_gap": 0.25,
+   "p": 0.01995
+  },
+  {
+   "check": "AFP only",
+   "palestine_n": 179,
+   "palestine_named": 0.844,
+   "palestine_ci": [
+    0.783,
+    0.89
+   ],
+   "palestine_events": 127,
+   "palestine_event_mean": 0.85,
+   "sudan_n": 26,
+   "sudan_named": 0.615,
+   "sudan_ci": [
+    0.425,
+    0.776
+   ],
+   "sudan_events": 20,
+   "sudan_event_mean": 0.65,
+   "event_gap": 0.2,
+   "p": 0.0238
+  },
+  {
+   "check": "Reuters only",
+   "palestine_n": 177,
+   "palestine_named": 0.938,
+   "palestine_ci": [
+    0.892,
+    0.965
+   ],
+   "palestine_events": 116,
+   "palestine_event_mean": 0.933,
+   "sudan_n": 9,
+   "sudan_named": 0.222,
+   "sudan_ci": [
+    0.063,
+    0.547
+   ],
+   "sudan_events": 9,
+   "sudan_event_mean": 0.222,
+   "event_gap": 0.71,
+   "p": 5e-05
+  },
+  {
+   "check": "Israel against RSF",
+   "palestine_n": 356,
+   "palestine_named": 0.89,
+   "palestine_ci": [
+    0.854,
+    0.919
+   ],
+   "palestine_events": 183,
+   "palestine_event_mean": 0.884,
+   "sudan_n": 31,
+   "sudan_named": 0.548,
+   "sudan_ci": [
+    0.378,
+    0.708
+   ],
+   "sudan_events": 24,
+   "sudan_event_mean": 0.583,
+   "event_gap": 0.3,
+   "p": 0.0003
+  }
+ ],
+ "by_year": [
+  {
+   "context": "Palestine",
+   "year": "2022",
+   "size": 50,
+   "sum": 42
+  },
+  {
+   "context": "Palestine",
+   "year": "2023",
+   "size": 273,
+   "sum": 242
+  },
+  {
+   "context": "Palestine",
+   "year": "2024",
+   "size": 5,
+   "sum": 5
+  },
+  {
+   "context": "Palestine",
+   "year": "2026",
+   "size": 28,
+   "sum": 28
+  },
+  {
+   "context": "Sudan war",
+   "year": "2023",
+   "size": 7,
+   "sum": 0
+  },
+  {
+   "context": "Sudan war",
+   "year": "2024",
+   "size": 9,
+   "sum": 7
+  },
+  {
+   "context": "Sudan war",
+   "year": "2025",
+   "size": 17,
+   "sum": 11
+  },
+  {
+   "context": "Sudan war",
+   "year": "2026",
+   "size": 2,
+   "sum": 0
+  }
+ ]
+}

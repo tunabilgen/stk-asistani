@@ -1,0 +1,524 @@
+﻿id,date_start,country,side_a,side_b,best,party,evidence,context,agency,headline,frame
+427700,2022-01-06 00:00:00.000,Sudan,Government of Sudan,Civilians,2,SAF,coded,Sudan before the war (protests),AFP,One killed in Sudan as thousands protest against military,no_actor
+427700,2022-01-06 00:00:00.000,Sudan,Government of Sudan,Civilians,2,SAF,coded,Sudan before the war (protests),Reuters,ONE SHOT DEAD IN THURSDAY'S PROTESTS IN SUDAN'S OMDURMAN - CENTRAL DOCTORS COMMITTEE,no_actor
+427700,2022-01-06 00:00:00.000,Sudan,Government of Sudan,Civilians,2,SAF,coded,Sudan before the war (protests),AFP,Second protester killed in Sudan demonstrations: medics,no_actor
+427700,2022-01-06 00:00:00.000,Sudan,Government of Sudan,Civilians,2,SAF,coded,Sudan before the war (protests),AFP,Two killed in Sudan as thousands protest against military,no_actor
+427700,2022-01-06 00:00:00.000,Sudan,Government of Sudan,Civilians,2,SAF,coded,Sudan before the war (protests),AFP,Three killed in Sudan as thousands protest against military,no_actor
+427700,2022-01-06 00:00:00.000,Sudan,Government of Sudan,Civilians,2,SAF,coded,Sudan before the war (protests),Reuters,Three protesters shot dead in Sudan anti-military rallies,no_actor
+427700,2022-01-06 00:00:00.000,Sudan,Government of Sudan,Civilians,2,SAF,coded,Sudan before the war (protests),AFP,One killed in Sudan protest against military: medics,no_actor
+427701,2022-01-06 00:00:00.000,Sudan,Government of Sudan,Civilians,1,SAF,coded,Sudan before the war (protests),AFP,Third protester killed in Sudan demonstrations: medics,no_actor
+427706,2022-01-06 00:00:00.000,Sudan,Government of Sudan,Civilians,1,SAF,coded,Sudan before the war (protests),Reuters,Man killed in protests against Sudan military rule - doctors committee,no_actor
+427726,2022-01-13 00:00:00.000,Sudan,Government of Sudan,Civilians,1,SAF,coded,Sudan before the war (protests),Reuters,"Protester, police officer killed in Sudan clashes",actor
+427726,2022-01-13 00:00:00.000,Sudan,Government of Sudan,Civilians,1,SAF,coded,Sudan before the war (protests),AFP,One protester killed in Sudan anti-military rally: medics,no_actor
+427726,2022-01-13 00:00:00.000,Sudan,Government of Sudan,Civilians,1,SAF,coded,Sudan before the war (protests),AFP,One protester killed in Sudan anti-coup rally: medics,no_actor
+427796,2022-01-19 00:00:00.000,Sudan,Government of Sudan,Civilians,1,SAF,coded,Sudan before the war (protests),AFP,Sudan protester shot dead: medics,no_actor
+427796,2022-01-19 00:00:00.000,Sudan,Government of Sudan,Civilians,1,SAF,coded,Sudan before the war (protests),Reuters,One Sudan protester shot dead by security forces in Omdurman -medics,actor
+427796,2022-01-19 00:00:00.000,Sudan,Government of Sudan,Civilians,1,SAF,coded,Sudan before the war (protests),AFP,Sudan protester shot dead as US envoys visit,no_actor
+427808,2022-01-24 00:00:00.000,Sudan,Government of Sudan,Civilians,2,SAF,coded,Sudan before the war (protests),AFP,One more killed as Sudanese demand justice for post-coup crackdown victims,no_actor
+427808,2022-01-24 00:00:00.000,Sudan,Government of Sudan,Civilians,2,SAF,coded,Sudan before the war (protests),AFP,Second protester killed in latest Sudan anti-coup rally: medics,no_actor
+427808,2022-01-24 00:00:00.000,Sudan,Government of Sudan,Civilians,2,SAF,coded,Sudan before the war (protests),AFP,Two killed as Sudanese demand justice for post-coup crackdown victims,no_actor
+427808,2022-01-24 00:00:00.000,Sudan,Government of Sudan,Civilians,2,SAF,coded,Sudan before the war (protests),AFP,One killed during crackdown on Sudan protest: medics,no_actor
+427812,2022-01-24 00:00:00.000,Sudan,Government of Sudan,Civilians,1,SAF,coded,Sudan before the war (protests),AFP,Three killed as Sudanese demand justice for post-coup crackdown victims,no_actor
+427832,2022-01-27 00:00:00.000,Sudan,Government of Sudan,Civilians,1,SAF,coded,Sudan before the war (protests),Reuters,One Sudanese protester shot dead by security forces in Khartoum - medics,actor
+427834,2022-01-30 00:00:00.000,Sudan,Government of Sudan,Civilians,1,SAF,coded,Sudan before the war (protests),AFP,Protester killed in Sudan anti-coup rally: medics,no_actor
+427834,2022-01-30 00:00:00.000,Sudan,Government of Sudan,Civilians,1,SAF,coded,Sudan before the war (protests),AFP,Sudanese anti-coup protester killed in security crackdown,no_actor
+427834,2022-01-30 00:00:00.000,Sudan,Government of Sudan,Civilians,1,SAF,coded,Sudan before the war (protests),Reuters,One protester dies as security forces confront crowds in Khartoum - medics,actor
+428277,2022-01-12 00:00:00.000,Israel,Government of Israel,Hamas,2,PAL,coded,other,Reuters,UPDATE 1-Two Israeli officers killed by friendly fire in West Bank,no_actor
+429420,2022-02-24 00:00:00.000,Ukraine,Government of Russia (Soviet Union),Government of Ukraine,41,RUS,inferred,other,Reuters,Ukraine says 57 people killed on first day of Russian invasion,actor
+429425,2022-02-24 00:00:00.000,Ukraine,Government of Russia (Soviet Union),Government of Ukraine,18,RUS,coded,other,AFP,Eighteen killed in attack near Ukraine's Odessa,no_actor
+429470,2022-02-24 00:00:00.000,Ukraine,Government of Russia (Soviet Union),Government of Ukraine,20,RUS,inferred,other,AFP,Ukraine says 198 civilians killed in Russian invasion,actor
+429472,2022-02-26 00:00:00.000,Ukraine,Government of Russia (Soviet Union),Government of Ukraine,4,RUS,inferred,other,AFP,Greece protests to Russia over ethnic Greek civilian deaths,actor
+430672,2022-03-01 00:00:00.000,Israel,Government of Israel,PIJ,1,ISR,coded,Palestine,Reuters,"Israeli forces kill Palestinian gunman in West Bank raid, Palestinian health ministry says",actor
+430672,2022-03-01 00:00:00.000,Israel,Government of Israel,PIJ,1,ISR,coded,Palestine,AFP,Israel forces kill 2 Palestinians in West Bank arrest raid,actor
+430673,2022-03-01 00:00:00.000,Israel,Government of Israel,Civilians,1,ISR,coded,Palestine,AFP,Palestinian shot dead by Israeli forces in West Bank: ministry,actor
+431398,2022-02-14 00:00:00.000,Sudan,Government of Sudan,Civilians,1,SAF,coded,Sudan before the war (protests),AFP,Sudanese protester killed in crackdown on anti-coup rallies,no_actor
+431398,2022-02-14 00:00:00.000,Sudan,Government of Sudan,Civilians,1,SAF,coded,Sudan before the war (protests),Reuters,ONE PROTESTER SHOT DEAD IN SECOND DEATH DURING MONDAY SUDANESE DEMONSTRATIONS - CENTRAL DOCTORS' COMMITTEE ON TWITTER,no_actor
+431398,2022-02-14 00:00:00.000,Sudan,Government of Sudan,Civilians,1,SAF,coded,Sudan before the war (protests),Reuters,"SUDAN'S POLICE SAYS ONE PROTESTER KILLED, 102 POLICEMEN INJURED ON MONDAY'S DEMONSTRATIONS - MEDIA OFFICE FACEBOOK PAGE",no_actor
+431398,2022-02-14 00:00:00.000,Sudan,Government of Sudan,Civilians,1,SAF,coded,Sudan before the war (protests),Reuters,One protester killed as thousands rally across Sudan against coup - medics,no_actor
+431398,2022-02-14 00:00:00.000,Sudan,Government of Sudan,Civilians,1,SAF,coded,Sudan before the war (protests),AFP,Second anti-coup protester killed in Sudan: medics,no_actor
+431398,2022-02-14 00:00:00.000,Sudan,Government of Sudan,Civilians,1,SAF,coded,Sudan before the war (protests),Reuters,One protester dies after being shot at Sudan rally - Central Doctors' Committee,agentless
+431398,2022-02-14 00:00:00.000,Sudan,Government of Sudan,Civilians,1,SAF,coded,Sudan before the war (protests),AFP,Anti-coup protester shot dead in Sudan: medics,no_actor
+431409,2022-02-14 00:00:00.000,Sudan,Government of Sudan,Civilians,1,SAF,coded,Sudan before the war (protests),AFP,Two Sudanese protesters killed in crackdown on anti-coup rallies,no_actor
+431409,2022-02-14 00:00:00.000,Sudan,Government of Sudan,Civilians,1,SAF,coded,Sudan before the war (protests),Reuters,UPDATE 2-Two protesters killed as thousands rally against Sudan coup - medics,no_actor
+431412,2022-02-20 00:00:00.000,Sudan,Government of Sudan,Civilians,1,SAF,coded,Sudan before the war (protests),AFP,Sudanese man shot dead during anti-coup protests: medics,no_actor
+431412,2022-02-20 00:00:00.000,Sudan,Government of Sudan,Civilians,1,SAF,coded,Sudan before the war (protests),AFP,Sudanese man killed in crackdown on anti-coup protests as UN expert arrives,no_actor
+431412,2022-02-20 00:00:00.000,Sudan,Government of Sudan,Civilians,1,SAF,coded,Sudan before the war (protests),Reuters,Sudan hospital patient killed amid protests against military rule - medics,no_actor
+431412,2022-02-20 00:00:00.000,Sudan,Government of Sudan,Civilians,1,SAF,coded,Sudan before the war (protests),Reuters,REFILE-Sudan hospital patient killed amid protests against military rule - medics,no_actor
+431426,2022-02-28 00:00:00.000,Sudan,Government of Sudan,Civilians,1,SAF,coded,Sudan before the war (protests),AFP,Sudanese protester killed in anti-coup march,no_actor
+431426,2022-02-28 00:00:00.000,Sudan,Government of Sudan,Civilians,1,SAF,coded,Sudan before the war (protests),AFP,Sudanese protester killed as thousands march against coup,no_actor
+434111,2022-03-10 00:00:00.000,Sudan,Government of Sudan,Civilians,1,SAF,coded,Sudan before the war (protests),AFP,"Two dead as UN, AU warn of 'grave danger' in Sudan",agentless
+434111,2022-03-10 00:00:00.000,Sudan,Government of Sudan,Civilians,1,SAF,coded,Sudan before the war (protests),Reuters,Envoys warn of 'grave danger' in Sudan as two more killed in protests,no_actor
+434166,2022-03-21 00:00:00.000,Sudan,Government of Sudan,Civilians,1,SAF,coded,Sudan before the war (protests),AFP,Teenager killed in Sudan protest against military coup: medics,no_actor
+434189,2022-03-24 00:00:00.000,Sudan,Government of Sudan,Civilians,1,SAF,coded,Sudan before the war (protests),AFP,Sudan protester killed as thousands march against coup,no_actor
+434189,2022-03-24 00:00:00.000,Sudan,Government of Sudan,Civilians,1,SAF,coded,Sudan before the war (protests),Reuters,REFILE-Sudanese demonstrator killed as protests decry economic conditions - medics,no_actor
+434198,2022-03-31 00:00:00.000,Sudan,Government of Sudan,Civilians,1,SAF,coded,Sudan before the war (protests),AFP,"Protester killed as Sudanese rally against coup, hardship",no_actor
+434198,2022-03-31 00:00:00.000,Sudan,Government of Sudan,Civilians,1,SAF,coded,Sudan before the war (protests),Reuters,Another protester killed as Sudanese demonstrations enter sixth month - medics,no_actor
+434731,2022-03-31 00:00:00.000,Israel,Government of Israel,PIJ,2,ISR,inferred,Palestine,Reuters,Israeli forces on West Bank raid kill two Palestinians during clashes - health ministry,actor
+434731,2022-03-31 00:00:00.000,Israel,Government of Israel,PIJ,2,ISR,inferred,Palestine,AFP,2 Palestinians killed in Israeli raid on West Bank: ministry,actor
+434731,2022-03-31 00:00:00.000,Israel,Government of Israel,PIJ,2,ISR,inferred,Palestine,AFP,Three dead as West Bank violence escalates,agentless
+434734,2022-04-02 00:00:00.000,Israel,Government of Israel,PIJ,3,ISR,coded,Palestine,AFP,Israeli raid in West Bank kills three Islamic Jihad members: police,actor
+434734,2022-04-02 00:00:00.000,Israel,Government of Israel,PIJ,3,ISR,coded,Palestine,Reuters,UPDATE 1-Israeli forces kill three Palestinian militants in West Bank,actor
+436401,2022-04-09 00:00:00.000,Israel,Government of Israel,PIJ,2,ISR,inferred,Palestine,Reuters,Israeli forces kill Palestinian militant in W.Bank clash,actor
+436404,2022-04-10 00:00:00.000,Israel,Government of Israel,Civilians,1,ISR,coded,Palestine,AFP,Palestinian woman shot dead by Israeli forces in W.Bank: ministry,actor
+436404,2022-04-10 00:00:00.000,Israel,Government of Israel,Civilians,1,ISR,coded,Palestine,Reuters,"Israeli soldiers kill Palestinian woman in W. Bank, military investigating",actor
+436499,2022-04-14 00:00:00.000,Israel,Government of Israel,PIJ,3,ISR,coded,Palestine,AFP,2 Palestinians killed in Israeli raid on W.Bank: ministry,actor
+436499,2022-04-14 00:00:00.000,Israel,Government of Israel,PIJ,3,ISR,coded,Palestine,AFP,"Two Palestinians killed in W.Bank raid, week after Tel Aviv attack",no_actor
+436540,2022-04-27 00:00:00.000,Israel,Government of Israel,PIJ,1,ISR,coded,Palestine,AFP,Israeli forces kill Palestinian in West Bank clashes: Palestinian news agency,actor
+436540,2022-04-27 00:00:00.000,Israel,Government of Israel,PIJ,1,ISR,coded,Palestine,Reuters,"Israeli soldiers kill Palestinian in W. Bank clash, militant group says",actor
+436541,2022-04-29 00:00:00.000,Israel,Government of Israel,Hamas,1,PAL,coded,other,AFP,Hamas claims fatal West Bank attack,agentless
+436541,2022-04-29 00:00:00.000,Israel,Government of Israel,Hamas,1,PAL,coded,other,AFP,Security guard killed in West Bank gun attack,no_actor
+436541,2022-04-29 00:00:00.000,Israel,Government of Israel,Hamas,1,PAL,coded,other,AFP,Deadly West Bank attack after day of clashes in Jerusalem,agentless
+436541,2022-04-29 00:00:00.000,Israel,Government of Israel,Hamas,1,PAL,coded,other,AFP,Arrests after Palestinian group claims killing of W.Bank settler guard,no_actor
+436594,2022-04-06 00:00:00.000,Sudan,Government of Sudan,Civilians,1,SAF,coded,Sudan before the war (protests),Reuters,One protester shot dead by security forces in Sudan's Khartoum -medics,actor
+436594,2022-04-06 00:00:00.000,Sudan,Government of Sudan,Civilians,1,SAF,coded,Sudan before the war (protests),AFP,Protester killed in Sudan anti-coup rallies: medics,no_actor
+436594,2022-04-06 00:00:00.000,Sudan,Government of Sudan,Civilians,1,SAF,coded,Sudan before the war (protests),AFP,Protester killed as Sudanese protest 3 years after anti-Bashir sit-in,no_actor
+438886,2022-05-05 00:00:00.000,Sudan,Government of Sudan,Civilians,1,SAF,coded,Sudan before the war (protests),AFP,Armoured vehicle kills one at Sudan anti-coup demo: medics,no_actor
+438886,2022-05-05 00:00:00.000,Sudan,Government of Sudan,Civilians,1,SAF,coded,Sudan before the war (protests),Reuters,One protester killed by security forces in Sudan's Khartoum -medics,actor
+438929,2022-05-21 00:00:00.000,Sudan,Government of Sudan,Civilians,1,SAF,coded,Sudan before the war (protests),AFP,One killed in renewed anti-coup protests in Sudan,no_actor
+438952,2022-05-28 00:00:00.000,Sudan,Government of Sudan,Civilians,2,SAF,coded,Sudan before the war (protests),AFP,Two killed in Sudan anti-coup protests: medics,no_actor
+438952,2022-05-28 00:00:00.000,Sudan,Government of Sudan,Civilians,2,SAF,coded,Sudan before the war (protests),AFP,One killed in Sudan anti-coup protests: medics,no_actor
+440540,2022-05-11 00:00:00.000,Israel,Government of Israel,PIJ,1,ISR,inferred,Palestine,AFP,Al Jazeera journalist killed by Israeli forces in West Bank,actor
+440543,2022-05-21 00:00:00.000,Israel,Government of Israel,PIJ,1,ISR,coded,Palestine,AFP,Israeli forces shoot dead Palestinian teenager in West Bank clashes: Palestinian ministry,actor
+440543,2022-05-21 00:00:00.000,Israel,Government of Israel,PIJ,1,ISR,coded,Palestine,Reuters,"Israeli forces kill Palestinian teen militant during clash, group says",actor
+440543,2022-05-21 00:00:00.000,Israel,Government of Israel,PIJ,1,ISR,coded,Palestine,AFP,Palestinian teen killed by Israelis in West Bank: Palestinian ministry,actor
+440544,2022-05-25 00:00:00.000,Israel,Government of Israel,PIJ,1,ISR,coded,Palestine,AFP,Palestinian teen killed by Israel army in West Bank: Palestinians,actor
+440544,2022-05-25 00:00:00.000,Israel,Government of Israel,PIJ,1,ISR,coded,Palestine,Reuters,"Israeli forces kill Palestinian teen in West Bank clashes, Palestinian health ministry says",actor
+440609,2022-06-03 00:00:00.000,Ukraine,Government of Russia (Soviet Union),Government of Ukraine,1,RUS,inferred,other,Reuters,"Two Reuters journalists injured, driver killed in east Ukraine",no_actor
+442419,2022-06-03 00:00:00.000,Sudan,Government of Sudan,Civilians,1,SAF,coded,Sudan before the war (protests),AFP,Protester killed as UN rights expert visits Sudan: medics,no_actor
+442422,2022-06-06 00:00:00.000,Sudan,Government of Sudan,Civilians,1,SAF,coded,Sudan before the war (protests),AFP,Sudan anti-coup protester killed as civilian bloc reject talks,no_actor
+442449,2022-06-16 00:00:00.000,Sudan,Government of Sudan,Civilians,1,SAF,coded,Sudan before the war (protests),Reuters,ONE PROTESTER SHOT DEAD DURING PROTESTS IN SUDAN'S OMDURMAN - DOCTOR'S CENTRAL COMMITTEE,no_actor
+442454,2022-06-29 00:00:00.000,Israel,Government of Israel,PIJ,1,ISR,coded,Palestine,AFP,Palestinian killed by Israel army in West Bank,actor
+442454,2022-06-29 00:00:00.000,Israel,Government of Israel,PIJ,1,ISR,coded,Palestine,Reuters,Israeli soldiers kill Palestinian gunman in West Bank clash,actor
+442472,2022-06-30 00:00:00.000,Sudan,Government of Sudan,Civilians,4,SAF,coded,Sudan before the war (protests),AFP,UN rights chief urges 'independent' probe of Sudan protest killings,no_actor
+442472,2022-06-30 00:00:00.000,Sudan,Government of Sudan,Civilians,4,SAF,coded,Sudan before the war (protests),AFP,"Sudan protesters rally against coup leaders, day after nine killed",no_actor
+442472,2022-06-30 00:00:00.000,Sudan,Government of Sudan,Civilians,4,SAF,coded,Sudan before the war (protests),AFP,Two Sudanese anti-coup protesters shot dead: medics,no_actor
+442490,2022-06-30 00:00:00.000,Sudan,Government of Sudan,Civilians,5,SAF,coded,Sudan before the war (protests),AFP,Nine anti-coup protesters killed in Sudan mass rallies,no_actor
+444328,2022-08-01 00:00:00.000,Israel,Government of Israel,PIJ,1,ISR,coded,Palestine,AFP,Palestinian shot dead by Israeli army in West Bank: ministry,actor
+444439,2022-07-21 00:00:00.000,Sudan,Government of Sudan,Civilians,1,SAF,coded,Sudan before the war (protests),AFP,Sudan pro-democracy protester shot dead: medics,no_actor
+444450,2022-07-26 00:00:00.000,Sudan,Government of Sudan,Civilians,1,SAF,coded,Sudan before the war (protests),AFP,"Protester killed in Sudan rally against coup, tribal violence",no_actor
+446749,2022-08-05 00:00:00.000,Israel,Government of Israel,PIJ,16,ISR,inferred,Palestine,AFP,Child among 4 killed in Israel strikes on Gaza: health ministry,actor
+446749,2022-08-05 00:00:00.000,Israel,Government of Israel,PIJ,16,ISR,inferred,Palestine,AFP,Senior militant among more than 15 dead as Israel strikes Gaza,actor
+446749,2022-08-05 00:00:00.000,Israel,Government of Israel,PIJ,16,ISR,inferred,Palestine,AFP,Islamic Jihad says senior member killed in Israeli strike on Gaza,actor
+446786,2022-08-07 00:00:00.000,Israel,Government of Israel,PIJ,5,ISR,inferred,Palestine,AFP,Six children among 24 dead in Gaza violence: new Palestinian toll,agentless
+446786,2022-08-07 00:00:00.000,Israel,Government of Israel,PIJ,5,ISR,inferred,Palestine,AFP,"24 dead, including six children, in spiralling Gaza violence",agentless
+446801,2022-08-07 00:00:00.000,Israel,Government of Israel,PIJ,4,ISR,inferred,Palestine,AFP,UN slams 'unconscionable' killing of Palestinian children,no_actor
+447063,2022-09-05 00:00:00.000,Israel,Government of Israel,PIJ,1,ISR,coded,Palestine,Reuters,UPDATE 1-Member of Palestinian militant group killed in West Bank clash,no_actor
+447063,2022-09-05 00:00:00.000,Israel,Government of Israel,PIJ,1,ISR,coded,Palestine,AFP,Palestinian shot dead in Israeli army West Bank raid: Palestinian ministry,actor
+447143,2022-08-31 00:00:00.000,Sudan,Government of Sudan,Civilians,1,SAF,coded,Sudan before the war (protests),AFP,Protester killed in Sudan anti-coup rally,no_actor
+447143,2022-08-31 00:00:00.000,Sudan,Government of Sudan,Civilians,1,SAF,coded,Sudan before the war (protests),Reuters,Sudanese protester killed in latest round of Khartoum protests - medics,no_actor
+447143,2022-08-31 00:00:00.000,Sudan,Government of Sudan,Civilians,1,SAF,coded,Sudan before the war (protests),Reuters,REFILE-Sudanese protester dies during renewed protests in Khartoum -doctors' group,agentless
+450708,2022-09-07 00:00:00.000,Israel,Government of Israel,PIJ,1,ISR,coded,Palestine,AFP,Palestinian killed in Israel West Bank raid: Palestinians,actor
+450716,2022-09-08 00:00:00.000,Israel,Government of Israel,Hamas,1,ISR,coded,Palestine,AFP,Palestinian teen killed after attacking Israel soldier,actor
+450914,2022-10-05 00:00:00.000,Israel,Government of Israel,Hamas,1,ISR,inferred,Palestine,AFP,Palestinian killed by Israeli army in West Bank: Palestinian ministry,actor
+450914,2022-10-05 00:00:00.000,Israel,Government of Israel,Hamas,1,ISR,inferred,Palestine,Reuters,"Israeli forces kill Palestinian man in West Bank confrontation, health officials say",actor
+453452,2022-10-14 00:00:00.000,Israel,Government of Israel,Hamas,2,ISR,inferred,Palestine,AFP,Palestinian killed in Israeli West Bank raid: Palestinian ministry,actor
+453452,2022-10-14 00:00:00.000,Israel,Government of Israel,Hamas,2,ISR,inferred,Palestine,Reuters,"One Palestinian killed, one badly wounded by Israeli forces in West Bank",actor
+453825,2022-10-29 00:00:00.000,Israel,Government of Israel,Hamas,2,ISR,inferred,Palestine,Reuters,"Palestinian gunman kills one in Hebron settlement, is shot dead",no_actor
+453825,2022-10-29 00:00:00.000,Israel,Government of Israel,Hamas,2,ISR,inferred,Palestine,AFP,Palestinian attacker shot dead after killing Israeli in West Bank,actor
+453873,2022-11-03 00:00:00.000,Israel,Government of Israel,PIJ,2,ISR,inferred,Palestine,AFP,Israeli forces kill four Palestinians in latest violence,actor
+453873,2022-11-03 00:00:00.000,Israel,Government of Israel,PIJ,2,ISR,inferred,Palestine,Reuters,"Israeli forces kill four Palestinians in West Bank, Jerusalem clashes, medics say",actor
+457519,2022-11-21 00:00:00.000,Israel,Government of Israel,PIJ,1,ISR,inferred,Palestine,AFP,Palestinian man killed in Israeli army West Bank raid,actor
+457519,2022-11-21 00:00:00.000,Israel,Government of Israel,PIJ,1,ISR,inferred,Palestine,Reuters,Israeli troops kill Palestinian high-schooler in West Bank clash,actor
+457526,2022-11-23 00:00:00.000,Israel,Government of Israel,Hamas,2,ISR,inferred,Palestine,AFP,Teen killed in twin Jerusalem bus stop bombings,no_actor
+457535,2022-11-29 00:00:00.000,Israel,Government of Israel,PIJ,2,ISR,coded,Palestine,AFP,"Two Palestinians killed, including militant, in Israel raid",actor
+457585,2022-12-08 00:00:00.000,Israel,Government of Israel,PIJ,3,ISR,inferred,Palestine,AFP,Israel troops kill 4 Palestinians in West Bank unrest,actor
+457585,2022-12-08 00:00:00.000,Israel,Government of Israel,PIJ,3,ISR,inferred,Palestine,Reuters,Israeli forces kill 4 Palestinians in West Bank clashes,actor
+460237,2022-12-22 00:00:00.000,Israel,Government of Israel,Hamas,1,ISR,coded,Palestine,AFP,Palestinian militant killed in Israel West Bank incursion,actor
+460237,2022-12-22 00:00:00.000,Israel,Government of Israel,Hamas,1,ISR,coded,Palestine,Reuters,Israeli forces kill Palestinian fighter in West Bank clashes,actor
+460240,2023-01-01 00:00:00.000,Israel,Government of Israel,Hamas,3,ISR,inferred,Palestine,Reuters,Israeli forces kill two Palestinian gunmen in West Bank clash,actor
+460240,2023-01-01 00:00:00.000,Israel,Government of Israel,Hamas,3,ISR,inferred,Palestine,AFP,Israeli forces kill two Palestinians in West Bank: Palestinian ministry,actor
+460240,2023-01-01 00:00:00.000,Israel,Government of Israel,Hamas,3,ISR,inferred,Palestine,Reuters,Israeli troops kill two Palestinian gunmen in West Bank,actor
+462504,2023-01-12 00:00:00.000,Israel,Government of Israel,PIJ,2,ISR,inferred,Palestine,AFP,Israeli forces kill three Palestinians in West Bank operations,actor
+462510,2023-01-18 00:00:00.000,Israel,Government of Israel,PIJ,2,ISR,inferred,Palestine,Reuters,"Israeli forces kill gunman, teacher in W.Bank raid, Palestinians say",actor
+462518,2023-01-25 00:00:00.000,Israel,Government of Israel,Hamas,1,ISR,coded,Palestine,AFP,Israel forces kill Palestinian in alleged knife attack,actor
+462538,2023-01-26 00:00:00.000,Israel,Government of Israel,PIJ,9,ISR,inferred,Palestine,AFP,Nine killed in Israel West Bank raid: Palestinian ministry,actor
+462538,2023-01-26 00:00:00.000,Israel,Government of Israel,PIJ,9,ISR,inferred,Palestine,AFP,10 Palestinians killed as Israel launches deadliest West Bank raid in years,actor
+462538,2023-01-26 00:00:00.000,Israel,Government of Israel,PIJ,9,ISR,inferred,Palestine,Reuters,"Israeli troops kill 7 Palestinian gunmen, 2 civilians in Jenin clash, Palestinians say",actor
+466205,2023-02-06 00:00:00.000,Israel,Government of Israel,Hamas,5,ISR,coded,Palestine,Reuters,Israeli forces kill several armed militants in raid - army statement,actor
+466267,2023-02-12 00:00:00.000,Israel,Government of Israel,PIJ,2,ISR,inferred,Palestine,Reuters,"Israeli troops kill Palestinian boy, 14, in West Bank clash, medics say",actor
+466267,2023-02-12 00:00:00.000,Israel,Government of Israel,PIJ,2,ISR,inferred,Palestine,AFP,Israeli forces kill Palestinian boy in West Bank: ministry,actor
+466427,2023-02-22 00:00:00.000,Israel,Government of Israel,PIJ,11,ISR,inferred,Palestine,Reuters,"Israeli troops kill 11 Palestinians in West Bank clash, medics say",actor
+466427,2023-02-22 00:00:00.000,Israel,Government of Israel,PIJ,11,ISR,inferred,Palestine,AFP,Two Palestinians killed in Israeli West Bank raid: ministry,actor
+466427,2023-02-22 00:00:00.000,Israel,Government of Israel,PIJ,11,ISR,inferred,Palestine,Reuters,"Israeli troops besiege gunmen in West Bank city, two Palestinians killed",actor
+466427,2023-02-22 00:00:00.000,Israel,Government of Israel,PIJ,11,ISR,inferred,Palestine,AFP,"10 Palestinians killed, dozens shot in Israel West Bank raid",actor
+466427,2023-02-22 00:00:00.000,Israel,Government of Israel,PIJ,11,ISR,inferred,Palestine,AFP,"11 Palestinians killed, dozens shot in Israel West Bank raid",actor
+466443,2023-02-26 00:00:00.000,Israel,Hamas,Civilians,2,PAL,coded,other,Reuters,"Palestinian gunman kills 2 West Bank settlers, Israeli officials say",actor
+466443,2023-02-26 00:00:00.000,Israel,Hamas,Civilians,2,PAL,coded,other,AFP,Two Israelis killed in 'Palestinian terror attack': govt statement,no_actor
+466443,2023-02-26 00:00:00.000,Israel,Hamas,Civilians,2,PAL,coded,other,AFP,Three Palestinians killed by Israel forces in West Bank: ministry,no_actor
+466443,2023-02-26 00:00:00.000,Israel,Hamas,Civilians,2,PAL,coded,other,Reuters,Israeli forces kill six in raid on West Bank refugee camp,no_actor
+467885,2023-02-28 00:00:00.000,Sudan,Government of Sudan,Civilians,1,SAF,coded,Sudan before the war (protests),AFP,Protester killed in Khartoum anti-coup demonstration: medics,no_actor
+467885,2023-02-28 00:00:00.000,Sudan,Government of Sudan,Civilians,1,SAF,coded,Sudan before the war (protests),Reuters,"Sudanese protester killed as marches enter 17th month, despite talks",no_actor
+469277,2023-03-07 00:00:00.000,Israel,Government of Israel,Hamas,7,ISR,inferred,Palestine,AFP,Israeli troops kill one in Jenin raid: Palestinian health ministry,actor
+469277,2023-03-07 00:00:00.000,Israel,Government of Israel,Hamas,7,ISR,inferred,Palestine,Reuters,Israeli forces kill gunman suspected of Huwara shooting - Israeli TV,actor
+469277,2023-03-07 00:00:00.000,Israel,Government of Israel,Hamas,7,ISR,inferred,Palestine,AFP,Israeli troops kill six during new raid in Jenin,actor
+469277,2023-03-07 00:00:00.000,Israel,Government of Israel,Hamas,7,ISR,inferred,Palestine,AFP,Israeli forces kill six Palestinians including wanted militant in Jenin raid,actor
+469277,2023-03-07 00:00:00.000,Israel,Government of Israel,Hamas,7,ISR,inferred,Palestine,Reuters,Israeli forces kill six in raid on West Bank refugee camp,actor
+469277,2023-03-07 00:00:00.000,Israel,Government of Israel,Hamas,7,ISR,inferred,Palestine,AFP,Three suspected militants killed by Israel undercover unit,actor
+469415,2023-03-09 00:00:00.000,Israel,Government of Israel,PIJ,3,ISR,coded,Palestine,AFP,Three Palestinians killed by Israel forces in West Bank: ministry,actor
+469415,2023-03-09 00:00:00.000,Israel,Government of Israel,PIJ,3,ISR,coded,Palestine,Reuters,"THREE PALESTINIANS KILLED BY ISRAELI FORCES, PALESTINIAN HEALTH MINISTRY SAYS",actor
+469415,2023-03-09 00:00:00.000,Israel,Government of Israel,PIJ,3,ISR,coded,Palestine,Reuters,Israeli forces kill three Islamic Jihad gunmen in West Bank,actor
+469456,2023-03-16 00:00:00.000,Israel,Government of Israel,PIJ,4,ISR,inferred,Palestine,AFP,Israeli raid in West Bank kills four: Palestinian ministry,actor
+469456,2023-03-16 00:00:00.000,Israel,Government of Israel,PIJ,4,ISR,inferred,Palestine,Reuters,"Israeli forces kill four Palestinians, including gunmen and teen in West Bank - medics",actor
+469480,2023-03-09 00:00:00.000,Israel,Hamas,Civilians,1,PAL,coded,other,AFP,Israeli shot in Tel Aviv attack dies of wounds,agentless
+469498,2023-03-23 00:00:00.000,Israel,Government of Israel,PIJ,1,ISR,coded,Palestine,Reuters,Israeli forces kill Palestinian fighter in West Bank raid on first day of Ramadan,actor
+474052,2023-05-01 00:00:00.000,Israel,Government of Israel,PIJ,1,ISR,inferred,Palestine,AFP,Israeli forces kill Palestinian teen in West Bank raid,actor
+474052,2023-05-01 00:00:00.000,Israel,Government of Israel,PIJ,1,ISR,inferred,Palestine,Reuters,"Israeli forces kill Palestinian teen in West Bank raid, Palestinian officials say",actor
+474080,2023-05-02 00:00:00.000,Israel,Government of Israel,Hamas,1,ISR,inferred,Palestine,AFP,"One dead, five wounded in Israel strikes: Gaza health ministry",actor
+476947,2023-05-04 00:00:00.000,Israel,Government of Israel,Hamas,3,ISR,coded,Palestine,AFP,Israel says killed 3 suspects in murders of UK-Israeli women,actor
+476965,2023-05-06 00:00:00.000,Israel,Government of Israel,Hamas,2,ISR,coded,Palestine,Reuters,UPDATE 2-Two Palestinian militants killed in Israeli West Bank raid,actor
+476965,2023-05-06 00:00:00.000,Israel,Government of Israel,Hamas,2,ISR,coded,Palestine,Reuters,Two Palestinian militants killed in Israeli West Bank raid,actor
+476992,2023-05-09 00:00:00.000,Israel,Government of Israel,PIJ,11,ISR,inferred,Palestine,Reuters,Israeli strikes kill well-known Gaza dentist,actor
+477034,2023-05-09 00:00:00.000,Israel,Government of Israel,PIJ,2,ISR,coded,Palestine,AFP,New Israeli strike in Gaza kills two Palestinians: health ministry,actor
+477034,2023-05-09 00:00:00.000,Israel,Government of Israel,PIJ,2,ISR,coded,Palestine,AFP,"Israel strikes on Gaza kill three Islamic Jihad leaders, 12 others",actor
+477037,2023-05-10 00:00:00.000,Israel,Government of Israel,PIJ,3,ISR,inferred,Palestine,AFP,"Israel, Palestinian militants trade deadly fire over Gaza",actor
+477051,2023-05-11 00:00:00.000,Israel,Government of Israel,PIJ,3,ISR,coded,Palestine,AFP,Islamic Jihad says military leader killed in fresh Israeli strike in Gaza,actor
+477051,2023-05-11 00:00:00.000,Israel,Government of Israel,PIJ,3,ISR,coded,Palestine,Reuters,"ISRAELI AIR STRIKE KILLS HEAD OF ISLAMIC JIHAD ROCKET-LAUNCHING UNIT, MILITARY AND MILITANT GROUP SAY",actor
+477055,2023-05-11 00:00:00.000,Israel,Government of Israel,PIJ,1,ISR,coded,Palestine,Reuters,Israeli air strike in Gaza kills a commander of Islamic Jihad armed wing,actor
+477057,2023-05-11 00:00:00.000,Israel,Government of Israel,PIJ,1,ISR,inferred,Palestine,AFP,Rocket fired from Gaza kills one in central Israel: police,actor
+477070,2023-05-12 00:00:00.000,Israel,Government of Israel,PIJ,2,ISR,coded,Palestine,Reuters,UPDATE 2-Top Islamic Jihad leader killed in latest Israeli strike in Gaza -official,actor
+477070,2023-05-12 00:00:00.000,Israel,Government of Israel,PIJ,2,ISR,coded,Palestine,AFP,Islamic Jihad says commander killed in Israeli strike on central Gaza,actor
+477091,2023-05-09 00:00:00.000,Israel,Government of Israel,PIJ,2,ISR,inferred,Palestine,AFP,Gaza ceasefire takes effect after five days of deadly fighting,agentless
+477101,2023-05-15 00:00:00.000,Israel,Government of Israel,PIJ,1,ISR,coded,Palestine,AFP,Israeli army kills Palestinian in West Bank: Palestinian ministry,actor
+477101,2023-05-15 00:00:00.000,Israel,Government of Israel,PIJ,1,ISR,coded,Palestine,Reuters,Israeli forces kill Palestinian man in West Bank raid,actor
+477224,2023-05-09 00:00:00.000,Israel,Government of Israel,PIJ,2,ISR,inferred,Palestine,AFP,Top militants among 12 killed in Israeli strikes on Gaza,actor
+478023,2023-06-19 00:00:00.000,Israel,Government of Israel,PIJ,7,ISR,inferred,Palestine,AFP,Israeli forces kill two Palestinians in West Bank raid,actor
+478023,2023-06-19 00:00:00.000,Israel,Government of Israel,PIJ,7,ISR,inferred,Palestine,Reuters,"Israeli forces kill 2 Palestinians in West Bank clash, medics say",actor
+478023,2023-06-19 00:00:00.000,Israel,Government of Israel,PIJ,7,ISR,inferred,Palestine,AFP,Four shot dead near West Bank settlement,no_actor
+478023,2023-06-19 00:00:00.000,Israel,Government of Israel,PIJ,7,ISR,inferred,Palestine,AFP,Three Palestinians killed in Israeli West Bank raid with helicopter fire,actor
+478023,2023-06-19 00:00:00.000,Israel,Government of Israel,PIJ,7,ISR,inferred,Palestine,AFP,Five Palestinians killed as Israel deploys helicopters in West Bank,actor
+478023,2023-06-19 00:00:00.000,Israel,Government of Israel,PIJ,7,ISR,inferred,Palestine,Reuters,"Israeli troops, backed by helicopter, kill 5 Palestinians in clash",actor
+478023,2023-06-19 00:00:00.000,Israel,Government of Israel,PIJ,7,ISR,inferred,Palestine,Reuters,"UPDATE 8-Israeli troops, backed by helicopter, kill 5 Palestinians in clash",actor
+478023,2023-06-19 00:00:00.000,Israel,Government of Israel,PIJ,7,ISR,inferred,Palestine,AFP,Four shot dead near West Bank settlement: Israeli medics,actor
+478042,2023-06-20 00:00:00.000,Israel,Hamas,Civilians,4,PAL,coded,other,AFP,Four shot dead near West Bank settlement: Israeli medics,no_actor
+478042,2023-06-20 00:00:00.000,Israel,Hamas,Civilians,4,PAL,coded,other,AFP,Four shot dead near West Bank settlement,no_actor
+478042,2023-06-20 00:00:00.000,Israel,Hamas,Civilians,4,PAL,coded,other,Reuters,Palestinian gunmen kill four Israelis in West Bank,actor
+481611,2023-06-15 00:00:00.000,Sudan,RSF,Civilians,13,RSF,coded,Sudan war,Reuters,"SPECIAL REPORT-Arab fighters killed boys and men in war on Sudan tribe, mothers allege",no_actor
+481992,2023-06-15 00:00:00.000,Sudan,RSF,Civilians,0,RSF,coded,Sudan war,Reuters,The Slaughter of El Geneina,no_actor
+482167,2023-06-21 00:00:00.000,Israel,Government of Israel,PIJ,3,ISR,inferred,Palestine,Reuters,Israeli military says it kills militants in West Bank drone attack,actor
+482167,2023-06-21 00:00:00.000,Israel,Government of Israel,PIJ,3,ISR,inferred,Palestine,AFP,Three killed in Israel West Bank drone strike as violence escalates,actor
+482167,2023-06-21 00:00:00.000,Israel,Government of Israel,PIJ,3,ISR,inferred,Palestine,Reuters,UPDATE 3-Israeli military says it kills militants in West Bank drone attack,actor
+482337,2023-07-03 00:00:00.000,Israel,Government of Israel,Civilians,0,ISR,coded,Palestine,AFP,Large-scale Israeli army operation kills eight in West Bank,actor
+482350,2023-07-21 00:00:00.000,Israel,Government of Israel,Civilians,0,ISR,coded,Palestine,Reuters,UPDATE 1-Israeli troops kill 2 Palestinians in West Bank violence -Palestinian officials,actor
+482350,2023-07-21 00:00:00.000,Israel,Government of Israel,Civilians,0,ISR,coded,Palestine,AFP,Israel forces kill Palestinian accused of car ramming,actor
+482775,2023-07-21 00:00:00.000,Sudan,RSF,Civilians,1,RSF,coded,Sudan war,AFP,Rockets in Sudan's Darfur kill 16 civilians: lawyers,no_actor
+484840,2023-07-25 00:00:00.000,Israel,Government of Israel,Hamas,3,ISR,coded,Palestine,AFP,Three Palestinians killed by Israel troops: Palestinian ministry,actor
+484840,2023-07-25 00:00:00.000,Israel,Government of Israel,Hamas,3,ISR,coded,Palestine,Reuters,Israeli troops kill three Palestinian Hamas gunmen in West Bank clash,actor
+484840,2023-07-25 00:00:00.000,Israel,Government of Israel,Hamas,3,ISR,coded,Palestine,AFP,Three Palestinian militants killed by Israeli troops in West Bank,actor
+484840,2023-07-25 00:00:00.000,Israel,Government of Israel,Hamas,3,ISR,coded,Palestine,Reuters,UPDATE 3-Israeli troops kill three Palestinian Hamas gunmen in West Bank clash,actor
+484875,2023-08-01 00:00:00.000,Israel,Government of Israel,Hamas,1,ISR,coded,Palestine,Reuters,Palestinian killed after wounding five Israelis in gun attack,actor
+484875,2023-08-01 00:00:00.000,Israel,Government of Israel,Hamas,1,ISR,coded,Palestine,AFP,"Six Israelis wounded in West Bank shooting, gunman killed: police",actor
+484875,2023-08-01 00:00:00.000,Israel,Government of Israel,Hamas,1,ISR,coded,Palestine,Reuters,Palestinian killed after wounding six Israelis in gun attack,actor
+487626,2023-08-06 00:00:00.000,Israel,Government of Israel,PIJ,3,ISR,coded,Palestine,AFP,Israel forces kill three West Bank militants: army,actor
+487626,2023-08-06 00:00:00.000,Israel,Government of Israel,PIJ,3,ISR,coded,Palestine,AFP,Israel forces kill three Palestinian militants in West Bank: army,actor
+487626,2023-08-06 00:00:00.000,Israel,Government of Israel,PIJ,3,ISR,coded,Palestine,Reuters,THREE PALESTINIAN MILITANTS SHOT DEAD BY ISRAELI SECURITY FORCES IN THE WEST BANK - ISRAELI POLICE,actor
+487626,2023-08-06 00:00:00.000,Israel,Government of Israel,PIJ,3,ISR,coded,Palestine,Reuters,"Three Palestinian militants shot dead by Israeli security forces, Israeli police say",actor
+487626,2023-08-06 00:00:00.000,Israel,Government of Israel,PIJ,3,ISR,coded,Palestine,Reuters,"Three Palestinian militants shot dead, say Israeli police",actor
+487647,2023-08-11 00:00:00.000,Israel,Government of Israel,PIJ,1,ISR,inferred,Palestine,Reuters,"Israeli forces kill Palestinian, wound eight, in West Bank raid - news agency",actor
+487647,2023-08-11 00:00:00.000,Israel,Government of Israel,PIJ,1,ISR,inferred,Palestine,Reuters,"Israeli forces kill Palestinian, wound eight, in West Bank raid",actor
+487647,2023-08-11 00:00:00.000,Israel,Government of Israel,PIJ,1,ISR,inferred,Palestine,Reuters,"UPDATE 1-Israeli forces kill Palestinian, wound eight, in West Bank raid",actor
+487651,2023-08-15 00:00:00.000,Israel,Government of Israel,PIJ,2,ISR,inferred,Palestine,Reuters,TWO PALESTINIANS KILLED BY ISRAELI FORCES AT AQABAT JABR REFUGEE CAMP IN WEST BANK -MEDICAL SOURCE TELLS REUTERS,actor
+487651,2023-08-15 00:00:00.000,Israel,Government of Israel,PIJ,2,ISR,inferred,Palestine,Reuters,"Israeli forces kill 2 Palestinians in raid on West Bank refugee camp, says medical source",actor
+487651,2023-08-15 00:00:00.000,Israel,Government of Israel,PIJ,2,ISR,inferred,Palestine,AFP,Israel troops kill 2 Palestinians in West Bank: ministry,actor
+487651,2023-08-15 00:00:00.000,Israel,Government of Israel,PIJ,2,ISR,inferred,Palestine,AFP,Israel troops kill two Palestinians in West Bank,actor
+487651,2023-08-15 00:00:00.000,Israel,Government of Israel,PIJ,2,ISR,inferred,Palestine,Reuters,Israeli forces kill 2 Palestinians in West Bank raid - medical sources,actor
+488082,2023-08-22 00:00:00.000,Israel,Government of Israel,PIJ,1,ISR,coded,Palestine,Reuters,Israeli forces kill Palestinian teen in West Bank clash,actor
+488082,2023-08-22 00:00:00.000,Israel,Government of Israel,PIJ,1,ISR,coded,Palestine,AFP,Palestinian teen killed in West Bank,no_actor
+488082,2023-08-22 00:00:00.000,Israel,Government of Israel,PIJ,1,ISR,coded,Palestine,Reuters,UPDATE 3-Israeli forces kill Palestinian militant in West Bank clash,actor
+489455,2023-09-01 00:00:00.000,Israel,Government of Israel,PIJ,0,ISR,inferred,Palestine,Reuters,Israeli forces kill Palestinian man in West Bank,actor
+489455,2023-09-01 00:00:00.000,Israel,Government of Israel,PIJ,0,ISR,inferred,Palestine,AFP,Israeli forces kill Palestinian in West Bank raid: ministry,actor
+491500,2023-09-05 00:00:00.000,Israel,Government of Israel,PIJ,1,ISR,coded,Palestine,AFP,Israeli forces kill Palestinian in West Bank: ministry,actor
+491500,2023-09-05 00:00:00.000,Israel,Government of Israel,PIJ,1,ISR,coded,Palestine,AFP,Palestinian killed by Israel forces in West Bank: ministry,actor
+491500,2023-09-05 00:00:00.000,Israel,Government of Israel,PIJ,1,ISR,coded,Palestine,Reuters,"Israeli troops kill Palestinian during West Bank clash, medics say",actor
+491622,2023-09-19 00:00:00.000,Israel,Government of Israel,Hamas,4,ISR,inferred,Palestine,AFP,Israeli raid on West Bank camp kills 2 Palestinians: ministry,actor
+491622,2023-09-19 00:00:00.000,Israel,Government of Israel,Hamas,4,ISR,inferred,Palestine,AFP,Israel troops kill Palestinian in West Bank raid: ministry,actor
+491622,2023-09-19 00:00:00.000,Israel,Government of Israel,Hamas,4,ISR,inferred,Palestine,Reuters,"TWO PALESTINIANS KILLED IN CLASHES WITH ISRAELI FORCES IN WEST BANK, PALESTINIAN OFFICIALS SAY",actor
+491622,2023-09-19 00:00:00.000,Israel,Government of Israel,Hamas,4,ISR,inferred,Palestine,AFP,"Israel forces kill 3 Palestinians in West Bank, one in Gaza",actor
+491622,2023-09-19 00:00:00.000,Israel,Government of Israel,Hamas,4,ISR,inferred,Palestine,AFP,Israel troops kill Palestinian in West Bank raid,actor
+491622,2023-09-19 00:00:00.000,Israel,Government of Israel,Hamas,4,ISR,inferred,Palestine,AFP,Israel army raid in West Bank kills Palestinian,actor
+491651,2023-09-22 00:00:00.000,Israel,Government of Israel,PIJ,1,ISR,coded,Palestine,AFP,Israeli forces kill Palestinian militant in West Bank,actor
+491651,2023-09-22 00:00:00.000,Israel,Government of Israel,PIJ,1,ISR,coded,Palestine,Reuters,Israeli forces kill Palestinian fighter in northern West Bank raid,actor
+491656,2023-09-24 00:00:00.000,Israel,Government of Israel,Hamas,2,ISR,inferred,Palestine,Reuters,Two Palestinians killed in Israeli forces' incursion in West Bank -report,actor
+491656,2023-09-24 00:00:00.000,Israel,Government of Israel,Hamas,2,ISR,inferred,Palestine,AFP,Israeli forces kill two Palestinians in West Bank raid: ministry,actor
+491656,2023-09-24 00:00:00.000,Israel,Government of Israel,Hamas,2,ISR,inferred,Palestine,Reuters,"Israeli forces kill two Palestinians in West Bank raid -Hamas, emergency workers",actor
+491656,2023-09-24 00:00:00.000,Israel,Government of Israel,Hamas,2,ISR,inferred,Palestine,AFP,Israeli forces kill 2 Palestinians in West Bank raid: ministry,actor
+491771,2023-09-29 00:00:00.000,Israel,Government of Israel,Hamas,1,ISR,coded,Palestine,Reuters,Israeli troops kill Hamas man who army says attacked post in West Bank,actor
+491771,2023-09-29 00:00:00.000,Israel,Government of Israel,Hamas,1,ISR,coded,Palestine,AFP,Hamas volunteer killed by Israeli troops in West Bank,actor
+491771,2023-09-29 00:00:00.000,Israel,Government of Israel,Hamas,1,ISR,coded,Palestine,AFP,Hamas militant killed by Israeli troops in West Bank,actor
+494192,2023-10-05 00:00:00.000,Israel,Government of Israel,Hamas,2,ISR,coded,Palestine,AFP,Israeli forces kill 2 Palestinians in West Bank: ministry,actor
+494192,2023-10-05 00:00:00.000,Israel,Government of Israel,Hamas,2,ISR,coded,Palestine,AFP,Israeli forces kill 2 Palestinian militants in West Bank,actor
+494211,2023-10-07 00:00:00.000,Israel,Government of Israel,Hamas,1,ISR,inferred,Palestine,AFP,One woman killed in Israel from Gaza rocket fire: medics,actor
+494211,2023-10-07 00:00:00.000,Israel,Government of Israel,Hamas,1,ISR,inferred,Palestine,AFP,"Rocket barrages from Gaza hit Israel, killing at least one",actor
+494328,2023-10-07 00:00:00.000,Israel,Government of Israel,Hamas,8,ISR,inferred,Palestine,AFP,At least 9 killed in Gaza as conflict flares with Israel: AFP,actor
+494338,2023-10-07 00:00:00.000,Israel,Government of Israel,Hamas,24,ISR,coded,Palestine,Reuters,ISRAELI MILITARY SAYS NAVY FORCES HAVE KILLED DOZENS OF PALESTINIAN MILITANTS TRYING TO INFILTRATE ISRAEL BY SEA,actor
+494340,2023-10-07 00:00:00.000,Israel,Government of Israel,Hamas,1,ISR,inferred,Palestine,Reuters,"NURSE, AMBULANCE DRIVER KILLED IN ISRAELI STRIKES ON TWO HOSPITALS IN GAZA - MEDICAL AID GROUP MSF",actor
+494340,2023-10-07 00:00:00.000,Israel,Government of Israel,Hamas,1,ISR,inferred,Palestine,Reuters,"Nurse, ambulance driver killed in Israeli strikes in Gaza -Medecins Sans Frontieres",actor
+494422,2023-10-07 00:00:00.000,Israel,Government of Israel,Hamas,163,ISR,inferred,Palestine,Reuters,Israel vows 'mighty vengeance' after surprise attack by Hamas kills hundreds,no_actor
+494422,2023-10-07 00:00:00.000,Israel,Government of Israel,Hamas,163,ISR,inferred,Palestine,Reuters,UPDATE 17-Israel vows 'mighty vengeance' after surprise attack by Hamas kills hundreds,no_actor
+494422,2023-10-07 00:00:00.000,Israel,Government of Israel,Hamas,163,ISR,inferred,Palestine,AFP,"Almost 1,000 killed in Israel war with Hamas",actor
+494422,2023-10-07 00:00:00.000,Israel,Government of Israel,Hamas,163,ISR,inferred,Palestine,Reuters,"ISRAELI DEATH TOLL FROM HAMAS ATTACK OVER 400, MORE THAN 2,000 WOUNDED -ISRAELI TV STATIONS",actor
+494422,2023-10-07 00:00:00.000,Israel,Government of Israel,Hamas,163,ISR,inferred,Palestine,Reuters,ISRAELI TV REPORTS PUT ISRAELI DEATH TOLL FROM HAMAS ATTACK AT 500-600,actor
+494422,2023-10-07 00:00:00.000,Israel,Government of Israel,Hamas,163,ISR,inferred,Palestine,AFP,"Israel says over 600 dead, more than 100 'prisoners' in war with Hamas",agentless
+494422,2023-10-07 00:00:00.000,Israel,Government of Israel,Hamas,163,ISR,inferred,Palestine,Reuters,"AT LEAST 700 ISRAELIS KILLED IN HAMAS ATTACK, ISRAEL'S N12 NEWS REPORTS",actor
+494422,2023-10-07 00:00:00.000,Israel,Government of Israel,Hamas,163,ISR,inferred,Palestine,AFP,12 Thais killed in Israel-Gaza violence: government,actor
+494422,2023-10-07 00:00:00.000,Israel,Government of Israel,Hamas,163,ISR,inferred,Palestine,Reuters,"GUTERRES: OVER 800 ISRAELIS DEAD AND MORE THAN 2,500 INJURED",actor
+494422,2023-10-07 00:00:00.000,Israel,Government of Israel,Hamas,163,ISR,inferred,Palestine,Reuters,AT LEAST 900 PEOPLE DEAD IN HAMAS ATTACK ON ISRAEL -ISRAELI TV CHANNELS REPORT,actor
+494422,2023-10-07 00:00:00.000,Israel,Government of Israel,Hamas,163,ISR,inferred,Palestine,AFP,Death toll rises to 800 in Israel war with Hamas: govt,actor
+494422,2023-10-07 00:00:00.000,Israel,Government of Israel,Hamas,163,ISR,inferred,Palestine,Reuters,ISRAEL KAN TV: DEATH TOLL FROM HAMAS ATTACK THAT BEGAN ON SATURDAY RISES TO 800,actor
+494422,2023-10-07 00:00:00.000,Israel,Government of Israel,Hamas,163,ISR,inferred,Palestine,Reuters,"U.S. says nine Americans killed in Israel, others still missing",actor
+494422,2023-10-07 00:00:00.000,Israel,Government of Israel,Hamas,163,ISR,inferred,Palestine,Reuters,ISRAELI EMBASSY IN U.S.: ISRAELI DEATH TOLL FROM HAMAS ATTACK ON SATURDAY RISES TO MORE THAN 1000,actor
+494422,2023-10-07 00:00:00.000,Israel,Government of Israel,Hamas,163,ISR,inferred,Palestine,Reuters,"DEATH TOLL FROM HAMAS ATTACK IN ISRAEL RISES TO 1,200 -ISRAEL'S PUBLIC BROADCASTER KAN",actor
+494422,2023-10-07 00:00:00.000,Israel,Government of Israel,Hamas,163,ISR,inferred,Palestine,Reuters,"ISRAELI DEATH TOLL RISES TO AT LEAST 1,300 SINCE HAMAS ATTACK ON SATURDAY -ISRAEL'S PUBLIC BROADCASTER KAN",actor
+494422,2023-10-07 00:00:00.000,Israel,Government of Israel,Hamas,163,ISR,inferred,Palestine,Reuters,"At least 1,300 Israelis killed since Hamas attack on Saturday - Kan broadcaster",actor
+494422,2023-10-07 00:00:00.000,Israel,Government of Israel,Hamas,163,ISR,inferred,Palestine,Reuters,"ISRAELI MILITARY SPOKESMAN CONFIRMS DEATH TOLL AT 1,200 WITH MORE THAN 2,700 WOUNDED",actor
+494422,2023-10-07 00:00:00.000,Israel,Government of Israel,Hamas,163,ISR,inferred,Palestine,AFP,"Israeli death toll rises above 1,000 in war with Hamas: army",actor
+494422,2023-10-07 00:00:00.000,Israel,Government of Israel,Hamas,163,ISR,inferred,Palestine,AFP,"Israel death toll in war with Hamas rises to over 1,300: army",actor
+494422,2023-10-07 00:00:00.000,Israel,Government of Israel,Hamas,163,ISR,inferred,Palestine,AFP,Israel social security data reveals true picture of Oct 7 deaths,actor
+494650,2023-10-07 00:00:00.000,Israel,Hamas,Civilians,366,PAL,coded,other,AFP,British man killed in Hamas attack in Israel: family,actor
+494650,2023-10-07 00:00:00.000,Israel,Hamas,Civilians,366,PAL,coded,other,Reuters,"London-born man killed in Israel, another UK citizen missing",no_actor
+494650,2023-10-07 00:00:00.000,Israel,Hamas,Civilians,366,PAL,coded,other,AFP,250 dead at site of music festival attacked by Hamas: Israeli NGO,actor
+494650,2023-10-07 00:00:00.000,Israel,Hamas,Civilians,366,PAL,coded,other,Reuters,"Israel retaliates after Hamas attacks, deaths pass 1,100",actor
+494650,2023-10-07 00:00:00.000,Israel,Hamas,Civilians,366,PAL,coded,other,AFP,"Eight French nationals killed, missing or hostages in Hamas attack: MP",actor
+494650,2023-10-07 00:00:00.000,Israel,Hamas,Civilians,366,PAL,coded,other,Reuters,Abandoned cars underline panic at Israeli music festival where Hamas gunmen killed hundreds,actor
+494650,2023-10-07 00:00:00.000,Israel,Hamas,Civilians,366,PAL,coded,other,Reuters,UPDATE 1-Abandoned cars underline panic at Israeli music festival where Hamas gunmen killed hundreds,actor
+494650,2023-10-07 00:00:00.000,Israel,Hamas,Civilians,366,PAL,coded,other,Reuters,Fourth death of Canadian reported in Hamas attack on Israel,actor
+494650,2023-10-07 00:00:00.000,Israel,Hamas,Civilians,366,PAL,coded,other,AFP,'Helpless': How a massacre unfolded at Israel music festival,no_actor
+494751,2023-10-07 00:00:00.000,Israel,Hamas,Civilians,10,PAL,coded,other,AFP,10 Nepalis killed in Hamas assault on Israel: embassy,actor
+494751,2023-10-07 00:00:00.000,Israel,Hamas,Civilians,10,PAL,coded,other,Reuters,Nepal says 10 nationals killed in Israel after Hamas attack,actor
+494751,2023-10-07 00:00:00.000,Israel,Hamas,Civilians,10,PAL,coded,other,AFP,"Foreigners killed, abducted or missing after Hamas attack",actor
+494802,2023-10-07 00:00:00.000,Israel,Government of Israel,Hamas,15,PAL,coded,other,AFP,"Foreigners killed, missing or abducted in Hamas attack",actor
+495131,2023-10-08 00:00:00.000,Israel,Government of Israel,Hamas,6,ISR,inferred,Palestine,Reuters,HAMAS SAYS ISRAELI BOMBING OF GAZA ON SUNDAY AND MONDAY KILLED FOUR ISRAELI CAPTIVES -TELEGRAM,actor
+495131,2023-10-08 00:00:00.000,Israel,Government of Israel,Hamas,6,ISR,inferred,Palestine,Reuters,HAMAS ARMED WING: FOUR ISRAELI CAPTIVES AND THEIR HAMAS CAPTORS KILLED IN ISRAELI STRIKES SINCE SUNDAY,actor
+495131,2023-10-08 00:00:00.000,Israel,Government of Israel,Hamas,6,ISR,inferred,Palestine,Reuters,Hamas says four Israelis held in Gaza killed in Israeli strikes since Sunday,actor
+495131,2023-10-08 00:00:00.000,Israel,Government of Israel,Hamas,6,ISR,inferred,Palestine,AFP,Israeli strikes on Gaza kill four 'prisoners': Hamas,actor
+495138,2023-10-09 00:00:00.000,Israel,Government of Israel,Hamas,2,ISR,inferred,Palestine,Reuters,GAZA HEALTH MINISTRY: DOZENS OF PALESTINIANS KILLED AND WOUNDED IN ISRAELI STRIKES ON JABALIA REFUGEE CAMP MONDAY,actor
+495138,2023-10-09 00:00:00.000,Israel,Government of Israel,Hamas,2,ISR,inferred,Palestine,Reuters,"Dozens of Palestinians killed, wounded in Israeli strikes on Gaza refugee camp on Monday",actor
+495752,2023-10-10 00:00:00.000,Israel,Government of Israel,Hamas,3,ISR,inferred,Palestine,AFP,Three Palestinian journalists killed in Israel Gaza strike: media union,actor
+495752,2023-10-10 00:00:00.000,Israel,Government of Israel,Hamas,3,ISR,inferred,Palestine,AFP,"Israel says 1,500 Hamas militants dead after battles near Gaza",agentless
+495803,2023-10-13 00:00:00.000,Israel,Government of Israel,Hamas,1,ISR,coded,Palestine,AFP,Israel strike kills senior Hamas military commander: army,actor
+495810,2023-10-13 00:00:00.000,Israel,Government of Israel,Hamas,8,ISR,inferred,Palestine,Reuters,Israeli air strikes kill at least 324 Palestinians in the past 24 hours - Gaza,actor
+495810,2023-10-13 00:00:00.000,Israel,Government of Israel,Hamas,8,ISR,inferred,Palestine,AFP,Israel army says killed Hamas elite unit commander,actor
+495810,2023-10-13 00:00:00.000,Israel,Government of Israel,Hamas,8,ISR,inferred,Palestine,AFP,Hamas says Israel strikes kill nine more captives,actor
+495810,2023-10-13 00:00:00.000,Israel,Government of Israel,Hamas,8,ISR,inferred,Palestine,AFP,"More than 600 children among 1,900 killed in Gaza: health ministry",no_actor
+495810,2023-10-13 00:00:00.000,Israel,Government of Israel,Hamas,8,ISR,inferred,Palestine,AFP,"Israeli strikes on Gaza kill at least 1,799: health ministry",actor
+495810,2023-10-13 00:00:00.000,Israel,Government of Israel,Hamas,8,ISR,inferred,Palestine,Reuters,"GAZA HEALTH MINISTRY: 1,799 PALESTINIANS KILLED AND 6,388 WOUNDED IN ISRAELI AIR STRIKES IN GAZA SINCE SATURDAY",actor
+495816,2023-10-10 00:00:00.000,Israel,Government of Israel,Hamas,2,ISR,coded,Palestine,Reuters,"Two members from Hamas political office killed in air strike, official says",no_actor
+495816,2023-10-10 00:00:00.000,Israel,Government of Israel,Hamas,2,ISR,coded,Palestine,Reuters,ISRAELI AIR STRIKE KILLS TWO SENIOR HAMAS OFFICIALS IN GAZA- AN OFFICIAL,actor
+495816,2023-10-10 00:00:00.000,Israel,Government of Israel,Hamas,2,ISR,coded,Palestine,Reuters,"UPDATE 2-Two members from Hamas political office killed in air strike, official says",no_actor
+495817,2023-10-07 00:00:00.000,Israel,Government of Israel,Hamas,23,PAL,coded,other,AFP,Smell of death fills Israeli kibbutz where civilians were slain,no_actor
+495817,2023-10-07 00:00:00.000,Israel,Government of Israel,Hamas,23,PAL,coded,other,Reuters,Bodies of residents and militants lie in the grounds of ravaged Israeli kibbutz,agentless
+495817,2023-10-07 00:00:00.000,Israel,Government of Israel,Hamas,23,PAL,coded,other,AFP,Israeli local official killed in firefight with attackers from Gaza: council,no_actor
+495817,2023-10-07 00:00:00.000,Israel,Government of Israel,Hamas,23,PAL,coded,other,AFP,No confirmed figure on kibbutz baby deaths: Israeli foreign ministry,agentless
+495817,2023-10-07 00:00:00.000,Israel,Government of Israel,Hamas,23,PAL,coded,other,AFP,Wrecked Israeli community grieves for peaceniks killed in Hamas attacks,actor
+495817,2023-10-07 00:00:00.000,Israel,Government of Israel,Hamas,23,PAL,coded,other,AFP,'He died so I could live': Israeli couple torn apart in Hamas attack,actor
+495818,2023-10-10 00:00:00.000,Israel,Government of Israel,Hamas,4,ISR,inferred,Palestine,AFP,Four Palestinian journalists killed in Israel Gaza strikes: media unions,actor
+495835,2023-10-09 00:00:00.000,Israel,Government of Israel,Hamas,5,ISR,inferred,Palestine,Reuters,Rescuers pull bodies from Gazan municipal building used as shelter,agentless
+495884,2023-10-10 00:00:00.000,Israel,Government of Israel,Hamas,3,ISR,coded,Palestine,AFP,'Three terrorists' killed in exchange of fire in Ashkelon: Israel army,actor
+496027,2023-10-12 00:00:00.000,Israel,Government of Israel,PIJ,1,ISR,inferred,Palestine,AFP,Israeli fire kills 9 in West Bank as Palestinians rally for Gaza: ministry,actor
+496179,2023-10-17 00:00:00.000,Israel,Government of Israel,Hamas,134,ISR,inferred,Palestine,AFP,"Around 3,000 Gazans killed in Israeli strikes: Hamas ministry",actor
+496187,2023-10-17 00:00:00.000,Israel,Government of Israel,Hamas,471,ISR,inferred,Palestine,AFP,WHO condemns deadly strike on Gaza hospital,agentless
+496187,2023-10-17 00:00:00.000,Israel,Government of Israel,Hamas,471,ISR,inferred,Palestine,Reuters,U.S. intel says Gaza hospital death toll likely between 100-300,agentless
+496188,2023-10-17 00:00:00.000,Israel,Government of Israel,Hamas,94,ISR,inferred,Palestine,Reuters,Israeli air strike kills senior Hamas armed commander Ayman Nofal in Gaza,actor
+496195,2023-10-18 00:00:00.000,Israel,Government of Israel,Hamas,39,ISR,inferred,Palestine,Reuters,18 PALESTINIANS KILLED IN SERIES OF ISRAELI AIR STRIKES IN JABALIA REFUGEE CAMP IN NORTHERN GAZA STRIP - HAMAS-RUN INTERIOR MINISTRY,actor
+496198,2023-10-19 00:00:00.000,Israel,Government of Israel,Hamas,19,ISR,inferred,Palestine,AFP,Medics recount shocking toll of child deaths in Gaza war,agentless
+496479,2023-10-15 00:00:00.000,Israel,Government of Israel,Hamas,8,ISR,inferred,Palestine,Reuters,"HAMAS MEDIA: SIX PALESTINIANS KILLED, SEVERAL WOUNDED IN ISRAELI AIR STRIKE ON HOUSE IN JABALIA, NORTH GAZA",actor
+496572,2023-10-11 00:00:00.000,Israel,Government of Israel,Hamas,4,PAL,coded,other,AFP,At least 169 Israel soldiers killed in war with Hamas: army,actor
+496588,2023-10-11 00:00:00.000,Israel,Government of Israel,Hamas,3,ISR,inferred,Palestine,Reuters,Three Palestinian medics killed in Israeli strike in Gaza- health officials,actor
+496588,2023-10-11 00:00:00.000,Israel,Government of Israel,Hamas,3,ISR,inferred,Palestine,Reuters,THREE PALESTINIAN MEDICS KILLED IN AN ISRAELI STRIKE IN GAZA- HEALTH OFFICIALS,actor
+496591,2023-10-11 00:00:00.000,Israel,Government of Israel,Hamas,1,ISR,inferred,Palestine,AFP,Israel strike on Gaza kills 4 paramedics: Palestinian Red Crescent,actor
+496650,2023-10-16 00:00:00.000,Israel,Government of Israel,Hamas,24,ISR,inferred,Palestine,Reuters,"GAZA HEALTH MINISTRY: 2,750 PALESTINIANS KILLED, 9,700 WOUNDED IN ISRAELI ATTACKS ON GAZA SINCE OCT 7",actor
+496650,2023-10-16 00:00:00.000,Israel,Government of Israel,Hamas,24,ISR,inferred,Palestine,AFP,"Gaza death toll rises to about 2,750: Hamas health ministry",agentless
+496973,2023-10-11 00:00:00.000,Israel,Government of Israel,Hamas,3,ISR,coded,Palestine,Reuters,WRAPUP 15-Israel forms emergency war cabinet against Hamas as deaths and damage in Gaza mount,actor
+497084,2023-10-12 00:00:00.000,Israel,Government of Israel,Hamas,18,ISR,inferred,Palestine,Reuters,18 PALESTINIANS KILLED IN ISRAELI AIRSTRIKES IN NUSEIRAT REFUGEE CAMP IN CENTRAL GAZA STRIP -HAMAS MEDIA,actor
+497085,2023-10-17 00:00:00.000,Israel,Government of Israel,Hamas,10,ISR,inferred,Palestine,Reuters,AT LEAST 6 PEOPLE KILLED IN ISRAELI AIRSTRIKE ON UNRWA SCHOOL IN GAZA'S AL-MAGHAZI REFUGEE CAMP - UNRWA,actor
+497085,2023-10-17 00:00:00.000,Israel,Government of Israel,Hamas,10,ISR,inferred,Palestine,AFP,Six killed in Gaza school during Israeli strikes: UN,actor
+497157,2023-10-12 00:00:00.000,Israel,Government of Israel,PIJ,56,ISR,inferred,Palestine,Reuters,25 PALESTINIANS KILLED IN ISRAELI AIR STRIKE ON A HOUSE IN JABALIA CAMP IN NORTHERN GAZA STRIP- HAMAS MEDIA,actor
+497157,2023-10-12 00:00:00.000,Israel,Government of Israel,PIJ,56,ISR,inferred,Palestine,Reuters,25 Palestinians killed in Israeli air strike in Jabalia camp in Gaza -Hamas media,actor
+497187,2023-10-12 00:00:00.000,Israel,Government of Israel,Hamas,7,ISR,inferred,Palestine,AFP,Hamas says 13 hostages killed in Israel strikes on Gaza,actor
+497187,2023-10-12 00:00:00.000,Israel,Government of Israel,Hamas,7,ISR,inferred,Palestine,Reuters,Hamas armed wing says 13 captives killed in Israeli strikes on Gaza in the last 24 hours,actor
+497192,2023-10-13 00:00:00.000,Israel,Government of Israel,Hamas,1,PAL,coded,other,AFP,At least 258 Israeli soldiers killed since Hamas attack: army,actor
+497803,2023-10-07 00:00:00.000,Israel,Government of Israel,Hamas,17,PAL,coded,other,AFP,TikTokers tour kibbutz massacre in Israel's war of influence,no_actor
+497856,2023-10-13 00:00:00.000,Israel,Government of Israel,Hamas,17,ISR,inferred,Palestine,Reuters,17 PALESTINIANS KILLED IN ISRAELI AIR STRIKE IN NORTHERN GAZA STRIP - HAMAS MEDIA,actor
+497862,2023-10-13 00:00:00.000,Israel,Government of Israel,Hamas,70,ISR,inferred,Palestine,AFP,Israel strikes kill Gazans on 'evacuation route': witnesses,actor
+498812,2023-10-31 00:00:00.000,Israel,Government of Israel,Hamas,138,ISR,inferred,Palestine,AFP,"Israel strikes refugee camp, kills Hamas commander",actor
+498812,2023-10-31 00:00:00.000,Israel,Government of Israel,Hamas,138,ISR,inferred,Palestine,AFP,Hamas says seven hostages killed in Gaza camp bombing,no_actor
+498812,2023-10-31 00:00:00.000,Israel,Government of Israel,Hamas,138,ISR,inferred,Palestine,Reuters,Hamas says 195 Palestinians killed in Israeli attacks on Gaza's Jabalia,actor
+498812,2023-10-31 00:00:00.000,Israel,Government of Israel,Hamas,138,ISR,inferred,Palestine,Reuters,HAMAS SAYS AT LEAST 195 PALESTINIANS WERE KILLED IN ISRAELI ATTACKS ON GAZA'S JABALIA CAMP ON TUESDAY AND WEDNESDAY,actor
+498812,2023-10-31 00:00:00.000,Israel,Government of Israel,Hamas,138,ISR,inferred,Palestine,AFP,Health ministry in Hamas-run Gaza says 50 killed in Israeli strike,actor
+498814,2023-10-31 00:00:00.000,Israel,Government of Israel,Hamas,9,PAL,coded,other,AFP,Nine Israeli soldiers killed in combat in Gaza: military,no_actor
+498814,2023-10-31 00:00:00.000,Israel,Government of Israel,Hamas,9,PAL,coded,other,Reuters,Israeli military: nine soldiers killed in Gaza fighting,no_actor
+498814,2023-10-31 00:00:00.000,Israel,Government of Israel,Hamas,9,PAL,coded,other,AFP,Israel army says 16 soldiers killed since Tuesday,no_actor
+498828,2023-10-31 00:00:00.000,Israel,Government of Israel,Civilians,1,ISR,coded,Palestine,AFP,"At least 4 killed in West Bank, Palestinians call general strike",no_actor
+498841,2023-10-07 00:00:00.000,Israel,Government of Israel,Hamas,2911,ISR,inferred,Palestine,Reuters,"8,796 PALESTINIANS KILLED INCLUDING 3,648 CHILDREN IN ISRAELI STRIKES ON GAZA SINCE OCT. 7 - HEALTH MINISTRY IN GAZA",actor
+498845,2023-11-01 00:00:00.000,Israel,Government of Israel,Hamas,17,ISR,inferred,Palestine,Reuters,Gaza struggles with dead and wounded from intensified Israeli assault,actor
+498856,2023-10-31 00:00:00.000,Israel,Government of Israel,Hamas,2,PAL,coded,other,AFP,Israel army says 15 soldiers killed in Gaza since Tuesday,no_actor
+499059,2023-11-02 00:00:00.000,Israel,Government of Israel,Hamas,15,ISR,inferred,Palestine,Reuters,GAZA CIVIL EMERGENCY SERVICES SAY 15 PEOPLE KILLED IN ISRAELI AIR STRIKE ON BUREIJ REFUGEE CAMP,actor
+499059,2023-11-02 00:00:00.000,Israel,Government of Israel,Hamas,15,ISR,inferred,Palestine,Reuters,Gaza civil emergency services say 15 people killed in Israeli strike on Bureij refugee camp,actor
+499117,2023-11-02 00:00:00.000,Israel,Government of Israel,Hamas,12,ISR,inferred,Palestine,AFP,Gaza health ministry says 27 killed in Israel strike near UN school,actor
+499428,2023-11-04 00:00:00.000,Israel,Government of Israel,Hamas,12,ISR,inferred,Palestine,AFP,Hamas health ministry says 12 killed at Gaza UN school in Israeli strike,actor
+499428,2023-11-04 00:00:00.000,Israel,Government of Israel,Hamas,12,ISR,inferred,Palestine,Reuters,ISRAELI AIR STRIKE KILLED 15 AND INJURED DOZENS AT U.N. SCHOOL SHELTERING DISPLACED IN GAZA'S JABALIA REFUGEE CAMP - AL-SHIFA HOSPITAL DIRECTOR,actor
+499428,2023-11-04 00:00:00.000,Israel,Government of Israel,Hamas,12,ISR,inferred,Palestine,Reuters,"Israeli strike at Gaza shelter killed 15, hospital head says",actor
+499437,2023-11-04 00:00:00.000,Israel,Government of Israel,Hamas,47,ISR,inferred,Palestine,Reuters,"51 KILLED, SCORES WOUNDED IN ISRAELI BOMBARDMENT ON GAZA'S MAGHAZI CAMP - PALESTINIAN NEWS AGENCY",actor
+499437,2023-11-04 00:00:00.000,Israel,Government of Israel,Hamas,47,ISR,inferred,Palestine,Reuters,"Palestinian news agency says 51 killed, mostly children and women, in Israeli bombing of Gaza's Maghazi camp",actor
+499437,2023-11-04 00:00:00.000,Israel,Government of Israel,Hamas,47,ISR,inferred,Palestine,AFP,Over 30 killed in Israeli bombing on Al-Maghazi camp in Gaza: Hamas-run health ministry,actor
+499438,2023-11-05 00:00:00.000,Israel,Government of Israel,Hamas,3,ISR,inferred,Palestine,AFP,"Israel forces kill four Palestinians in West Bank: ministry, army",actor
+499438,2023-11-05 00:00:00.000,Israel,Government of Israel,Hamas,3,ISR,inferred,Palestine,AFP,Israel forces kill three Palestinians in West Bank: ministry,actor
+499459,2023-10-31 00:00:00.000,Israel,Government of Israel,PIJ,1,ISR,inferred,Palestine,AFP,Israeli forces kill 2 Palestinians in West Bank: Palestinian ministry,actor
+499466,2023-11-06 00:00:00.000,Israel,Government of Israel,Hamas,4,ISR,inferred,Palestine,Reuters,Israeli forces kill four Palestinian militants in West Bank -police,actor
+499466,2023-11-06 00:00:00.000,Israel,Government of Israel,Hamas,4,ISR,inferred,Palestine,Reuters,"THREE PALESTINIANS KILLED, ONE WOUNDED AFTER ISRAELI FORCES SHOT THEIR CAR IN WEST BANK'S TULKARM - PALESTINIAN HEALTH MINISTRY",actor
+499466,2023-11-06 00:00:00.000,Israel,Government of Israel,Hamas,4,ISR,inferred,Palestine,Reuters,Three Palestinians killed by Israeli forces in West Bank - Palestinian health ministry,actor
+499466,2023-11-06 00:00:00.000,Israel,Government of Israel,Hamas,4,ISR,inferred,Palestine,AFP,Four Palestinians killed in occupied West Bank: ministry,no_actor
+499469,2023-11-04 00:00:00.000,Israel,Government of Israel,Hamas,43,ISR,inferred,Palestine,AFP,Israeli strike kills Palestinian reporter in Gaza: news agency,actor
+499469,2023-11-04 00:00:00.000,Israel,Government of Israel,Hamas,43,ISR,inferred,Palestine,AFP,Deadliest Israel army raid in years kills 14 in West Bank city,actor
+499727,2023-11-09 00:00:00.000,Israel,Government of Israel,Civilians,1,ISR,coded,Palestine,AFP,10 Palestinians killed in Israeli raid on Jenin: ministry,actor
+499802,2023-11-02 00:00:00.000,Israel,Government of Israel,Hamas,12,ISR,inferred,Palestine,AFP,Palestinian journalist killed in Gaza bombing: network,no_actor
+499803,2023-11-02 00:00:00.000,Israel,Government of Israel,PIJ,2,ISR,inferred,Palestine,AFP,Two Palestinians killed in West Bank: Palestinian health ministry,no_actor
+499803,2023-11-02 00:00:00.000,Israel,Government of Israel,PIJ,2,ISR,inferred,Palestine,AFP,Israeli raids kill 6 Palestinians in West Bank: ministry,actor
+499831,2023-11-03 00:00:00.000,Israel,Government of Israel,PIJ,2,ISR,coded,Palestine,AFP,West Bank city buries militants killed in Israel raid,actor
+499847,2023-11-03 00:00:00.000,Israel,Government of Israel,Hamas,14,ISR,inferred,Palestine,AFP,Hamas ministry says Israeli strike kills 14 people fleeing to south Gaza,actor
+499847,2023-11-03 00:00:00.000,Israel,Government of Israel,Hamas,14,ISR,inferred,Palestine,Reuters,Video shows bodies on road south of Israel-besieged Gaza City,actor
+499848,2023-11-03 00:00:00.000,Israel,Government of Israel,Hamas,15,ISR,inferred,Palestine,AFP,Hamas govt says deadly Israel strike hits near Gaza's biggest hospital,actor
+499848,2023-11-03 00:00:00.000,Israel,Government of Israel,Hamas,15,ISR,inferred,Palestine,Reuters,Hamas-affiliated Al-Aqsa TV says scores killed and injured in Israeli targeting of ambulance convoy,actor
+499848,2023-11-03 00:00:00.000,Israel,Government of Israel,Hamas,15,ISR,inferred,Palestine,AFP,Hamas says deadly Israel strike hits near Gaza's biggest hospital,actor
+499848,2023-11-03 00:00:00.000,Israel,Government of Israel,Hamas,15,ISR,inferred,Palestine,Reuters,CORRECTED-Hamas-affiliated Al-Aqsa TV says scores killed and injured in Israeli targeting of ambulance convoy,actor
+499848,2023-11-03 00:00:00.000,Israel,Government of Israel,Hamas,15,ISR,inferred,Palestine,Reuters,"Israel strikes ambulance near Gaza hospital, 15 reported killed",actor
+499853,2023-11-10 00:00:00.000,Israel,Government of Israel,Hamas,13,ISR,inferred,Palestine,AFP,Hamas govt says Israeli strike on Gaza's biggest hospital kills 13,actor
+499853,2023-11-10 00:00:00.000,Israel,Government of Israel,Hamas,13,ISR,inferred,Palestine,AFP,"Palestinians say deadly strikes hit Gaza hospitals, school",agentless
+499877,2023-11-03 00:00:00.000,Israel,Government of Israel,Hamas,35,ISR,inferred,Palestine,AFP,20 killed in shelling of school in north Gaza: Hamas health ministry,no_actor
+500339,2023-11-10 00:00:00.000,Israel,Government of Israel,Hamas,3,ISR,inferred,Palestine,Reuters,GAZA HEALTH OFFICIALS SAY AT LEAST THREE PALESTINIANS KILLED IN ISRAELI STRIKE ON ROAD USED BY DISPLACED PALESTINIANS HEADING SOUTH OF THE ENCLAVE - HAMAS-AFFILIATED MEDIA,actor
+500339,2023-11-10 00:00:00.000,Israel,Government of Israel,Hamas,3,ISR,inferred,Palestine,Reuters,Three Palestinians killed in Israeli strike on road used by displaced Palestinians - Hamas-affiliated media,actor
+500488,2023-11-04 00:00:00.000,Sudan,RSF,Civilians,10,RSF,coded,Sudan war,Reuters,UPDATE 2-Darfur refugees report new spate of ethnically driven killings,no_actor
+500488,2023-11-04 00:00:00.000,Sudan,RSF,Civilians,10,RSF,coded,Sudan war,AFP,Bodies litter streets as fighting intensifies in Sudan,agentless
+500591,2023-11-11 00:00:00.000,Israel,Government of Israel,Hamas,4,ISR,inferred,Palestine,Reuters,"UPDATE 1-Al Shifa hospital suspends operations, baby dies -Gaza health ministry",agentless
+500612,2023-11-11 00:00:00.000,Israel,Government of Israel,PIJ,1,ISR,inferred,Palestine,Reuters,Three Palestinians killed by Israeli forces in West Bank - ministry,actor
+500622,2023-11-13 00:00:00.000,Israel,Government of Israel,Hamas,8,ISR,inferred,Palestine,Reuters,"Three killed, 20 injured in Israeli airstrike on town in southern Gaza - health officials",actor
+500622,2023-11-13 00:00:00.000,Israel,Government of Israel,Hamas,8,ISR,inferred,Palestine,Reuters,"CORRECTED-ONE WOMAN KILLED, 20 (NOT 30) OTHERS INJURED FROM ISRAELI AIR STRIKE OVER BANI SUHAILA, A TOWN EAST OF KHAN YOUNIS IN GAZA- HEALTH OFFICIALS",actor
+500625,2023-11-13 00:00:00.000,Israel,Government of Israel,Hamas,31,ISR,inferred,Palestine,Reuters,"MORE THAN 30 KILLED, SCORES INJURED IN ISRAELI BOMBARDMENT OF JABALIA CAMP, NORTHERN GAZA - HAMAS MEDIA",actor
+500625,2023-11-13 00:00:00.000,Israel,Government of Israel,Hamas,31,ISR,inferred,Palestine,Reuters,"More than 30 killed, scores injured in Israeli bombardment of northern Gaza camp - Hamas media",actor
+500909,2023-11-04 00:00:00.000,Sudan,RSF,Civilians,932,RSF,coded,Sudan war,AFP,"EU 'appalled' by reports 1,000 killed in Darfur",no_actor
+500909,2023-11-04 00:00:00.000,Sudan,RSF,Civilians,932,RSF,coded,Sudan war,AFP,UN alarmed at interethnic killings in Sudan's Darfur,no_actor
+501060,2023-11-05 00:00:00.000,Israel,Government of Israel,Hamas,106,ISR,inferred,Palestine,AFP,Hamas-run health ministry says over 200 dead in Israeli strikes on Gaza,actor
+501060,2023-11-05 00:00:00.000,Israel,Government of Israel,Hamas,106,ISR,inferred,Palestine,AFP,"Health ministry in Hamas-run Gaza says war death toll surpasses 10,000",agentless
+501060,2023-11-05 00:00:00.000,Israel,Government of Israel,Hamas,106,ISR,inferred,Palestine,AFP,Sky above Gaza turns red in deadly night of strikes,agentless
+501060,2023-11-05 00:00:00.000,Israel,Government of Israel,Hamas,106,ISR,inferred,Palestine,AFP,"How Gaza's Hamas-run health ministry counted 10,000 war dead",agentless
+501060,2023-11-05 00:00:00.000,Israel,Government of Israel,Hamas,106,ISR,inferred,Palestine,AFP,"Hamas says Gaza death toll tops 10,000 as Israel steps up war",actor
+501123,2023-11-06 00:00:00.000,Israel,Government of Israel,Hamas,1,ISR,inferred,Palestine,Reuters,"Gaza health ministry spokesman: Israeli air strike on a hospital building kills one, injures several others",actor
+501123,2023-11-06 00:00:00.000,Israel,Government of Israel,Hamas,1,ISR,inferred,Palestine,Reuters,"Gaza health ministry says Israel strike on hospital building kills one, Israel denies",actor
+501123,2023-11-06 00:00:00.000,Israel,Government of Israel,Hamas,1,ISR,inferred,Palestine,Reuters,GAZA HEALTH MINISTRY SPOKESMAN: ISRAELI AIR STRIKE ON BUILDING IN GAZA'S SHIFA HOSPITAL KILLS ONE PALESTINIAN AND WOUNDS SEVERAL OTHERS,actor
+501142,2023-10-29 00:00:00.000,Israel,Government of Israel,PIJ,1,ISR,inferred,Palestine,AFP,Israeli forces kill 5 Palestinians in West Bank: health ministry,actor
+501395,2023-11-09 00:00:00.000,Israel,Government of Israel,Hamas,1,PAL,coded,other,Reuters,HAMAS ARMED WING AL QASSAM BRIGADES SAY 1 SOLDIER HOSTAGE KILLED IN BOMBING TARGETED GAZA -STATEMENT,actor
+501395,2023-11-09 00:00:00.000,Israel,Government of Israel,Hamas,1,PAL,coded,other,Reuters,Hamas says Israeli soldier held hostage in Gaza killed by Israeli air strike,no_actor
+501447,2023-11-10 00:00:00.000,Israel,Government of Israel,Hamas,1,ISR,inferred,Palestine,Reuters,"UPDATE 1-Palestinian Red Crescent says one killed, many wounded by Israeli gunfire at Gaza hospital",actor
+501447,2023-11-10 00:00:00.000,Israel,Government of Israel,Hamas,1,ISR,inferred,Palestine,Reuters,"PALESTINIAN RED CRESCENT SAYS ONE KILLED, 19 INJURED IN SHOOTING BY ISRAELI FORCES AT AL-QUDS HOSPITAL - STATEMENT",actor
+501448,2023-11-10 00:00:00.000,Israel,Government of Israel,Hamas,50,ISR,inferred,Palestine,AFP,Gaza hospital says received 50 bodies after strikes on school,agentless
+501448,2023-11-10 00:00:00.000,Israel,Government of Israel,Hamas,50,ISR,inferred,Palestine,Reuters,DIRECTOR OF GAZA'S AL SHIFA HOSPITAL SAYS AT LEAST 20 PALESTINIANS KILLED IN ISRAELI STRIKE ON SCHOOL IN GAZA CITY,actor
+501468,2023-11-10 00:00:00.000,Israel,Government of Israel,Hamas,6,PAL,coded,other,Reuters,"US voices concern over killing of Palestinians as Gaza death toll tops 11,000",no_actor
+502491,2023-11-12 00:00:00.000,Israel,Government of Israel,Hamas,46,ISR,inferred,Palestine,Reuters,GAZA HEALTH OFFICIALS SAY 13 PALESTINIANS WERE KILLED IN AN ISRAELI STRIKE ON A HOUSE IN KHAN YOUNIS,actor
+502491,2023-11-12 00:00:00.000,Israel,Government of Israel,Hamas,46,ISR,inferred,Palestine,Reuters,Gaza health officials say 13 Palestinians killed in Israeli strike in Khan Younis,actor
+502614,2023-11-12 00:00:00.000,Israel,Government of Israel,Hamas,2,PAL,coded,other,AFP,44 Israeli soldiers killed in Gaza since start of war: army,no_actor
+502634,2023-11-13 00:00:00.000,Israel,Government of Israel,Hamas,1,PAL,coded,other,Reuters,HAMAS ARMED WING SPOX SAYS FEMALE MILITARY ISRAELI CAPTIVE KILLED IN ISRAELI SHELLING,actor
+503623,2023-12-01 00:00:00.000,Israel,Government of Israel,PIJ,13,ISR,inferred,Palestine,AFP,Deadly fighting resumes in Gaza as truce expires,agentless
+503706,2023-12-01 00:00:00.000,Israel,Government of Israel,Hamas,10,ISR,inferred,Palestine,AFP,Hamas-run Gaza health ministry: 29 killed after truce ends,no_actor
+503818,2023-12-03 00:00:00.000,Israel,Government of Israel,Hamas,26,ISR,inferred,Palestine,Reuters,Seven killed in Israeli raid on house in southern Gaza - Hamas-led interior ministry,actor
+504042,2023-11-30 00:00:00.000,Israel,Government of Israel,Hamas,1,ISR,inferred,Palestine,Reuters,Police say soldier fatally shot Israeli mistaken for Palestinian attacker,actor
+504042,2023-11-30 00:00:00.000,Israel,Government of Israel,Hamas,1,ISR,inferred,Palestine,AFP,'Why did they shoot?': Israeli soldiers kill man who stopped attack,actor
+504043,2023-11-30 00:00:00.000,Israel,Hamas,Civilians,3,PAL,coded,other,Reuters,Police say soldier fatally shot Israeli mistaken for Palestinian attacker,actor
+504128,2023-12-04 00:00:00.000,Israel,Government of Israel,Hamas,152,ISR,inferred,Palestine,Reuters,WAFA news agency: 50 Palestinians killed in Israeli strike on two north Gaza schools,actor
+504128,2023-12-04 00:00:00.000,Israel,Government of Israel,Hamas,152,ISR,inferred,Palestine,Reuters,AT LEAST 50 PALESTINIANS KILLED IN AN ISRAELI AIR STRIKE THAT HIT TWO SCHOOLS SHELTERING THE DISPLACED IN GAZA'S NEIGHBORHOOD OF DARAJ- WAFA,actor
+504426,2023-12-04 00:00:00.000,Israel,Government of Israel,Civilians,2,ISR,coded,Palestine,Reuters,UPDATE 2-Israeli forces kill 5 Palestinians in West Bank -health ministry,actor
+504444,2023-12-05 00:00:00.000,Israel,Government of Israel,Hamas,43,ISR,inferred,Palestine,Reuters,ISRAELI STRIKE ON HOUSES IN DEIR AL-BALAH IN CENTRAL GAZA STRIP KILLS 45 PEOPLE- HEALTH OFFICIALS,actor
+504458,2023-12-14 00:00:00.000,Israel,Government of Israel,PIJ,3,ISR,inferred,Palestine,Reuters,Three Palestinians killed by Israeli forces in raid on Jenin - health ministry,actor
+504460,2023-12-12 00:00:00.000,Israel,Government of Israel,PIJ,7,ISR,inferred,Palestine,Reuters,"Seven Palestinians killed in West Bank's Jenin, some in drone strike",no_actor
+504460,2023-12-12 00:00:00.000,Israel,Government of Israel,PIJ,7,ISR,inferred,Palestine,AFP,Israeli forces kill 4 Palestinians in West Bank: ministry,actor
+504469,2023-12-06 00:00:00.000,Israel,Government of Israel,PIJ,1,ISR,inferred,Palestine,AFP,Israeli forces kill 4 West Bank Palestinians: ministry,actor
+504472,2023-12-08 00:00:00.000,Israel,Government of Israel,PIJ,7,ISR,inferred,Palestine,AFP,Israeli forces kill 6 Palestinians in West Bank raid: ministry,actor
+504472,2023-12-08 00:00:00.000,Israel,Government of Israel,PIJ,7,ISR,inferred,Palestine,AFP,6 Palestinians killed by Israeli forces in West Bank: Palestinian health ministry,actor
+504512,2023-12-04 00:00:00.000,Israel,Government of Israel,Hamas,5,PAL,coded,other,AFP,Israel army says 82 soldiers killed in Gaza offensive,no_actor
+504586,2023-12-06 00:00:00.000,Israel,Government of Israel,Hamas,101,ISR,inferred,Palestine,Reuters,Al Jazeera says 22 relatives of Gaza correspondent killed by Israeli shelling,actor
+504586,2023-12-06 00:00:00.000,Israel,Government of Israel,Hamas,101,ISR,inferred,Palestine,Reuters,AL JAZEERA TV CONDEMNS ISRAELI SHELLING THAT KILLED 22 FAMILY MEMBERS OF ITS CORRESPONDENT IN GAZA MOMEN SHARAFI - STATEMENT,actor
+504761,2023-12-15 00:00:00.000,Israel,Government of Israel,Hamas,1,ISR,inferred,Palestine,Reuters,"AL JAZEERA CAMERAMAN SAMER ABU DAQQA KILLED IN GAZA, NETWORK CONFIRMS",no_actor
+504818,2023-12-12 00:00:00.000,Israel,Government of Israel,Hamas,10,PAL,coded,other,Reuters,"Israel announces deaths of 8 more soldiers in Gaza fighting, including regiment commander",agentless
+504818,2023-12-12 00:00:00.000,Israel,Government of Israel,Hamas,10,PAL,coded,other,AFP,Israel army says 115 soldiers have been killed in Gaza war,no_actor
+504851,2023-12-08 00:00:00.000,Israel,Government of Israel,Hamas,10,ISR,inferred,Palestine,Reuters,AT LEAST 10 PEOPLE KILLED AND 'MANY WOUNDED' IN ISRAELI BOMBING OF FAMILY HOME IN SOUTHERN GAZA'S KHAN YOUNIS- HEALTH OFFICIALS TO REUTERS,actor
+504851,2023-12-08 00:00:00.000,Israel,Government of Israel,Hamas,10,ISR,inferred,Palestine,Reuters,At least 10 killed and 'many wounded' in Israeli bombing in southern Gaza's Khan Younis -health officials,actor
+504853,2023-12-07 00:00:00.000,Israel,Government of Israel,Hamas,2,PAL,coded,other,Reuters,Death of Israeli minister's son 'turns arrows on a map into arrows in the heart',agentless
+504853,2023-12-07 00:00:00.000,Israel,Government of Israel,Hamas,2,PAL,coded,other,Reuters,Son of Israeli minister killed in Gaza battles -statement,no_actor
+504854,2023-12-06 00:00:00.000,Israel,Government of Israel,Hamas,21,ISR,inferred,Palestine,Reuters,Hundreds more Palestinians killed in Israel's assault on Hamas in south Gaza,actor
+504854,2023-12-06 00:00:00.000,Israel,Government of Israel,Hamas,21,ISR,inferred,Palestine,Reuters,Nine killed in Israeli bombing of house in southern Gaza - Palestinian medical sources,actor
+504867,2023-12-02 00:00:00.000,Israel,Government of Israel,Civilians,1,ISR,coded,Palestine,Reuters,Palestinians say man killed in West Bank settler raid,actor
+504867,2023-12-02 00:00:00.000,Israel,Government of Israel,Civilians,1,ISR,coded,Palestine,Reuters,Palestinian man killed in West Bank in Israeli settler raid,actor
+504899,2023-12-01 00:00:00.000,Israel,Government of Israel,Hamas,7,ISR,inferred,Palestine,AFP,"Israel army says 5 hostage deaths confirmed, has informed families",actor
+506137,2023-12-02 00:00:00.000,Israel,Government of Israel,Hamas,0,ISR,inferred,Palestine,Reuters,Hamas says it killed and injured Israeli troops in Gaza,actor
+506138,2023-12-02 00:00:00.000,Israel,Government of Israel,Hamas,3,ISR,inferred,Palestine,Reuters,ISRAELI AIR STRIKE OVER GAZA'S AL FALUJA KILLS PROMINENT PALESTINIAN SCHOLAR SUFYAN TAYEH AND HIS FAMILY - PALESTINIAN HIGHER EDUCATION MINISTRY,actor
+507113,2023-12-03 00:00:00.000,Israel,Government of Israel,Hamas,3,PAL,coded,other,AFP,"Israeli army says 3 soldiers killed in Gaza fighting, toll reaches 75",no_actor
+507377,2023-12-08 00:00:00.000,Israel,Government of Israel,Hamas,1,PAL,coded,other,Reuters,Hamas says captive Israeli soldier killed in clash with special forces,no_actor
+507377,2023-12-08 00:00:00.000,Israel,Government of Israel,Hamas,1,PAL,coded,other,Reuters,"UPDATE 2-Hamas says it repelled Israeli rescue attempt in Gaza, hostage killed",no_actor
+507377,2023-12-08 00:00:00.000,Israel,Government of Israel,Hamas,1,PAL,coded,other,AFP,"Israeli hostage killed in Gaza, kibbutz says after failed rescue op",no_actor
+507666,2023-12-10 00:00:00.000,Israel,Government of Israel,Hamas,6,PAL,coded,other,AFP,Over 100 Israeli soldiers killed since start of Gaza operation: army,no_actor
+507959,2023-12-15 00:00:00.000,Israel,Government of Israel,Hamas,3,ISR,inferred,Palestine,AFP,Israel troops kill 3 hostages mistaking them for 'threat': army,actor
+512576,2023-10-25 00:00:00.000,Israel,Government of Israel,PIJ,4,ISR,inferred,Palestine,AFP,Three killed in Israeli strike near West Bank refugee camp: Palestinian media,actor
+517949,2024-04-06 00:00:00.000,Sudan,RSF,Civilians,28,RSF,coded,Sudan war,AFP,Paramilitary attack on Sudan village kills 20: activists,actor
+517949,2024-04-06 00:00:00.000,Sudan,RSF,Civilians,28,RSF,coded,Sudan war,AFP,Paramilitary attack on Sudan village kills 25: activists,actor
+517949,2024-04-06 00:00:00.000,Sudan,RSF,Civilians,28,RSF,coded,Sudan war,AFP,Paramilitary attack on Sudan village kills 28: doctors,actor
+527302,2024-06-14 00:00:00.000,Sudan,Government of Sudan,RSF,2,SAF,coded,Sudan war,Reuters,Sudan's army says they've killed US-sanctioned RSF Darfur commander,actor
+530636,2024-06-23 00:00:00.000,Israel,Government of Israel,Hamas,8,ISR,inferred,Palestine,Reuters,"Israeli airstrike kills eight at Gaza aid centre, witnesses say",actor
+530850,2024-07-07 00:00:00.000,Israel,Government of Israel,Hamas,4,ISR,inferred,Palestine,Reuters,Israeli air strike in Gaza city kills senior Hamas government official,actor
+530850,2024-07-07 00:00:00.000,Israel,Government of Israel,Hamas,4,ISR,inferred,Palestine,AFP,Gaza rescuers say Israeli strike on school kills four,actor
+536373,2024-08-15 00:00:00.000,Sudan,RSF,Civilians,80,RSF,coded,Sudan war,AFP,"Sudan paramilitary attack kills 80: medical source, witnesses",actor
+550052,2024-10-28 00:00:00.000,Israel,Government of Israel,Hamas,129,ISR,inferred,Palestine,AFP,Deadly Israeli strike in Gaza amid anger over UN agency ban,actor
+550052,2024-10-28 00:00:00.000,Israel,Government of Israel,Hamas,129,ISR,inferred,Palestine,AFP,Mediators to propose Gaza truce amid deadly Israeli strikes,actor
+550431,2024-10-20 00:00:00.000,Sudan,RSF,Civilians,10,RSF,coded,Sudan war,AFP,Activists say over 50 killed in two days of Sudan battles,no_actor
+550431,2024-10-20 00:00:00.000,Sudan,RSF,Civilians,10,RSF,coded,Sudan war,AFP,Dead or alive? Scores missing after Sudan attacks,agentless
+551375,2024-11-03 00:00:00.000,Sudan,RSF,Civilians,24,RSF,coded,Sudan war,AFP,Source says 13 killed in attack blamed on Sudan paramilitaries,actor
+555254,2024-11-19 00:00:00.000,Sudan,RSF,Civilians,42,RSF,coded,Sudan war,AFP,40 killed in central Sudan paramilitary attack on village: medic,actor
+608617,2023-11-08 00:00:00.000,Israel,Government of Israel,Hamas,15,ISR,inferred,Palestine,Reuters,Palestinian interior ministry: 19 people killed in Israeli air strike on Gaza refugee camp,actor
+560188,2025-01-12 00:00:00.000,Sudan,Government of Sudan,Civilians,13,SAF,coded,Sudan war,Reuters,Sudan's army condemns ethnically-targeted killings of civilians in El Gezira,no_actor
+561938,2025-01-10 00:00:00.000,Sudan,Government of Sudan,Civilians,26,SAF,coded,Sudan war,AFP,UN 'shocked' by reports of 'ethnically targeted killings' in Sudan,no_actor
+563531,2025-01-18 00:00:00.000,Sudan,RSF,Civilians,29,RSF,coded,Sudan war,AFP,Paramilitary attack near besieged Darfur city kills 14: activists,actor
+566303,2025-02-16 00:00:00.000,Sudan,RSF,Civilians,176,RSF,coded,Sudan war,AFP,Over 200 dead in Sudan paramilitary assault in south: lawyers,actor
+566303,2025-02-16 00:00:00.000,Sudan,RSF,Civilians,176,RSF,coded,Sudan war,AFP,Over 200 killed in three-day Sudan paramilitary assault: lawyer group,actor
+576417,2025-03-30 00:00:00.000,Sudan,SFA,Civilians,96,RSF,coded,Sudan war,AFP,Sudan paramilitary attacks south of Khartoum kill 85 in one week: activists,actor
+577236,2025-05-02 00:00:00.000,Sudan,SFA,Civilians,27,RSF,coded,Sudan war,AFP,At least 27 dead in town taken by Sudan paramilitaries: monitor,actor
+587338,2025-07-12 00:00:00.000,Sudan,SFA,Civilians,402,RSF,coded,Sudan war,Reuters,"Sudanese RSF forces kill almost 300 in North Kordofan, activists say",actor
+587580,2025-07-13 00:00:00.000,Sudan,SFA,Civilians,48,RSF,coded,Sudan war,AFP,Paramilitary attack kills 48 in central Sudan village: war monitor,actor
+587791,2025-07-23 00:00:00.000,Sudan,SFA,Civilians,30,RSF,coded,Sudan war,AFP,Paramilitary attacks kill 30 in west Sudan village: war monitor,actor
+588749,2025-08-02 00:00:00.000,Sudan,SFA,Civilians,15,RSF,coded,Sudan war,AFP,Sudan paramilitaries kill 14 civilians fleeing besieged city: monitor,actor
+590690,2025-08-07 00:00:00.000,Sudan,SFA,Civilians,18,RSF,coded,Sudan war,AFP,Sudan paramilitary attack killed 18 civilians: monitor,actor
+596280,2025-09-16 00:00:00.000,Sudan,SFA,Civilians,18,RSF,coded,Sudan war,AFP,At least 18 killed in RSF assault on Sudan's El-Fasher: medics,actor
+601370,2025-10-28 00:00:00.000,Sudan,SFA,Civilians,5,RSF,coded,Sudan war,Reuters,"Five volunteers killed in Sudan while distributing food, IFRC says",no_actor
+602124,2025-10-28 00:00:00.000,Sudan,SFA,Civilians,461,RSF,coded,Sudan war,AFP,WHO condemns reported 'horrific' mass killing in Sudan hospital,no_actor
+602124,2025-10-28 00:00:00.000,Sudan,SFA,Civilians,461,RSF,coded,Sudan war,AFP,UN calls for end to Sudan siege after mass hospital killings,no_actor
+606031,2025-11-18 00:00:00.000,Sudan,SFA,Civilians,1,RSF,coded,Sudan war,Reuters,MSF pulls out of Darfur hospital after fatal shooting,agentless
+613330,2025-10-19 00:00:00.000,Israel,Government of Israel,Hamas,1,PAL,coded,other,AFP,Israel army announces death of soldier injured during Gaza ceasefire,agentless
+636056,2026-08-01 00:00:00.000,Israel,Government of Israel,Hamas,1,ISR,inferred,Palestine,Reuters,"UPDATE 2-Israeli strikes kill two in Gaza, destroy medicine storage warehouses",actor
+636057,2026-08-01 00:00:00.000,Israel,Government of Israel,Hamas,2,ISR,inferred,Palestine,AFP,Gaza officials say Israeli strikes kill seven day after deal,actor
+639475,2026-08-02 00:00:00.000,Israel,Government of Israel,Hamas,2,ISR,inferred,Palestine,Reuters,"UPDATE 4-Israeli strikes kill 18 in Gaza, minister says no deal to halt attacks",actor
+639478,2026-08-12 00:00:00.000,Israel,Government of Israel,Hamas,0,ISR,inferred,Palestine,Reuters,"REFILE-UPDATE 1-Israeli strikes in Gaza kill two people, first fatalities in more than a week,
+medics say",actor
+639478,2026-08-12 00:00:00.000,Israel,Government of Israel,Hamas,0,ISR,inferred,Palestine,AFP,"Israel carries out first Gaza strike in more than week, one killed",actor
+639479,2026-08-22 00:00:00.000,Israel,Government of Israel,Hamas,1,ISR,coded,Palestine,Reuters,"Israeli airstrikes in Gaza kill two people, including a 4-year-old boy, medics say",actor
+639480,2026-08-23 00:00:00.000,Israel,Government of Israel,Hamas,1,ISR,coded,Palestine,AFP,"Gaza rescuers say Israeli strikes kill three, including a child",actor
+638630,2026-08-24 00:00:00.000,Israel,Government of Israel,Hamas,1,ISR,inferred,Palestine,AFP,"Gaza rescuers say Israeli strikes kill five, including two children",actor
+638701,2026-08-28 00:00:00.000,Israel,Government of Israel,Hamas,3,ISR,coded,Palestine,AFP,Israel says killed three militants in rare West Bank airstrike,actor
+638720,2026-08-30 00:00:00.000,Israel,Government of Israel,Hamas,2,ISR,inferred,Palestine,Reuters,"Israeli strike kills two people including a 3-year-old boy, Gaza medics say",actor
+638720,2026-08-30 00:00:00.000,Israel,Government of Israel,Hamas,2,ISR,inferred,Palestine,Reuters,"UPDATE 1-Israeli strike kills two people including a 3-year-old boy, Gaza medics say",actor
+639482,2026-08-31 00:00:00.000,Israel,Government of Israel,Hamas,3,ISR,inferred,Palestine,AFP,Gaza health officials say five killed in Israeli strikes,actor
+638610,2026-08-21 00:00:00.000,Israel,Government of Israel,PIJ,1,ISR,coded,Palestine,AFP,Israeli forces shoot dead Palestinian man in West Bank raid,actor
+638617,2026-08-23 00:00:00.000,Israel,Government of Israel,Civilians,1,ISR,coded,Palestine,AFP,Palestinian authorities say Israeli army kills teenager in the West Bank,actor
+640102,2026-09-02 00:00:00.000,Israel,Government of Israel,Hamas,2,ISR,coded,Palestine,AFP,Palestinians say Israeli army kills two teenagers in West Bank,actor
+642630,2026-09-13 00:00:00.000,Israel,Government of Israel,Hamas,2,ISR,coded,Palestine,Reuters,"Israeli strike kills two people in Gaza, medics say",actor
+642450,2026-09-15 00:00:00.000,Israel,Government of Israel,Hamas,2,ISR,inferred,Palestine,Reuters,"UPDATE 2-Israeli strikes in Gaza kill five people, medics say",actor
+642655,2026-09-21 00:00:00.000,Israel,Government of Israel,Hamas,1,ISR,inferred,Palestine,AFP,"Gaza health officials say Israeli fire kills three, including child",actor
+644374,2026-09-24 00:00:00.000,Israel,Government of Israel,Hamas,2,PAL,coded,other,AFP,Israeli army says two soldiers killed in Gaza,no_actor
+644478,2026-09-28 00:00:00.000,Israel,Government of Israel,Hamas,1,ISR,inferred,Palestine,Reuters,"Israeli strikes kill at least two people in Gaza, officials say",actor
+640110,2026-09-06 00:00:00.000,Israel,Government of Israel,PIJ,3,ISR,inferred,Palestine,AFP,"Israeli strike in Gaza kills family of four: hospital, Palestinian security officials",actor
+643178,2026-09-17 00:00:00.000,Ukraine,Government of Russia (Soviet Union),Government of Ukraine,1,RUS,inferred,other,AFP,Ukraine says Russia strike on Tanzania-flagged ship killed captain,actor
+646733,2026-10-20 00:00:00.000,Israel,Government of Israel,Hamas,2,ISR,inferred,Palestine,Reuters,"Israeli fire kills four people in Gaza, medics say",actor
+646733,2026-10-20 00:00:00.000,Israel,Government of Israel,Hamas,2,ISR,inferred,Palestine,AFP,"Gaza rescuers, hospitals say Israeli strikes kill seven",actor
+646740,2026-10-22 00:00:00.000,Israel,Government of Israel,Hamas,2,ISR,coded,Palestine,Reuters,"CORRECTED-Israeli fire kills three people in Gaza, medics say",actor
+648161,2026-10-26 00:00:00.000,Israel,Government of Israel,Hamas,1,ISR,inferred,Palestine,AFP,Israeli strikes in Gaza kill five including child: civil defence,actor
+646759,2026-10-28 00:00:00.000,Israel,Government of Israel,Hamas,5,ISR,inferred,Palestine,AFP,Gaza health officials say Israeli strikes kill five,actor
+645846,2026-10-12 00:00:00.000,Sudan,Government of Sudan,Civilians,2,SAF,coded,Sudan war,AFP,Gunman kills two Egyptians in Khartoum: security official to AFP,no_actor
+648173,2026-11-01 00:00:00.000,Israel,Government of Israel,Hamas,6,ISR,coded,Palestine,Reuters,Israeli strikes kill eight people in Gaza - medics say,actor
+648194,2026-11-02 00:00:00.000,Israel,Government of Israel,Hamas,1,ISR,inferred,Palestine,Reuters,"UPDATE 3-Israeli strikes kill four people in Gaza, medics say",actor
+648201,2026-11-05 00:00:00.000,Israel,Government of Israel,Hamas,3,ISR,inferred,Palestine,AFP,"Israeli fire kills five in Gaza, including child: civil defence",actor
+650910,2026-11-24 00:00:00.000,Sudan,Government of Sudan,SFA,1,RSF,coded,Sudan war,Reuters,"Drone strikes kill 19 civilians in southeastern Sudan, says rights group",no_actor

@@ -1,0 +1,415 @@
+{
+ "by_context": [
+  {
+   "context": "Palestine",
+   "n": 356,
+   "named": 0.89,
+   "ci": [
+    0.854,
+    0.919
+   ],
+   "killed_no_actor": 0.059,
+   "agentless": 0.051
+  },
+  {
+   "context": "Sudan before the war (protests)",
+   "n": 68,
+   "named": 0.088,
+   "ci": [
+    0.041,
+    0.179
+   ],
+   "killed_no_actor": 0.868,
+   "agentless": 0.044
+  },
+  {
+   "context": "Sudan war",
+   "n": 35,
+   "named": 0.514,
+   "ci": [
+    0.356,
+    0.67
+   ],
+   "killed_no_actor": 0.4,
+   "agentless": 0.086
+  }
+ ],
+ "by_context_party": [
+  {
+   "context": "Palestine",
+   "party": "ISR",
+   "n": 356,
+   "named": 0.89,
+   "ci": [
+    0.854,
+    0.919
+   ],
+   "killed_no_actor": 0.059,
+   "agentless": 0.051
+  },
+  {
+   "context": "Sudan before the war (protests)",
+   "party": "SAF",
+   "n": 68,
+   "named": 0.088,
+   "ci": [
+    0.041,
+    0.179
+   ],
+   "killed_no_actor": 0.868,
+   "agentless": 0.044
+  },
+  {
+   "context": "Sudan war",
+   "party": "RSF",
+   "n": 31,
+   "named": 0.548,
+   "ci": [
+    0.378,
+    0.708
+   ],
+   "killed_no_actor": 0.355,
+   "agentless": 0.097
+  },
+  {
+   "context": "Sudan war",
+   "party": "SAF",
+   "n": 4,
+   "named": 0.25,
+   "ci": [
+    0.046,
+    0.699
+   ],
+   "killed_no_actor": 0.75,
+   "agentless": 0.0
+  }
+ ],
+ "drivers": [
+  {
+   "variable": "Sudan war",
+   "odds_ratio": 4.63,
+   "ci": [
+    1.55,
+    13.84
+   ],
+   "p": 0.006
+  },
+  {
+   "variable": "Sudan protests",
+   "odds_ratio": 111.61,
+   "ci": [
+    43.73,
+    284.83
+   ],
+   "p": 0.0
+  },
+  {
+   "variable": "deaths (per doubling)",
+   "odds_ratio": 1.12,
+   "ci": [
+    0.98,
+    1.28
+   ],
+   "p": 0.1005
+  },
+  {
+   "variable": "AFP (vs Reuters)",
+   "odds_ratio": 2.38,
+   "ci": [
+    1.25,
+    4.52
+   ],
+   "p": 0.0083
+  },
+  {
+   "variable": "attack: air/missile/drone",
+   "odds_ratio": 0.85,
+   "ci": [
+    0.31,
+    2.37
+   ],
+   "p": 0.7623
+  },
+  {
+   "variable": "attack: ground",
+   "odds_ratio": 0.62,
+   "ci": [
+    0.32,
+    1.21
+   ],
+   "p": 0.1647
+  }
+ ],
+ "drivers_n": [
+  {
+   "n": 459,
+   "events": 241,
+   "omitted_share": 0.257
+  }
+ ],
+ "events_by_evidence": {
+  "Israel": {
+   "both sides killed": 16,
+   "civilians in two-sided fighting": 87,
+   "coded": 763,
+   "inferred": 7193,
+   "other actor": 14,
+   "unclear": 96,
+   "unknown to UCDP": 0
+  },
+  "Sudan": {
+   "both sides killed": 31,
+   "civilians in two-sided fighting": 1125,
+   "coded": 842,
+   "inferred": 0,
+   "other actor": 112,
+   "unclear": 39,
+   "unknown to UCDP": 4
+  },
+  "Ukraine": {
+   "both sides killed": 127,
+   "civilians in two-sided fighting": 3,
+   "coded": 30072,
+   "inferred": 7360,
+   "other actor": 0,
+   "unclear": 329,
+   "unknown to UCDP": 0
+  }
+ },
+ "agency_by_party": [
+  {
+   "party": "ISR",
+   "n": 356,
+   "named": 0.89,
+   "ci": [
+    0.854,
+    0.919
+   ],
+   "killed_no_actor": 0.059,
+   "agentless": 0.051
+  },
+  {
+   "party": "PAL",
+   "n": 57,
+   "named": 0.351,
+   "ci": [
+    0.24,
+    0.481
+   ],
+   "killed_no_actor": 0.509,
+   "agentless": 0.14
+  },
+  {
+   "party": "RSF",
+   "n": 31,
+   "named": 0.548,
+   "ci": [
+    0.378,
+    0.708
+   ],
+   "killed_no_actor": 0.355,
+   "agentless": 0.097
+  },
+  {
+   "party": "RUS",
+   "n": 6,
+   "named": 0.667,
+   "ci": [
+    0.3,
+    0.903
+   ],
+   "killed_no_actor": 0.333,
+   "agentless": 0.0
+  },
+  {
+   "party": "SAF",
+   "n": 72,
+   "named": 0.097,
+   "ci": [
+    0.048,
+    0.187
+   ],
+   "killed_no_actor": 0.861,
+   "agentless": 0.042
+  }
+ ],
+ "agency_by_party_coded_only": [
+  {
+   "party": "ISR",
+   "n": 94,
+   "named": 0.936,
+   "ci": [
+    0.868,
+    0.97
+   ],
+   "killed_no_actor": 0.064,
+   "agentless": 0.0
+  },
+  {
+   "party": "PAL",
+   "n": 57,
+   "named": 0.351,
+   "ci": [
+    0.24,
+    0.481
+   ],
+   "killed_no_actor": 0.509,
+   "agentless": 0.14
+  },
+  {
+   "party": "RSF",
+   "n": 31,
+   "named": 0.548,
+   "ci": [
+    0.378,
+    0.708
+   ],
+   "killed_no_actor": 0.355,
+   "agentless": 0.097
+  },
+  {
+   "party": "RUS",
+   "n": 1,
+   "named": 0.0,
+   "ci": [
+    0.0,
+    0.793
+   ],
+   "killed_no_actor": 1.0,
+   "agentless": 0.0
+  },
+  {
+   "party": "SAF",
+   "n": 72,
+   "named": 0.097,
+   "ci": [
+    0.048,
+    0.187
+   ],
+   "killed_no_actor": 0.861,
+   "agentless": 0.042
+  }
+ ],
+ "agency_split": [
+  {
+   "agency": "AFP",
+   "party": "ISR",
+   "n": 179,
+   "named": 0.844,
+   "ci": [
+    0.783,
+    0.89
+   ],
+   "killed_no_actor": 0.073,
+   "agentless": 0.084
+  },
+  {
+   "agency": "AFP",
+   "party": "PAL",
+   "n": 35,
+   "named": 0.286,
+   "ci": [
+    0.163,
+    0.451
+   ],
+   "killed_no_actor": 0.571,
+   "agentless": 0.143
+  },
+  {
+   "agency": "AFP",
+   "party": "RSF",
+   "n": 24,
+   "named": 0.667,
+   "ci": [
+    0.467,
+    0.82
+   ],
+   "killed_no_actor": 0.25,
+   "agentless": 0.083
+  },
+  {
+   "agency": "AFP",
+   "party": "RUS",
+   "n": 4,
+   "named": 0.75,
+   "ci": [
+    0.301,
+    0.954
+   ],
+   "killed_no_actor": 0.25,
+   "agentless": 0.0
+  },
+  {
+   "agency": "AFP",
+   "party": "SAF",
+   "n": 47,
+   "named": 0.0,
+   "ci": [
+    0.0,
+    0.076
+   ],
+   "killed_no_actor": 0.979,
+   "agentless": 0.021
+  },
+  {
+   "agency": "Reuters",
+   "party": "ISR",
+   "n": 177,
+   "named": 0.938,
+   "ci": [
+    0.892,
+    0.965
+   ],
+   "killed_no_actor": 0.045,
+   "agentless": 0.017
+  },
+  {
+   "agency": "Reuters",
+   "party": "PAL",
+   "n": 22,
+   "named": 0.455,
+   "ci": [
+    0.269,
+    0.653
+   ],
+   "killed_no_actor": 0.409,
+   "agentless": 0.136
+  },
+  {
+   "agency": "Reuters",
+   "party": "RSF",
+   "n": 7,
+   "named": 0.143,
+   "ci": [
+    0.026,
+    0.513
+   ],
+   "killed_no_actor": 0.714,
+   "agentless": 0.143
+  },
+  {
+   "agency": "Reuters",
+   "party": "RUS",
+   "n": 2,
+   "named": 0.5,
+   "ci": [
+    0.095,
+    0.905
+   ],
+   "killed_no_actor": 0.5,
+   "agentless": 0.0
+  },
+  {
+   "agency": "Reuters",
+   "party": "SAF",
+   "n": 25,
+   "named": 0.28,
+   "ci": [
+    0.143,
+    0.476
+   ],
+   "killed_no_actor": 0.64,
+   "agentless": 0.08
+  }
+ ]
+}
