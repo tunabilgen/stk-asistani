@@ -1,7 +1,7 @@
 """Paper analysis 5: is the wording gap only about the weapon? Large Western outlets, English headlines (from URLs) since 7 Oct 2023.
 
 Same rules for the victim and the words as paper_words. Compared separately:
-  gun    killed by gunfire or stabbing, no bombing words      bomb   strikes, missiles, shells, drones
+  gun    killed by gunfire or stabbing, no bombing words ("execute" does not select a headline here: it is one of the words being counted)      bomb   strikes, missiles, shells, drones
   site   hospital, school, refugee camp, shelter, medics, aid queue        aid_fire   people shot while waiting for aid
 Headlines about courts and hate crimes in the US are left out ("murder" is a legal term there).
 Usage: python -m src.paper_evidence -> reports/paper_evidence.json, reports/paper_word_headlines.csv (needs paper_words first)
@@ -15,7 +15,7 @@ from src.config import PROCESSED, ROOT
 from src.paper_code import wilson
 from src.paper_words import MAINSTREAM, OCT7, TABLOID
 
-GUN = r"\b(?:shot|shoots?|shootings?|gunned|gunfire|gunm[ae]n|open(?:s|ed)? fire|opens? fire|opening fire|stabb?\w*|snipers?|execut\w+|ramming)\b"
+GUN = r"\b(?:shot|shoots?|shootings?|gunned|gunfire|gunm[ae]n|open(?:s|ed)? fire|opens? fire|opening fire|stabb?\w*|snipers?|ramming)\b"
 BOMB = r"\b(?:air ?strikes?|strikes?|bomb\w*|shell(?:s|ed|ing)|missiles?|rockets?|drones?|raids?)\b"
 SITE = r"\b(?:hospitals?|schools?|aid (?:site|seekers?|convoy|queue|center|centre|distribution|trucks?|point|line)|seeking (?:aid|food)|waiting for (?:aid|food)|refugee camp|shelter|church|ambulances?|medics|paramedics)\b"
 AID = r"\b(?:aid|food)\b"
@@ -32,6 +32,7 @@ def table(x, label):
 
 
 if __name__ == "__main__":
+    assert not pd.Series(["hamas executed six hostages"]).str.contains(GUN)[0]
     for t, g, b, s in (("many shot dead waiting for aid", 1, 0, 1), ("airstrike hits school", 0, 1, 1), ("gunman kills three", 1, 0, 0)):
         x = pd.Series([t])
         assert (x.str.contains(GUN)[0], x.str.contains(BOMB)[0], x.str.contains(SITE)[0]) == (bool(g), bool(b), bool(s)), t

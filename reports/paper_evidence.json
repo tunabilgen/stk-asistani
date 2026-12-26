@@ -50,62 +50,62 @@
  {
   "sample": "all: gun",
   "victims": "Israelis",
-  "headlines": 84,
-  "with_word": 22,
-  "share": 0.262,
+  "headlines": 74,
+  "with_word": 12,
+  "share": 0.162,
   "ci": [
-   0.18,
-   0.365
+   0.095,
+   0.262
   ],
-  "p_israelis_vs_palestinians": 0.02
+  "p_israelis_vs_palestinians": 0.017
  },
  {
   "sample": "all: gun",
   "victims": "Palestinians",
-  "headlines": 33,
-  "with_word": 2,
-  "share": 0.061,
+  "headlines": 31,
+  "with_word": 0,
+  "share": 0.0,
   "ci": [
-   0.017,
-   0.196
+   -0.0,
+   0.11
   ],
-  "p_israelis_vs_palestinians": 0.02
+  "p_israelis_vs_palestinians": 0.017
  },
  {
   "sample": "all: gun",
   "victims": "Sudanese",
-  "headlines": 3,
-  "with_word": 2,
-  "share": 0.667,
+  "headlines": 1,
+  "with_word": 0,
+  "share": 0.0,
   "ci": [
-   0.208,
-   0.939
+   0.0,
+   0.793
   ],
-  "p_israelis_vs_palestinians": 0.02
+  "p_israelis_vs_palestinians": 0.017
  },
  {
   "sample": "all: gun",
   "victims": "Ukrainians",
-  "headlines": 31,
-  "with_word": 6,
-  "share": 0.194,
+  "headlines": 26,
+  "with_word": 1,
+  "share": 0.038,
   "ci": [
-   0.092,
-   0.363
+   0.007,
+   0.189
   ],
-  "p_israelis_vs_palestinians": 0.02
+  "p_israelis_vs_palestinians": 0.017
  },
  {
   "sample": "all: bomb",
   "victims": "Israelis",
-  "headlines": 38,
-  "with_word": 3,
-  "share": 0.079,
+  "headlines": 39,
+  "with_word": 4,
+  "share": 0.103,
   "ci": [
-   0.027,
-   0.208
+   0.041,
+   0.236
   ],
-  "p_israelis_vs_palestinians": 0.0024
+  "p_israelis_vs_palestinians": 0.00024
  },
  {
   "sample": "all: bomb",
@@ -117,7 +117,7 @@
    0.001,
    0.013
   ],
-  "p_israelis_vs_palestinians": 0.0024
+  "p_israelis_vs_palestinians": 0.00024
  },
  {
   "sample": "all: bomb",
@@ -129,7 +129,7 @@
    -0.0,
    0.278
   ],
-  "p_israelis_vs_palestinians": 0.0024
+  "p_israelis_vs_palestinians": 0.00024
  },
  {
   "sample": "all: bomb",
@@ -141,7 +141,7 @@
    0.006,
    0.039
   ],
-  "p_israelis_vs_palestinians": 0.0024
+  "p_israelis_vs_palestinians": 0.00024
  },
  {
   "sample": "all: site",
@@ -266,62 +266,62 @@
  {
   "sample": "since 2024, without headlines on 7 October: gun",
   "victims": "Israelis",
-  "headlines": 47,
-  "with_word": 5,
-  "share": 0.106,
+  "headlines": 44,
+  "with_word": 2,
+  "share": 0.045,
   "ci": [
-   0.046,
-   0.226
+   0.013,
+   0.151
   ],
-  "p_israelis_vs_palestinians": 0.7
+  "p_israelis_vs_palestinians": 0.52
  },
  {
   "sample": "since 2024, without headlines on 7 October: gun",
   "victims": "Palestinians",
-  "headlines": 30,
-  "with_word": 2,
-  "share": 0.067,
-  "ci": [
-   0.018,
-   0.213
-  ],
-  "p_israelis_vs_palestinians": 0.7
- },
- {
-  "sample": "since 2024, without headlines on 7 October: gun",
-  "victims": "Sudanese",
-  "headlines": 3,
-  "with_word": 2,
-  "share": 0.667,
-  "ci": [
-   0.208,
-   0.939
-  ],
-  "p_israelis_vs_palestinians": 0.7
- },
- {
-  "sample": "since 2024, without headlines on 7 October: gun",
-  "victims": "Ukrainians",
-  "headlines": 30,
-  "with_word": 5,
-  "share": 0.167,
-  "ci": [
-   0.073,
-   0.336
-  ],
-  "p_israelis_vs_palestinians": 0.7
- },
- {
-  "sample": "since 2024, without headlines on 7 October: bomb",
-  "victims": "Israelis",
-  "headlines": 21,
+  "headlines": 28,
   "with_word": 0,
   "share": 0.0,
   "ci": [
    0.0,
-   0.155
+   0.121
   ],
-  "p_israelis_vs_palestinians": 1.0
+  "p_israelis_vs_palestinians": 0.52
+ },
+ {
+  "sample": "since 2024, without headlines on 7 October: gun",
+  "victims": "Sudanese",
+  "headlines": 1,
+  "with_word": 0,
+  "share": 0.0,
+  "ci": [
+   0.0,
+   0.793
+  ],
+  "p_israelis_vs_palestinians": 0.52
+ },
+ {
+  "sample": "since 2024, without headlines on 7 October: gun",
+  "victims": "Ukrainians",
+  "headlines": 26,
+  "with_word": 1,
+  "share": 0.038,
+  "ci": [
+   0.007,
+   0.189
+  ],
+  "p_israelis_vs_palestinians": 0.52
+ },
+ {
+  "sample": "since 2024, without headlines on 7 October: bomb",
+  "victims": "Israelis",
+  "headlines": 22,
+  "with_word": 1,
+  "share": 0.045,
+  "ci": [
+   0.008,
+   0.218
+  ],
+  "p_israelis_vs_palestinians": 0.045
  },
  {
   "sample": "since 2024, without headlines on 7 October: bomb",
@@ -333,7 +333,7 @@
    0.0,
    0.008
   ],
-  "p_israelis_vs_palestinians": 1.0
+  "p_israelis_vs_palestinians": 0.045
  },
  {
   "sample": "since 2024, without headlines on 7 October: bomb",
@@ -345,7 +345,7 @@
    -0.0,
    0.278
   ],
-  "p_israelis_vs_palestinians": 1.0
+  "p_israelis_vs_palestinians": 0.045
  },
  {
   "sample": "since 2024, without headlines on 7 October: bomb",
@@ -357,7 +357,7 @@
    0.006,
    0.041
   ],
-  "p_israelis_vs_palestinians": 1.0
+  "p_israelis_vs_palestinians": 0.045
  },
  {
   "sample": "since 2024, without headlines on 7 October: site",
@@ -482,50 +482,50 @@
  {
   "sample": "without tabloids and Fox: gun",
   "victims": "Israelis",
-  "headlines": 40,
-  "with_word": 1,
-  "share": 0.025,
+  "headlines": 39,
+  "with_word": 0,
+  "share": 0.0,
   "ci": [
-   0.004,
-   0.129
+   0.0,
+   0.09
   ],
   "p_israelis_vs_palestinians": 1.0
  },
  {
   "sample": "without tabloids and Fox: gun",
   "victims": "Palestinians",
-  "headlines": 24,
-  "with_word": 1,
-  "share": 0.042,
+  "headlines": 23,
+  "with_word": 0,
+  "share": 0.0,
   "ci": [
-   0.007,
-   0.202
+   -0.0,
+   0.143
   ],
   "p_israelis_vs_palestinians": 1.0
  },
  {
   "sample": "without tabloids and Fox: gun",
   "victims": "Ukrainians",
-  "headlines": 19,
-  "with_word": 2,
-  "share": 0.105,
+  "headlines": 17,
+  "with_word": 0,
+  "share": 0.0,
   "ci": [
-   0.029,
-   0.314
+   0.0,
+   0.184
   ],
   "p_israelis_vs_palestinians": 1.0
  },
  {
   "sample": "without tabloids and Fox: bomb",
   "victims": "Israelis",
-  "headlines": 20,
-  "with_word": 0,
-  "share": 0.0,
+  "headlines": 21,
+  "with_word": 1,
+  "share": 0.048,
   "ci": [
-   -0.0,
-   0.161
+   0.008,
+   0.227
   ],
-  "p_israelis_vs_palestinians": 1.0
+  "p_israelis_vs_palestinians": 0.085
  },
  {
   "sample": "without tabloids and Fox: bomb",
@@ -537,7 +537,7 @@
    0.0,
    0.012
   ],
-  "p_israelis_vs_palestinians": 1.0
+  "p_israelis_vs_palestinians": 0.085
  },
  {
   "sample": "without tabloids and Fox: bomb",
@@ -549,7 +549,7 @@
    -0.0,
    0.278
   ],
-  "p_israelis_vs_palestinians": 1.0
+  "p_israelis_vs_palestinians": 0.085
  },
  {
   "sample": "without tabloids and Fox: bomb",
@@ -561,7 +561,7 @@
    0.0,
    0.02
   ],
-  "p_israelis_vs_palestinians": 1.0
+  "p_israelis_vs_palestinians": 0.085
  },
  {
   "sample": "without tabloids and Fox: site",

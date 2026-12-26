@@ -50,4 +50,4 @@ Tarihleri ve ölü sayılarını kaynağından kontrol edin. Yeni olay eklemek s
 
 Bu liste kodla sınıflandı ve **hatalar içeriyor**. Başlıklar bağlantı adresinden alındı, haberin gerçek başlığı farklı olabilir. Buradan bir şey kullanırken haberi açıp başlığı kontrol edin.
 
-Buradaki örnekler makaleyi anlatmaya yarar. Oranları ise bütün başlıkların elle etiketlenmesinden çıkaracağız. Etiketleme listesi ayrı gelecek; onu yaparken `reports/` altındaki kod cevaplarına bakmayın.
+Buradaki örnekler makaleyi anlatmaya yarar. Oranları ise bütün başlıkların elle etiketlenmesinden çıkaracağız. Etiketleme listesi (`etiketleme_*.xlsx`) ayrı gönderiliyor; onu yaparken `reports/` altındaki kod cevaplarına bakmayın.
