@@ -35,3 +35,6 @@ docs/qa_prep*.md
 
 # Local start scripts
 *.bat
+
+# Labelling sheets: the two coders work on them locally
+docs/etiketleme_*.xlsx
