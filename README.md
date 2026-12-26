@@ -163,8 +163,15 @@ Results are preliminary: headlines were coded by keyword rules written with AI h
 - `src/paper_code.py` - the rules: perpetrator of a UCDP event, and whether a headline names it (EN / TR / AR)
 - `src/paper_sources.py` - Reuters and AFP headlines cited by UCDP; `src/paper_robust.py` - stricter checks of that result
 - `src/paper_gdelt.py`, `src/paper_match.py`, `src/paper_analysis.py` - GDELT headlines matched to UCDP events, outlet comparison, regression
+- `src/paper_records.py` - how often UCDP itself identifies the perpetrator, same method for every conflict; it replaces the "98% vs 36%" comparison in the summary PDF, which mixed two methods
+- `src/paper_compare.py` - Reuters and AFP headlines for Sudan, DR Congo, Nigeria, the Sahel, Somalia and Palestine
+- `src/paper_gdelt_daily.py`, `src/paper_long.py` - English headlines since April 2023, by conflict and by perpetrator
+- `src/paper_words.py`, `src/paper_evidence.py` - words used for the dead ("massacre", "murder" ...), also for the same weapon and for hospitals, schools and aid queues
+- `evidence/` - examples collected by hand; start with [`evidence/README.md`](evidence/README.md)
 - `src/paper_labels.py` - sheets for human labelling and their scores
-- Results: `reports/paper_*.json`, coded headlines: `reports/paper_headlines.csv`, `reports/paper_agency_headlines.csv`
+- Results: `reports/paper_*.json`, coded headlines: `reports/paper_headlines.csv`, `reports/paper_agency_headlines.csv`, `reports/paper_long_headlines.csv`, `reports/paper_word_headlines.csv`
+
+BBC pages are not collected (its terms do not allow it).
 
 The UCDP input files are not in the repository; download GED 26.1 and the 2026 candidate releases from https://ucdp.uu.se/downloads/.
 

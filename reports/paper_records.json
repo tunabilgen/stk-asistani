@@ -1,0 +1,254 @@
+[
+ {
+  "sample": "Sep-Nov 2026",
+  "conflict": "Palestine",
+  "events": 299,
+  "stated": 0.334,
+  "stated_ci": [
+   0.283,
+   0.39
+  ],
+  "stated_or_reported": 0.946,
+  "stated_or_reported_ci": [
+   0.915,
+   0.967
+  ],
+  "with_inference": 0.99,
+  "events_with_death_headline": 294,
+  "same_only_those": 0.949,
+  "civilians_in_fighting": 193,
+  "of_these_reported": 0.933,
+  "sources_per_event": 2.4
+ },
+ {
+  "sample": "Sep-Nov 2026",
+  "conflict": "Sudan",
+  "events": 145,
+  "stated": 0.2,
+  "stated_ci": [
+   0.143,
+   0.272
+  ],
+  "stated_or_reported": 0.359,
+  "stated_or_reported_ci": [
+   0.285,
+   0.439
+  ],
+  "with_inference": 0.359,
+  "events_with_death_headline": 111,
+  "same_only_those": 0.405,
+  "civilians_in_fighting": 98,
+  "of_these_reported": 0.235,
+  "sources_per_event": 2.5
+ },
+ {
+  "sample": "Sep-Nov 2026",
+  "conflict": "Ukraine",
+  "events": 513,
+  "stated": 0.0,
+  "stated_ci": [
+   0.0,
+   0.007
+  ],
+  "stated_or_reported": 0.858,
+  "stated_or_reported_ci": [
+   0.825,
+   0.885
+  ],
+  "with_inference": 1.0,
+  "events_with_death_headline": 501,
+  "same_only_those": 0.878,
+  "civilians_in_fighting": 513,
+  "of_these_reported": 0.858,
+  "sources_per_event": 1.2
+ },
+ {
+  "sample": "since 15 Apr 2023",
+  "conflict": "Palestine",
+  "events": 7984,
+  "stated": 0.09,
+  "stated_ci": [
+   0.084,
+   0.096
+  ],
+  "stated_or_reported": 0.771,
+  "stated_or_reported_ci": [
+   0.761,
+   0.78
+  ],
+  "with_inference": 0.991,
+  "events_with_death_headline": 6569,
+  "same_only_those": 0.894,
+  "civilians_in_fighting": 7178,
+  "of_these_reported": 0.752,
+  "sources_per_event": 1.6
+ },
+ {
+  "sample": "since 15 Apr 2023",
+  "conflict": "Sudan",
+  "events": 1773,
+  "stated": 0.375,
+  "stated_ci": [
+   0.353,
+   0.398
+  ],
+  "stated_or_reported": 0.536,
+  "stated_or_reported_ci": [
+   0.513,
+   0.559
+  ],
+  "with_inference": 0.536,
+  "events_with_death_headline": 1112,
+  "same_only_those": 0.57,
+  "civilians_in_fighting": 1029,
+  "of_these_reported": 0.274,
+  "sources_per_event": 2.1
+ },
+ {
+  "sample": "since 15 Apr 2023",
+  "conflict": "Ukraine",
+  "events": 4663,
+  "stated": 0.004,
+  "stated_ci": [
+   0.003,
+   0.006
+  ],
+  "stated_or_reported": 0.728,
+  "stated_or_reported_ci": [
+   0.715,
+   0.741
+  ],
+  "with_inference": 0.999,
+  "events_with_death_headline": 4392,
+  "same_only_those": 0.771,
+  "civilians_in_fighting": 4644,
+  "of_these_reported": 0.727,
+  "sources_per_event": 1.5
+ },
+ {
+  "sample": "since 7 Oct 2023",
+  "conflict": "Palestine",
+  "events": 7933,
+  "stated": 0.088,
+  "stated_ci": [
+   0.082,
+   0.095
+  ],
+  "stated_or_reported": 0.771,
+  "stated_or_reported_ci": [
+   0.762,
+   0.78
+  ],
+  "with_inference": 0.992,
+  "events_with_death_headline": 6521,
+  "same_only_those": 0.895,
+  "civilians_in_fighting": 7159,
+  "of_these_reported": 0.752,
+  "sources_per_event": 1.6
+ },
+ {
+  "sample": "since 7 Oct 2023",
+  "conflict": "Sudan",
+  "events": 1517,
+  "stated": 0.393,
+  "stated_ci": [
+   0.369,
+   0.418
+  ],
+  "stated_or_reported": 0.573,
+  "stated_or_reported_ci": [
+   0.548,
+   0.598
+  ],
+  "with_inference": 0.573,
+  "events_with_death_headline": 971,
+  "same_only_those": 0.61,
+  "civilians_in_fighting": 860,
+  "of_these_reported": 0.314,
+  "sources_per_event": 2.1
+ },
+ {
+  "sample": "since 7 Oct 2023",
+  "conflict": "Ukraine",
+  "events": 4002,
+  "stated": 0.004,
+  "stated_ci": [
+   0.003,
+   0.007
+  ],
+  "stated_or_reported": 0.748,
+  "stated_or_reported_ci": [
+   0.734,
+   0.761
+  ],
+  "with_inference": 1.0,
+  "events_with_death_headline": 3806,
+  "same_only_those": 0.783,
+  "civilians_in_fighting": 3984,
+  "of_these_reported": 0.746,
+  "sources_per_event": 1.4
+ },
+ {
+  "sample": "since 15 Apr 2023, 5+ deaths",
+  "conflict": "Palestine",
+  "events": 2722,
+  "stated": 0.021,
+  "stated_ci": [
+   0.016,
+   0.027
+  ],
+  "stated_or_reported": 0.663,
+  "stated_or_reported_ci": [
+   0.645,
+   0.681
+  ],
+  "with_inference": 0.997,
+  "events_with_death_headline": 2094,
+  "same_only_those": 0.853,
+  "civilians_in_fighting": 2662,
+  "of_these_reported": 0.657,
+  "sources_per_event": 1.8
+ },
+ {
+  "sample": "since 15 Apr 2023, 5+ deaths",
+  "conflict": "Sudan",
+  "events": 898,
+  "stated": 0.329,
+  "stated_ci": [
+   0.299,
+   0.36
+  ],
+  "stated_or_reported": 0.551,
+  "stated_or_reported_ci": [
+   0.519,
+   0.583
+  ],
+  "with_inference": 0.551,
+  "events_with_death_headline": 655,
+  "same_only_those": 0.583,
+  "civilians_in_fighting": 549,
+  "of_these_reported": 0.359,
+  "sources_per_event": 2.7
+ },
+ {
+  "sample": "since 15 Apr 2023, 5+ deaths",
+  "conflict": "Ukraine",
+  "events": 180,
+  "stated": 0.011,
+  "stated_ci": [
+   0.003,
+   0.04
+  ],
+  "stated_or_reported": 0.717,
+  "stated_or_reported_ci": [
+   0.647,
+   0.777
+  ],
+  "with_inference": 0.983,
+  "events_with_death_headline": 170,
+  "same_only_those": 0.753,
+  "civilians_in_fighting": 178,
+  "of_these_reported": 0.713,
+  "sources_per_event": 4.4
+ }
+]

@@ -24,7 +24,7 @@ import requests
 
 from src.config import PROCESSED, USER_AGENT
 from src.framing import FAMILY, slug
-from src.paper_code import frame, is_death, low, perpetrator, weapon
+from src.paper_code import ACTOR, frame, is_death, low, perpetrator, weapon
 
 P = PROCESSED / "paper"
 FIPS = {"SU": "Sudan", "GZ": "Israel", "WE": "Israel", "IS": "Israel", "UP": "Ukraine"}  # UCDP files Gaza under Israel
@@ -54,14 +54,19 @@ def family(dom):
 DATE = r"\b20[12]\d(?: ?[01]?\d(?: ?[0-3]?\d)?)?\b|\b[0-3]?\d [01]?\d 20[12]\d\b|\b\d{5,}\b"
 ABOUT = {"Sudan": r"sudan|darfur|kordofan|khartoum|fasher|abyei|\brsf\b|سودان|دارفور|كردفان|خرطوم|hartum",
          "Israel": r"gaza|palestin|west bank|israel|\bidf\b|hamas|غز|ضفة|فلسطين|احتلال|إسرائيل|gazze|filistin|batı şeria|israil",
-         "Ukraine": r"ukrain|kyiv|kiev|russia|أوكراني|روسي|ukrayna|rusya|\brus\b"}
+         "Ukraine": r"ukrain|kyiv|kiev|russia|أوكراني|روسي|ukrayna|rusya|\brus\b",
+         "DR Congo (Zaire)": r"congo|\bdrc\b|\bkivu\b|ituri|\bm23\b|\badf\b|\bgoma\b", "Myanmar (Burma)": r"myanmar|burm|junta|rohingya|rakhine|sagaing"}
+
+
+BARRED = r"(?:^|\.)bbc\."  # the BBC's terms do not allow automated collection, so its pages are neither fetched nor used
 
 
 def articles():
     """One row per URL: first seen, family, countries, and the city-level places GDELT found."""
     cache = P / "articles.parquet"  # delete it if the GDELT files change
     if cache.exists():
-        return pd.read_parquet(cache)
+        a = pd.read_parquet(cache)
+        return a[~a["dom"].str.contains(BARRED)].reset_index(drop=True)
     use = ["url", "added", "feed", "fips", "geo_type", "lat", "lon"]
     d = pd.concat([pd.read_parquet(f, columns=use, filters=[("fips", "in", list(FIPS))]) for f in sorted((P / "gdelt").glob("*.parquet"))], ignore_index=True)
     d["lat"], d["lon"] = pd.to_numeric(d["lat"], errors="coerce"), pd.to_numeric(d["lon"], errors="coerce")
@@ -75,7 +80,7 @@ def articles():
     a["slug"] = [slug(unquote(u.split("//", 1)[-1].partition("/")[2])).strip() for u in a["url"]]
     a["slug"] = a["slug"].str.replace(DATE, " ", regex=True).str.strip()  # dates in URLs are not death counts
     a.to_parquet(cache)
-    return a
+    return a[~a["dom"].str.contains(BARRED)].reset_index(drop=True)
 
 
 BAD = re.compile(r"just a moment|verifying|access denied|attention required|are you a robot|please hold|403|404|not found|error|bot verification|security check|subscribe to read", re.I)
@@ -200,14 +205,16 @@ def km(lat, lon, la, lo):
     return 111.2 * np.hypot(la - lat, (lo - lon) * np.cos(np.radians(lat)))
 
 
-def match():
-    a = articles().merge(pd.read_parquet(P / "titles.parquet"), on="url", how="left")
+def match(a=None, e=None, out_file="matched.parquet"):
+    """Defaults: the three-month data. paper_long passes its own articles and events."""
+    if a is None:
+        a = articles().merge(pd.read_parquet(P / "titles.parquet"), on="url", how="left")
     a["text"] = a["title"].fillna(a["slug"])
     a["from_title"] = a["title"].notna()
     a = a[a["text"].map(is_death) & ~a["text"].map(off_target)].copy()
     a["day"] = pd.to_datetime(a["added"].str[:8])
     a["nums"] = a["text"].map(numbers)
-    e, out, near_day = events(), [], {}
+    e, out, near_day = events() if e is None else e, [], {}
     for r in a.itertuples():
         k = (*r.countries, r.day)
         if k not in near_day:
@@ -241,9 +248,9 @@ def match():
                     "party": parties.pop() if len(parties) == 1 else "?", "evidence": b["evidence"], "source_headline": b["source_headline"]})
     m = pd.DataFrame(out)
     m["party"] = m["party"].replace("?", None)
-    m["frame"] = [frame(t, p) if isinstance(p, str) else None for t, p in zip(m["text"], m["party"])]
+    m["frame"] = [frame(t, p) if isinstance(p, str) and p in ACTOR else None for t, p in zip(m["text"], m["party"])]
     m["weapon"] = m["text"].map(weapon)
-    m.to_parquet(P / "matched.parquet")
+    m.to_parquet(P / out_file)
     print("death headlines", len(a), "matched", len(m), m["level"].value_counts().to_dict())
     print(pd.crosstab([m["country"], m["level"]], m["family"]))
     print(pd.crosstab([m["country"], m["level"]], m["evidence"]))

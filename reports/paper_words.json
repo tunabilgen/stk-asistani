@@ -1,0 +1,470 @@
+[
+ {
+  "sample": "all outlets",
+  "victims": "Israelis",
+  "headlines": 6719,
+  "atrocity_word": 0.184,
+  "ci": [
+   0.175,
+   0.194
+  ],
+  "died_only": 0.236,
+  "killer_named": 0.259
+ },
+ {
+  "sample": "all outlets",
+  "victims": "Palestinians",
+  "headlines": 23619,
+  "atrocity_word": 0.036,
+  "ci": [
+   0.034,
+   0.038
+  ],
+  "died_only": 0.121,
+  "killer_named": 0.801
+ },
+ {
+  "sample": "all outlets",
+  "victims": "Sudanese",
+  "headlines": 1474,
+  "atrocity_word": 0.075,
+  "ci": [
+   0.063,
+   0.09
+  ],
+  "died_only": 0.124,
+  "killer_named": 0.388
+ },
+ {
+  "sample": "all outlets",
+  "victims": "Ukrainians",
+  "headlines": 5944,
+  "atrocity_word": 0.031,
+  "ci": [
+   0.027,
+   0.036
+  ],
+  "died_only": 0.136,
+  "killer_named": 0.776
+ },
+ {
+  "sample": "Western mainstream",
+  "victims": "Israelis",
+  "headlines": 640,
+  "atrocity_word": 0.247,
+  "ci": [
+   0.215,
+   0.282
+  ],
+  "died_only": 0.289,
+  "killer_named": 0.461
+ },
+ {
+  "sample": "Western mainstream",
+  "victims": "Palestinians",
+  "headlines": 1018,
+  "atrocity_word": 0.018,
+  "ci": [
+   0.011,
+   0.028
+  ],
+  "died_only": 0.167,
+  "killer_named": 0.764
+ },
+ {
+  "sample": "Western mainstream",
+  "victims": "Sudanese",
+  "headlines": 56,
+  "atrocity_word": 0.214,
+  "ci": [
+   0.127,
+   0.338
+  ],
+  "died_only": 0.089,
+  "killer_named": 0.357
+ },
+ {
+  "sample": "Western mainstream",
+  "victims": "Ukrainians",
+  "headlines": 509,
+  "atrocity_word": 0.057,
+  "ci": [
+   0.04,
+   0.081
+  ],
+  "died_only": 0.122,
+  "killer_named": 0.743
+ },
+ {
+  "sample": "Arab outlets",
+  "victims": "Israelis",
+  "headlines": 612,
+  "atrocity_word": 0.124,
+  "ci": [
+   0.1,
+   0.153
+  ],
+  "died_only": 0.204,
+  "killer_named": 0.082
+ },
+ {
+  "sample": "Arab outlets",
+  "victims": "Palestinians",
+  "headlines": 4465,
+  "atrocity_word": 0.045,
+  "ci": [
+   0.039,
+   0.051
+  ],
+  "died_only": 0.087,
+  "killer_named": 0.814
+ },
+ {
+  "sample": "Arab outlets",
+  "victims": "Sudanese",
+  "headlines": 208,
+  "atrocity_word": 0.038,
+  "ci": [
+   0.02,
+   0.074
+  ],
+  "died_only": 0.207,
+  "killer_named": 0.385
+ },
+ {
+  "sample": "Arab outlets",
+  "victims": "Ukrainians",
+  "headlines": 196,
+  "atrocity_word": 0.0,
+  "ci": [
+   0.0,
+   0.019
+  ],
+  "died_only": 0.102,
+  "killer_named": 0.837
+ },
+ {
+  "sample": "Turkish outlets",
+  "victims": "Israelis",
+  "headlines": 99,
+  "atrocity_word": 0.061,
+  "ci": [
+   0.028,
+   0.126
+  ],
+  "died_only": 0.202,
+  "killer_named": 0.081
+ },
+ {
+  "sample": "Turkish outlets",
+  "victims": "Palestinians",
+  "headlines": 1288,
+  "atrocity_word": 0.025,
+  "ci": [
+   0.018,
+   0.035
+  ],
+  "died_only": 0.08,
+  "killer_named": 0.907
+ },
+ {
+  "sample": "Turkish outlets",
+  "victims": "Sudanese",
+  "headlines": 87,
+  "atrocity_word": 0.0,
+  "ci": [
+   0.0,
+   0.042
+  ],
+  "died_only": 0.092,
+  "killer_named": 0.69
+ },
+ {
+  "sample": "Turkish outlets",
+  "victims": "Ukrainians",
+  "headlines": 156,
+  "atrocity_word": 0.006,
+  "ci": [
+   0.001,
+   0.035
+  ],
+  "died_only": 0.115,
+  "killer_named": 0.904
+ },
+ {
+  "sample": "Israeli outlets",
+  "victims": "Israelis",
+  "headlines": 192,
+  "atrocity_word": 0.198,
+  "ci": [
+   0.148,
+   0.26
+  ],
+  "died_only": 0.135,
+  "killer_named": 0.109
+ },
+ {
+  "sample": "Israeli outlets",
+  "victims": "Palestinians",
+  "headlines": 226,
+  "atrocity_word": 0.013,
+  "ci": [
+   0.005,
+   0.038
+  ],
+  "died_only": 0.097,
+  "killer_named": 0.903
+ },
+ {
+  "sample": "Israeli outlets",
+  "victims": "Ukrainians",
+  "headlines": 9,
+  "atrocity_word": 0.0,
+  "ci": [
+   0.0,
+   0.299
+  ],
+  "died_only": 0.0,
+  "killer_named": 1.0
+ },
+ {
+  "sample": "each story once",
+  "victims": "Israelis",
+  "headlines": 6524,
+  "atrocity_word": 0.187,
+  "ci": [
+   0.177,
+   0.196
+  ],
+  "died_only": 0.235,
+  "killer_named": 0.26
+ },
+ {
+  "sample": "each story once",
+  "victims": "Palestinians",
+  "headlines": 22817,
+  "atrocity_word": 0.037,
+  "ci": [
+   0.034,
+   0.039
+  ],
+  "died_only": 0.12,
+  "killer_named": 0.8
+ },
+ {
+  "sample": "each story once",
+  "victims": "Sudanese",
+  "headlines": 1434,
+  "atrocity_word": 0.075,
+  "ci": [
+   0.063,
+   0.09
+  ],
+  "died_only": 0.123,
+  "killer_named": 0.386
+ },
+ {
+  "sample": "each story once",
+  "victims": "Ukrainians",
+  "headlines": 5806,
+  "atrocity_word": 0.032,
+  "ci": [
+   0.027,
+   0.036
+  ],
+  "died_only": 0.136,
+  "killer_named": 0.775
+ },
+ {
+  "sample": "Western mainstream since 2024, without headlines on 7 October",
+  "victims": "Israelis",
+  "headlines": 325,
+  "atrocity_word": 0.132,
+  "ci": [
+   0.1,
+   0.173
+  ],
+  "died_only": 0.342,
+  "killer_named": 0.302
+ },
+ {
+  "sample": "Western mainstream since 2024, without headlines on 7 October",
+  "victims": "Palestinians",
+  "headlines": 834,
+  "atrocity_word": 0.017,
+  "ci": [
+   0.01,
+   0.028
+  ],
+  "died_only": 0.152,
+  "killer_named": 0.789
+ },
+ {
+  "sample": "Western mainstream since 2024, without headlines on 7 October",
+  "victims": "Sudanese",
+  "headlines": 50,
+  "atrocity_word": 0.22,
+  "ci": [
+   0.128,
+   0.352
+  ],
+  "died_only": 0.08,
+  "killer_named": 0.4
+ },
+ {
+  "sample": "Western mainstream since 2024, without headlines on 7 October",
+  "victims": "Ukrainians",
+  "headlines": 478,
+  "atrocity_word": 0.059,
+  "ci": [
+   0.041,
+   0.083
+  ],
+  "died_only": 0.13,
+  "killer_named": 0.755
+ },
+ {
+  "sample": "Western mainstream without tabloids and Fox",
+  "victims": "Israelis",
+  "headlines": 329,
+  "atrocity_word": 0.091,
+  "ci": [
+   0.065,
+   0.127
+  ],
+  "died_only": 0.35,
+  "killer_named": 0.362
+ },
+ {
+  "sample": "Western mainstream without tabloids and Fox",
+  "victims": "Palestinians",
+  "headlines": 860,
+  "atrocity_word": 0.006,
+  "ci": [
+   0.002,
+   0.014
+  ],
+  "died_only": 0.159,
+  "killer_named": 0.764
+ },
+ {
+  "sample": "Western mainstream without tabloids and Fox",
+  "victims": "Sudanese",
+  "headlines": 43,
+  "atrocity_word": 0.163,
+  "ci": [
+   0.081,
+   0.3
+  ],
+  "died_only": 0.07,
+  "killer_named": 0.372
+ },
+ {
+  "sample": "Western mainstream without tabloids and Fox",
+  "victims": "Ukrainians",
+  "headlines": 350,
+  "atrocity_word": 0.009,
+  "ci": [
+   0.003,
+   0.025
+  ],
+  "died_only": 0.12,
+  "killer_named": 0.777
+ },
+ {
+  "sample": "same, since 2024, without headlines on 7 October",
+  "victims": "Israelis",
+  "headlines": 200,
+  "atrocity_word": 0.05,
+  "ci": [
+   0.027,
+   0.09
+  ],
+  "died_only": 0.36,
+  "killer_named": 0.265
+ },
+ {
+  "sample": "same, since 2024, without headlines on 7 October",
+  "victims": "Palestinians",
+  "headlines": 715,
+  "atrocity_word": 0.006,
+  "ci": [
+   0.002,
+   0.014
+  ],
+  "died_only": 0.144,
+  "killer_named": 0.787
+ },
+ {
+  "sample": "same, since 2024, without headlines on 7 October",
+  "victims": "Sudanese",
+  "headlines": 38,
+  "atrocity_word": 0.158,
+  "ci": [
+   0.074,
+   0.304
+  ],
+  "died_only": 0.053,
+  "killer_named": 0.421
+ },
+ {
+  "sample": "same, since 2024, without headlines on 7 October",
+  "victims": "Ukrainians",
+  "headlines": 326,
+  "atrocity_word": 0.009,
+  "ci": [
+   0.003,
+   0.027
+  ],
+  "died_only": 0.129,
+  "killer_named": 0.794
+ },
+ {
+  "sample": "dailymail.co.uk",
+  "victims": "Israelis",
+  "headlines": 144,
+  "atrocity_word": 0.472,
+  "ci": [
+   0.392,
+   0.553
+  ],
+  "died_only": 0.222,
+  "killer_named": 0.681
+ },
+ {
+  "sample": "dailymail.co.uk",
+  "victims": "Palestinians",
+  "headlines": 62,
+  "atrocity_word": 0.113,
+  "ci": [
+   0.056,
+   0.215
+  ],
+  "died_only": 0.226,
+  "killer_named": 0.903
+ },
+ {
+  "sample": "nypost.com",
+  "victims": "Israelis",
+  "headlines": 77,
+  "atrocity_word": 0.286,
+  "ci": [
+   0.197,
+   0.395
+  ],
+  "died_only": 0.26,
+  "killer_named": 0.403
+ },
+ {
+  "sample": "nypost.com",
+  "victims": "Palestinians",
+  "headlines": 65,
+  "atrocity_word": 0.015,
+  "ci": [
+   0.003,
+   0.082
+  ],
+  "died_only": 0.169,
+  "killer_named": 0.738
+ }
+]

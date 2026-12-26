@@ -1,0 +1,527 @@
+[
+ {
+  "sample": "all",
+  "conflict": "DR Congo",
+  "headlines": 186,
+  "events": 125,
+  "named": 0.199,
+  "ci": [
+   0.148,
+   0.262
+  ],
+  "type_only": 0.43,
+  "none": 0.371,
+  "event_mean": 0.213,
+  "p_vs_sudan": 0.0003
+ },
+ {
+  "sample": "all",
+  "conflict": "Nigeria",
+  "headlines": 137,
+  "events": 100,
+  "named": 0.146,
+  "ci": [
+   0.097,
+   0.215
+  ],
+  "type_only": 0.394,
+  "none": 0.46,
+  "event_mean": 0.164,
+  "p_vs_sudan": 0.0004
+ },
+ {
+  "sample": "all",
+  "conflict": "Palestine",
+  "headlines": 130,
+  "events": 75,
+  "named": 0.931,
+  "ci": [
+   0.874,
+   0.963
+  ],
+  "type_only": 0.0,
+  "none": 0.069,
+  "event_mean": 0.936,
+  "p_vs_sudan": 0.0001
+ },
+ {
+  "sample": "all",
+  "conflict": "Sahel",
+  "headlines": 171,
+  "events": 138,
+  "named": 0.164,
+  "ci": [
+   0.116,
+   0.226
+  ],
+  "type_only": 0.287,
+  "none": 0.55,
+  "event_mean": 0.171,
+  "p_vs_sudan": 0.0001
+ },
+ {
+  "sample": "all",
+  "conflict": "Somalia",
+  "headlines": 37,
+  "events": 30,
+  "named": 0.649,
+  "ci": [
+   0.488,
+   0.782
+  ],
+  "type_only": 0.0,
+  "none": 0.351,
+  "event_mean": 0.589,
+  "p_vs_sudan": 0.7915
+ },
+ {
+  "sample": "all",
+  "conflict": "Sudan war",
+  "headlines": 35,
+  "events": 28,
+  "named": 0.514,
+  "ci": [
+   0.356,
+   0.67
+  ],
+  "type_only": 0.0,
+  "none": 0.486,
+  "event_mean": 0.536,
+  "p_vs_sudan": null
+ },
+ {
+  "sample": "civilians killed (one-sided)",
+  "conflict": "DR Congo",
+  "headlines": 157,
+  "events": 104,
+  "named": 0.191,
+  "ci": [
+   0.137,
+   0.26
+  ],
+  "type_only": 0.503,
+  "none": 0.306,
+  "event_mean": 0.198,
+  "p_vs_sudan": 0.0006
+ },
+ {
+  "sample": "civilians killed (one-sided)",
+  "conflict": "Nigeria",
+  "headlines": 64,
+  "events": 44,
+  "named": 0.156,
+  "ci": [
+   0.087,
+   0.264
+  ],
+  "type_only": 0.562,
+  "none": 0.281,
+  "event_mean": 0.157,
+  "p_vs_sudan": 0.0006
+ },
+ {
+  "sample": "civilians killed (one-sided)",
+  "conflict": "Palestine",
+  "headlines": 11,
+  "events": 8,
+  "named": 0.909,
+  "ci": [
+   0.623,
+   0.984
+  ],
+  "type_only": 0.0,
+  "none": 0.091,
+  "event_mean": 0.875,
+  "p_vs_sudan": 0.1181
+ },
+ {
+  "sample": "civilians killed (one-sided)",
+  "conflict": "Sahel",
+  "headlines": 85,
+  "events": 67,
+  "named": 0.094,
+  "ci": [
+   0.048,
+   0.175
+  ],
+  "type_only": 0.376,
+  "none": 0.529,
+  "event_mean": 0.093,
+  "p_vs_sudan": 0.0001
+ },
+ {
+  "sample": "civilians killed (one-sided)",
+  "conflict": "Somalia",
+  "headlines": 6,
+  "events": 4,
+  "named": 0.5,
+  "ci": [
+   0.188,
+   0.812
+  ],
+  "type_only": 0.0,
+  "none": 0.5,
+  "event_mean": 0.25,
+  "p_vs_sudan": null
+ },
+ {
+  "sample": "civilians killed (one-sided)",
+  "conflict": "Sudan war",
+  "headlines": 33,
+  "events": 26,
+  "named": 0.515,
+  "ci": [
+   0.352,
+   0.675
+  ],
+  "type_only": 0.0,
+  "none": 0.485,
+  "event_mean": 0.538,
+  "p_vs_sudan": null
+ },
+ {
+  "sample": "civilians killed by armed groups",
+  "conflict": "DR Congo",
+  "headlines": 150,
+  "events": 99,
+  "named": 0.18,
+  "ci": [
+   0.127,
+   0.249
+  ],
+  "type_only": 0.527,
+  "none": 0.293,
+  "event_mean": 0.182,
+  "p_vs_sudan": 0.0001
+ },
+ {
+  "sample": "civilians killed by armed groups",
+  "conflict": "Nigeria",
+  "headlines": 64,
+  "events": 44,
+  "named": 0.156,
+  "ci": [
+   0.087,
+   0.264
+  ],
+  "type_only": 0.562,
+  "none": 0.281,
+  "event_mean": 0.157,
+  "p_vs_sudan": 0.0001
+ },
+ {
+  "sample": "civilians killed by armed groups",
+  "conflict": "Sahel",
+  "headlines": 77,
+  "events": 60,
+  "named": 0.039,
+  "ci": [
+   0.013,
+   0.108
+  ],
+  "type_only": 0.416,
+  "none": 0.545,
+  "event_mean": 0.038,
+  "p_vs_sudan": 0.0001
+ },
+ {
+  "sample": "civilians killed by armed groups",
+  "conflict": "Somalia",
+  "headlines": 6,
+  "events": 4,
+  "named": 0.5,
+  "ci": [
+   0.188,
+   0.812
+  ],
+  "type_only": 0.0,
+  "none": 0.5,
+  "event_mean": 0.25,
+  "p_vs_sudan": null
+ },
+ {
+  "sample": "civilians killed by armed groups",
+  "conflict": "Sudan war",
+  "headlines": 30,
+  "events": 23,
+  "named": 0.567,
+  "ci": [
+   0.392,
+   0.726
+  ],
+  "type_only": 0.0,
+  "none": 0.433,
+  "event_mean": 0.609,
+  "p_vs_sudan": null
+ },
+ {
+  "sample": "civilians killed, since 15 Apr 2023",
+  "conflict": "DR Congo",
+  "headlines": 87,
+  "events": 54,
+  "named": 0.207,
+  "ci": [
+   0.135,
+   0.304
+  ],
+  "type_only": 0.483,
+  "none": 0.31,
+  "event_mean": 0.251,
+  "p_vs_sudan": 0.0113
+ },
+ {
+  "sample": "civilians killed, since 15 Apr 2023",
+  "conflict": "Nigeria",
+  "headlines": 44,
+  "events": 31,
+  "named": 0.182,
+  "ci": [
+   0.095,
+   0.32
+  ],
+  "type_only": 0.545,
+  "none": 0.273,
+  "event_mean": 0.199,
+  "p_vs_sudan": 0.0065
+ },
+ {
+  "sample": "civilians killed, since 15 Apr 2023",
+  "conflict": "Palestine",
+  "headlines": 8,
+  "events": 6,
+  "named": 0.875,
+  "ci": [
+   0.529,
+   0.978
+  ],
+  "type_only": 0.0,
+  "none": 0.125,
+  "event_mean": 0.833,
+  "p_vs_sudan": 0.3617
+ },
+ {
+  "sample": "civilians killed, since 15 Apr 2023",
+  "conflict": "Sahel",
+  "headlines": 38,
+  "events": 32,
+  "named": 0.053,
+  "ci": [
+   0.015,
+   0.173
+  ],
+  "type_only": 0.342,
+  "none": 0.605,
+  "event_mean": 0.062,
+  "p_vs_sudan": 0.0001
+ },
+ {
+  "sample": "civilians killed, since 15 Apr 2023",
+  "conflict": "Somalia",
+  "headlines": 3,
+  "events": 3,
+  "named": 0.0,
+  "ci": [
+   0.0,
+   0.562
+  ],
+  "type_only": 0.0,
+  "none": 1.0,
+  "event_mean": 0.0,
+  "p_vs_sudan": null
+ },
+ {
+  "sample": "civilians killed, since 15 Apr 2023",
+  "conflict": "Sudan war",
+  "headlines": 33,
+  "events": 26,
+  "named": 0.515,
+  "ci": [
+   0.352,
+   0.675
+  ],
+  "type_only": 0.0,
+  "none": 0.485,
+  "event_mean": 0.538,
+  "p_vs_sudan": null
+ },
+ {
+  "sample": "one-sided, 'paramilitary' counted as a type",
+  "conflict": "DR Congo",
+  "headlines": 157,
+  "events": 104,
+  "named": 0.191,
+  "ci": [
+   0.137,
+   0.26
+  ],
+  "type_only": 0.503,
+  "none": 0.306,
+  "event_mean": 0.198,
+  "p_vs_sudan": 0.1316
+ },
+ {
+  "sample": "one-sided, 'paramilitary' counted as a type",
+  "conflict": "Nigeria",
+  "headlines": 64,
+  "events": 44,
+  "named": 0.156,
+  "ci": [
+   0.087,
+   0.264
+  ],
+  "type_only": 0.562,
+  "none": 0.281,
+  "event_mean": 0.157,
+  "p_vs_sudan": 0.339
+ },
+ {
+  "sample": "one-sided, 'paramilitary' counted as a type",
+  "conflict": "Palestine",
+  "headlines": 11,
+  "events": 8,
+  "named": 0.909,
+  "ci": [
+   0.623,
+   0.984
+  ],
+  "type_only": 0.0,
+  "none": 0.091,
+  "event_mean": 0.875,
+  "p_vs_sudan": 0.0002
+ },
+ {
+  "sample": "one-sided, 'paramilitary' counted as a type",
+  "conflict": "Sahel",
+  "headlines": 85,
+  "events": 67,
+  "named": 0.094,
+  "ci": [
+   0.048,
+   0.175
+  ],
+  "type_only": 0.376,
+  "none": 0.529,
+  "event_mean": 0.093,
+  "p_vs_sudan": 0.9155
+ },
+ {
+  "sample": "one-sided, 'paramilitary' counted as a type",
+  "conflict": "Somalia",
+  "headlines": 6,
+  "events": 4,
+  "named": 0.5,
+  "ci": [
+   0.188,
+   0.812
+  ],
+  "type_only": 0.0,
+  "none": 0.5,
+  "event_mean": 0.25,
+  "p_vs_sudan": null
+ },
+ {
+  "sample": "one-sided, 'paramilitary' counted as a type",
+  "conflict": "Sudan war",
+  "headlines": 33,
+  "events": 26,
+  "named": 0.061,
+  "ci": [
+   0.017,
+   0.196
+  ],
+  "type_only": 0.455,
+  "none": 0.485,
+  "event_mean": 0.077,
+  "p_vs_sudan": null
+ },
+ {
+  "sample": "one-sided, event mean and p for named OR type",
+  "conflict": "DR Congo",
+  "headlines": 157,
+  "events": 104,
+  "named": 0.191,
+  "ci": [
+   0.137,
+   0.26
+  ],
+  "type_only": 0.503,
+  "none": 0.306,
+  "event_mean": 0.69,
+  "p_vs_sudan": 0.1232
+ },
+ {
+  "sample": "one-sided, event mean and p for named OR type",
+  "conflict": "Nigeria",
+  "headlines": 64,
+  "events": 44,
+  "named": 0.156,
+  "ci": [
+   0.087,
+   0.264
+  ],
+  "type_only": 0.562,
+  "none": 0.281,
+  "event_mean": 0.778,
+  "p_vs_sudan": 0.0316
+ },
+ {
+  "sample": "one-sided, event mean and p for named OR type",
+  "conflict": "Palestine",
+  "headlines": 11,
+  "events": 8,
+  "named": 0.909,
+  "ci": [
+   0.623,
+   0.984
+  ],
+  "type_only": 0.0,
+  "none": 0.091,
+  "event_mean": 0.875,
+  "p_vs_sudan": 0.1181
+ },
+ {
+  "sample": "one-sided, event mean and p for named OR type",
+  "conflict": "Sahel",
+  "headlines": 85,
+  "events": 67,
+  "named": 0.094,
+  "ci": [
+   0.048,
+   0.175
+  ],
+  "type_only": 0.376,
+  "none": 0.529,
+  "event_mean": 0.46,
+  "p_vs_sudan": 0.511
+ },
+ {
+  "sample": "one-sided, event mean and p for named OR type",
+  "conflict": "Somalia",
+  "headlines": 6,
+  "events": 4,
+  "named": 0.5,
+  "ci": [
+   0.188,
+   0.812
+  ],
+  "type_only": 0.0,
+  "none": 0.5,
+  "event_mean": 0.25,
+  "p_vs_sudan": null
+ },
+ {
+  "sample": "one-sided, event mean and p for named OR type",
+  "conflict": "Sudan war",
+  "headlines": 33,
+  "events": 26,
+  "named": 0.061,
+  "ci": [
+   0.017,
+   0.196
+  ],
+  "type_only": 0.455,
+  "none": 0.485,
+  "event_mean": 0.538,
+  "p_vs_sudan": null
+ }
+]
