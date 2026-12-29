@@ -17,15 +17,18 @@ Herkes yalnızca kendi dosyasını doldurur: `tuna.csv`, `ufuk.csv`. Böylece Gi
 
 | Olay | Tarih | Kim bakıyor |
 |---|---|---|
-| Nova festivali ve kibbutz saldırıları | 7 Ekim 2023 | Ufuk |
-| El Ehli Hastanesi patlaması (sorumlusu tartışmalı, notlara yaz) | 17 Ekim 2023 | Tuna |
-| Gazze'de un kuyruğunda ölenler | 29 Şubat 2024 | Tuna |
+| Nova festivali ve kibbutz saldırıları | 7 Ekim 2023 | Tuna |
+| El Ehli Hastanesi patlaması (sorumlusu tartışmalı, notlara yaz) | 17 Ekim 2023 | Ufuk |
+| Gazze'de un kuyruğunda ölenler | 29 Şubat 2024 | Ufuk |
 | Refah'ta çadır kampı | 26 Mayıs 2024 | Tuna |
+| Vad en-Nura köyü (Sudan, RSF) | 5 Haziran 2024 | Tuna |
 | Ürdün sınır kapısında vurulan İsrailliler | 8 Eylül 2024 | Ufuk |
-| Tel Aviv (Yafa) saldırısı | 1 Ekim 2024 | Ufuk |
-| Refah'ta öldürülen sağlıkçılar | 23 Mart 2025 | Tuna |
+| Tel Aviv (Yafa) saldırısı | 1 Ekim 2024 | Tuna |
+| Refah'ta öldürülen sağlıkçılar | 23 Mart 2025 | Ufuk |
 | Gazze'de yardım noktalarında vurulanlar | Haziran – Temmuz 2025 | Tuna |
-| El Faşir'in düşüşü ve Suudi Doğum Hastanesi | Ekim 2025 | Ufuk |
+| El Faşir'in düşüşü ve Suudi Doğum Hastanesi (Sudan, RSF) | Ekim 2025 | Ufuk |
+
+İkinizde de Gazze, İsrail ve Sudan'dan olay var; böylece aradaki fark kimin baktığından kaynaklanmaz. Eski dağılıma göre yazılmış satırlar geçerli, silmeyin.
 
 Tarihleri ve ölü sayılarını kaynağından kontrol edin. Yeni olay eklemek serbest, ama her iki taraftan da ekleyin.
 

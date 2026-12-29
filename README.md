@@ -168,7 +168,7 @@ Results are preliminary: headlines were coded by keyword rules written with AI h
 - `src/paper_gdelt_daily.py`, `src/paper_long.py` - English headlines since April 2023, by conflict and by perpetrator
 - `src/paper_words.py`, `src/paper_evidence.py` - words used for the dead ("massacre", "murder" ...), also for the same weapon and for hospitals, schools and aid queues
 - `evidence/` - examples collected by hand; start with [`evidence/README.md`](evidence/README.md)
-- `src/paper_labels.py` - sheets for human labelling and their scores
+- `src/paper_labels.py`, `src/paper_label_titles.py` - 200 headlines for two people to label independently, and their scores
 - Results: `reports/paper_*.json`, coded headlines: `reports/paper_headlines.csv`, `reports/paper_agency_headlines.csv`, `reports/paper_long_headlines.csv`, `reports/paper_word_headlines.csv`
 
 BBC pages are not collected (its terms do not allow it).
