@@ -184,6 +184,12 @@ def reported(r):
     return said.pop() if len(said) == 1 else None
 
 
+def place_name(s):
+    """UCDP place without words such as "town". "Gaza town" stays "gaza city": the word "Gaza" alone usually means the whole Strip."""
+    x = s.str.lower().str.replace(r"\b(?:town|city|village|state|raion|oblast|locality|refugee camp|direction|province|governorate|the|al-)\b|al-", " ", regex=True).str.strip()
+    return x.replace("gaza", "gaza city")
+
+
 def events():
     e = pd.read_parquet(P / "cand_full.parquet")
     e = e[e["country"].isin(set(FIPS.values())) & (e["d"] >= "2026-08-29") & (e["d"] <= "2026-11-30") & (e["best"] > 0) & (e["where_prec"] <= 4)]
@@ -197,7 +203,7 @@ def events():
     e = e[(e["country"] != "Ukraine") | (e["deaths_civilians"] + e["deaths_unknown"] > 0)].reset_index(drop=True)
     # UCDP's low-high range can be very wide (1-10 dead), so a headline must also be within half and double the best estimate
     e["low"], e["high"] = np.maximum(e["low"], e["best"] / 2), np.minimum(e["high"].clip(lower=e["best"]), e["best"] * 2)
-    e["place"] = e["where_coordinates"].str.lower().str.replace(r"\b(?:town|city|village|state|raion|oblast|locality|refugee camp|direction|province|governorate|the|al-)\b|al-", " ", regex=True).str.strip()
+    e["place"] = place_name(e["where_coordinates"])
     return e
 
 
@@ -259,6 +265,7 @@ def match(a=None, e=None, out_file="matched.parquet"):
 
 if __name__ == "__main__":
     assert numbers("Russian strike kills 12, 14 injured in Kyiv") == {12}
+    assert list(place_name(pd.Series(["Gaza town", "Rafah town", "Kyiv city"]))) == ["gaza city", "rafah", "kyiv"]
     assert numbers("8-year-old boy among five killed") == {5}
     assert numbers("6 شهداء و20 إصابة") == {6}
     assert off_target("Ukrainian drones kill 2 in Russia") and off_target("Gazze'de can kaybı 73 bin 658'e yükseldi")

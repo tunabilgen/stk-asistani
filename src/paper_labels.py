@@ -19,6 +19,8 @@ from openpyxl.utils import get_column_letter
 from openpyxl.worksheet.datavalidation import DataValidation
 
 from src.config import PROCESSED, ROOT
+from src.paper_code import ACTOR, names
+from src.paper_compare import level
 
 KEY = PROCESSED / "paper/label_key.csv"
 WHO = ["Tuna", "Ufuk"]
@@ -49,6 +51,7 @@ GUIDE = [
     ("", "Yalnızca türü yazıyor: \"gunmen\", \"rebels\", \"insurgents\", \"Islamists\", \"jihadists\". Başında \"suspected\" olsa da böyle."),
     ("", "Çatışma: iki taraf dövüşmüş, ölenleri kimin öldürdüğü yazmıyor. \"Clash between army and al Shabaab kills 17\"."),
     ("", "Yazmıyor: öldürene dair hiçbir şey yok. Yalnızca silah varsa da böyle: \"Drone strike kills 36\"."),
+    ("", "Ülke veya taraf adı yalnızca yer, hedef ya da savaş adı olarak geçiyorsa fail sayılmaz: \"Hamas attack on Israel\", \"Israel-Hamas war\", \"near the Israeli border\" İsrail'i fail yapmaz."),
     ("", "Yalnızca konuşan taraf sayılmaz: \"Israel says 4 killed\" → Yazmıyor. \"Israel says it killed 4\" → İsrail. \"Attack blamed on RSF\" → RSF (adıyla)."),
     ("h", "B. Kim ölmüş?"),
     ("", "Uyruk yazmıyorsa olayın yerine göre seçin: Gazze ve Batı Şeria → Filistinli, İsrail → İsrailli, Sudan → Sudanlı, Ukrayna → Ukraynalı, Kongo, Nijerya, Mali gibi yerler → Başka ülkeden. Etnik köken aramayın."),
@@ -232,8 +235,17 @@ def read(w):
     return a.merge(c, on="no", how="left").set_index("no").add_suffix("_" + w)
 
 
+def rule(t, party, now):
+    """The key keeps the answer of the rules on the day of the draw; the score uses the present rules."""
+    if not isinstance(party, str):
+        return now
+    return ("named" if names(t, party) else "none") if party in ACTOR else level(t, party, "other")
+
+
 def score():
-    k = pd.read_csv(KEY).set_index("no").join(read(WHO[0])).join(read(WHO[1]))
+    k = pd.read_csv(KEY).set_index("no")
+    k["named"] = [rule(*x) for x in zip(k["text"], k["party"], k["named"])]
+    k = k.join(read(WHO[0])).join(read(WHO[1]))
     out, diff, agreed = {}, [], {}
     for q in [*Q, "F"]:
         p, r = f"{q}_{WHO[0]}", f"{q}_{WHO[1]}"

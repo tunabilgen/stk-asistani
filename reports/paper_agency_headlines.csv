@@ -27,7 +27,7 @@
 429420,2022-02-24 00:00:00.000,Ukraine,Government of Russia (Soviet Union),Government of Ukraine,41,RUS,inferred,other,Reuters,Ukraine says 57 people killed on first day of Russian invasion,actor
 429425,2022-02-24 00:00:00.000,Ukraine,Government of Russia (Soviet Union),Government of Ukraine,18,RUS,coded,other,AFP,Eighteen killed in attack near Ukraine's Odessa,no_actor
 429470,2022-02-24 00:00:00.000,Ukraine,Government of Russia (Soviet Union),Government of Ukraine,20,RUS,inferred,other,AFP,Ukraine says 198 civilians killed in Russian invasion,actor
-429472,2022-02-26 00:00:00.000,Ukraine,Government of Russia (Soviet Union),Government of Ukraine,4,RUS,inferred,other,AFP,Greece protests to Russia over ethnic Greek civilian deaths,actor
+429472,2022-02-26 00:00:00.000,Ukraine,Government of Russia (Soviet Union),Government of Ukraine,4,RUS,inferred,other,AFP,Greece protests to Russia over ethnic Greek civilian deaths,agentless
 430672,2022-03-01 00:00:00.000,Israel,Government of Israel,PIJ,1,ISR,coded,Palestine,Reuters,"Israeli forces kill Palestinian gunman in West Bank raid, Palestinian health ministry says",actor
 430672,2022-03-01 00:00:00.000,Israel,Government of Israel,PIJ,1,ISR,coded,Palestine,AFP,Israel forces kill 2 Palestinians in West Bank arrest raid,actor
 430673,2022-03-01 00:00:00.000,Israel,Government of Israel,Civilians,1,ISR,coded,Palestine,AFP,Palestinian shot dead by Israeli forces in West Bank: ministry,actor
@@ -114,7 +114,7 @@
 453452,2022-10-14 00:00:00.000,Israel,Government of Israel,Hamas,2,ISR,inferred,Palestine,AFP,Palestinian killed in Israeli West Bank raid: Palestinian ministry,actor
 453452,2022-10-14 00:00:00.000,Israel,Government of Israel,Hamas,2,ISR,inferred,Palestine,Reuters,"One Palestinian killed, one badly wounded by Israeli forces in West Bank",actor
 453825,2022-10-29 00:00:00.000,Israel,Government of Israel,Hamas,2,ISR,inferred,Palestine,Reuters,"Palestinian gunman kills one in Hebron settlement, is shot dead",no_actor
-453825,2022-10-29 00:00:00.000,Israel,Government of Israel,Hamas,2,ISR,inferred,Palestine,AFP,Palestinian attacker shot dead after killing Israeli in West Bank,actor
+453825,2022-10-29 00:00:00.000,Israel,Government of Israel,Hamas,2,ISR,inferred,Palestine,AFP,Palestinian attacker shot dead after killing Israeli in West Bank,no_actor
 453873,2022-11-03 00:00:00.000,Israel,Government of Israel,PIJ,2,ISR,inferred,Palestine,AFP,Israeli forces kill four Palestinians in latest violence,actor
 453873,2022-11-03 00:00:00.000,Israel,Government of Israel,PIJ,2,ISR,inferred,Palestine,Reuters,"Israeli forces kill four Palestinians in West Bank, Jerusalem clashes, medics say",actor
 457519,2022-11-21 00:00:00.000,Israel,Government of Israel,PIJ,1,ISR,inferred,Palestine,AFP,Palestinian man killed in Israeli army West Bank raid,actor
@@ -204,7 +204,7 @@
 484840,2023-07-25 00:00:00.000,Israel,Government of Israel,Hamas,3,ISR,coded,Palestine,AFP,Three Palestinian militants killed by Israeli troops in West Bank,actor
 484840,2023-07-25 00:00:00.000,Israel,Government of Israel,Hamas,3,ISR,coded,Palestine,Reuters,UPDATE 3-Israeli troops kill three Palestinian Hamas gunmen in West Bank clash,actor
 484875,2023-08-01 00:00:00.000,Israel,Government of Israel,Hamas,1,ISR,coded,Palestine,Reuters,Palestinian killed after wounding five Israelis in gun attack,actor
-484875,2023-08-01 00:00:00.000,Israel,Government of Israel,Hamas,1,ISR,coded,Palestine,AFP,"Six Israelis wounded in West Bank shooting, gunman killed: police",actor
+484875,2023-08-01 00:00:00.000,Israel,Government of Israel,Hamas,1,ISR,coded,Palestine,AFP,"Six Israelis wounded in West Bank shooting, gunman killed: police",no_actor
 484875,2023-08-01 00:00:00.000,Israel,Government of Israel,Hamas,1,ISR,coded,Palestine,Reuters,Palestinian killed after wounding six Israelis in gun attack,actor
 487626,2023-08-06 00:00:00.000,Israel,Government of Israel,PIJ,3,ISR,coded,Palestine,AFP,Israel forces kill three West Bank militants: army,actor
 487626,2023-08-06 00:00:00.000,Israel,Government of Israel,PIJ,3,ISR,coded,Palestine,AFP,Israel forces kill three Palestinian militants in West Bank: army,actor
@@ -419,7 +419,7 @@
 504854,2023-12-06 00:00:00.000,Israel,Government of Israel,Hamas,21,ISR,inferred,Palestine,Reuters,Nine killed in Israeli bombing of house in southern Gaza - Palestinian medical sources,actor
 504867,2023-12-02 00:00:00.000,Israel,Government of Israel,Civilians,1,ISR,coded,Palestine,Reuters,Palestinians say man killed in West Bank settler raid,actor
 504867,2023-12-02 00:00:00.000,Israel,Government of Israel,Civilians,1,ISR,coded,Palestine,Reuters,Palestinian man killed in West Bank in Israeli settler raid,actor
-504899,2023-12-01 00:00:00.000,Israel,Government of Israel,Hamas,7,ISR,inferred,Palestine,AFP,"Israel army says 5 hostage deaths confirmed, has informed families",actor
+504899,2023-12-01 00:00:00.000,Israel,Government of Israel,Hamas,7,ISR,inferred,Palestine,AFP,"Israel army says 5 hostage deaths confirmed, has informed families",agentless
 506137,2023-12-02 00:00:00.000,Israel,Government of Israel,Hamas,0,ISR,inferred,Palestine,Reuters,Hamas says it killed and injured Israeli troops in Gaza,actor
 506138,2023-12-02 00:00:00.000,Israel,Government of Israel,Hamas,3,ISR,inferred,Palestine,Reuters,ISRAELI AIR STRIKE OVER GAZA'S AL FALUJA KILLS PROMINENT PALESTINIAN SCHOLAR SUFYAN TAYEH AND HIS FAMILY - PALESTINIAN HIGHER EDUCATION MINISTRY,actor
 507113,2023-12-03 00:00:00.000,Israel,Government of Israel,Hamas,3,PAL,coded,other,AFP,"Israeli army says 3 soldiers killed in Gaza fighting, toll reaches 75",no_actor

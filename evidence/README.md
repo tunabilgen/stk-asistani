@@ -41,7 +41,7 @@ Tarihleri ve ölü sayılarını kaynağından kontrol edin. Yeni olay eklemek s
 | `baslik`, `baglanti`, `arsiv` | Başlığın aynısı, haberin adresi, arşiv adresi |
 | `oldurulenler`, `olduren` | Örnek: Filistinliler, İsrail |
 | `oldurme_bicimi` | silah / bombardıman / diğer |
-| `fail_yazilmis` | evet / hayır / yalnızca türü (“paramilitary” buraya) |
+| `fail_yazilmis` | evet / hayır / yalnızca türü (“paramilitary”, “gunman”, “militants” buraya) |
 | `guclu_kelime` | massacre, murder, slaughter, execute, atrocity gibi; yoksa `yok` |
 | `kimin_sozu` | yayının kendisi / alıntı / iddia; kelime yoksa boş |
 | `not` | Eklemek istediğin |

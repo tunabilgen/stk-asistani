@@ -127,7 +127,7 @@
 444182,2022-07-12 00:00:00.000,DR Congo (Zaire),DR Congo,IS,True,7,AFP,Rebels kill nine in eastern DR Congo,type only
 444195,2022-07-17 00:00:00.000,DR Congo (Zaire),DR Congo,IS,True,7,AFP,Rebels kill 10 in eastern DR Congo,type only
 444235,2022-07-17 00:00:00.000,Somalia,Somalia,Government of Somalia,False,2,Reuters,U.S. says it kills two al Shabaab militants in Somalia airstrike,named
-444235,2022-07-17 00:00:00.000,Somalia,Somalia,Government of Somalia,False,2,AFP,US says two jihadists killed in air strike in Somalia,named
+444235,2022-07-17 00:00:00.000,Somalia,Somalia,Government of Somalia,False,2,AFP,US says two jihadists killed in air strike in Somalia,none
 444261,2022-07-07 00:00:00.000,DR Congo (Zaire),DR Congo,Government of DR Congo (Zaire),False,3,Reuters,UPDATE 1-Militiamen kill at least nine patients in east Congo clinic,none
 444322,2022-08-02 00:00:00.000,DR Congo (Zaire),DR Congo,Government of DR Congo (Zaire),False,11,AFP,11 ADF rebels killed in east DR Congo: army,named
 444328,2022-08-01 00:00:00.000,Israel,Palestine,Government of Israel,False,1,AFP,Palestinian shot dead by Israeli army in West Bank: ministry,named
@@ -257,7 +257,7 @@
 470093,2023-03-18 00:00:00.000,DR Congo (Zaire),DR Congo,IS,True,10,Reuters,Islamic state claims responsibility for killing 10 people east of DR Congo,named
 470093,2023-03-18 00:00:00.000,DR Congo (Zaire),DR Congo,IS,True,10,AFP,Islamic State group claims DR Congo attack that killed 9,named
 470093,2023-03-18 00:00:00.000,DR Congo (Zaire),DR Congo,IS,True,10,Reuters,"ISLAMIC STATE CLAIMS RESPONSIBILITY FOR ATTACK THAT KILLED 10 PEOPLE IN NORTH KIVU PROVINCE, EAST OF DR CONGO- GROUP'S TELEGRAM ACCOUNT",named
-470139,2023-03-11 00:00:00.000,Niger,Sahel,Government of Nigeria,False,30,AFP,"Niger says it killed '30 jihadists', arrests 960",named
+470139,2023-03-11 00:00:00.000,Niger,Sahel,Government of Nigeria,False,30,AFP,"Niger says it killed '30 jihadists', arrests 960",none
 470149,2023-02-21 00:00:00.000,Nigeria,Nigeria,IS,False,3,AFP,Nigeria rival jihadists locked in deadly infighting,type only
 470603,2023-03-26 00:00:00.000,DR Congo (Zaire),DR Congo,URDPC,True,17,AFP,DRCongo militia executes 17 hostages: local sources,type only
 471084,2023-03-24 00:00:00.000,DR Congo (Zaire),DR Congo,Mobondo,True,12,AFP,A dozen villagers hacked to death in west DR Congo,none
@@ -352,7 +352,7 @@
 484840,2023-07-25 00:00:00.000,Israel,Palestine,Government of Israel,False,3,AFP,Three Palestinian militants killed by Israeli troops in West Bank,named
 484840,2023-07-25 00:00:00.000,Israel,Palestine,Government of Israel,False,3,Reuters,UPDATE 3-Israeli troops kill three Palestinian Hamas gunmen in West Bank clash,named
 484875,2023-08-01 00:00:00.000,Israel,Palestine,Government of Israel,False,1,Reuters,Palestinian killed after wounding five Israelis in gun attack,named
-484875,2023-08-01 00:00:00.000,Israel,Palestine,Government of Israel,False,1,AFP,"Six Israelis wounded in West Bank shooting, gunman killed: police",named
+484875,2023-08-01 00:00:00.000,Israel,Palestine,Government of Israel,False,1,AFP,"Six Israelis wounded in West Bank shooting, gunman killed: police",none
 484875,2023-08-01 00:00:00.000,Israel,Palestine,Government of Israel,False,1,Reuters,Palestinian killed after wounding six Israelis in gun attack,named
 486318,2023-08-09 00:00:00.000,Somalia,Somalia,Al-Shabaab,True,6,Reuters,"At least six killed, 12 hurt in Somalia bus explosion - state news agency",none
 487498,2023-08-04 00:00:00.000,Israel,Palestine,Government of Israel,False,1,Reuters,Israeli forces kill Palestinian youth during West Bank raid,named
@@ -393,7 +393,7 @@
 492739,2023-09-28 00:00:00.000,Somalia,Somalia,Al-Shabaab,False,1,AFP,Five killed in car bombing in central Somalia,none
 493404,2023-09-07 00:00:00.000,DR Congo (Zaire),DR Congo,IS,True,17,Reuters,"East Congo attack kills 18 people, local official says",none
 493414,2023-09-11 00:00:00.000,DR Congo (Zaire),DR Congo,Mobondo,True,18,AFP,18 civilians killed by militias in west DR Congo: govt,type only
-493616,2023-09-16 00:00:00.000,DR Congo (Zaire),DR Congo,Government of DR Congo (Zaire),False,57,Reuters,Uganda leader says air strike killed fighters of IS-allied rebel group in Congo,named
+493616,2023-09-16 00:00:00.000,DR Congo (Zaire),DR Congo,Government of DR Congo (Zaire),False,57,Reuters,Uganda leader says air strike killed fighters of IS-allied rebel group in Congo,none
 493616,2023-09-16 00:00:00.000,DR Congo (Zaire),DR Congo,Government of DR Congo (Zaire),False,57,AFP,"Ugandan air strikes killed 200 rebels in DRC in September, says Museveni",named
 494192,2023-10-05 00:00:00.000,Israel,Palestine,Government of Israel,False,2,AFP,Israeli forces kill 2 Palestinians in West Bank: ministry,named
 494192,2023-10-05 00:00:00.000,Israel,Palestine,Government of Israel,False,2,AFP,Israeli forces kill 2 Palestinian militants in West Bank,named
@@ -622,7 +622,7 @@
 590690,2025-08-07 00:00:00.000,Sudan,Sudan war,SFA,True,18,AFP,Sudan paramilitary attack killed 18 civilians: monitor,named
 591069,2025-08-15 00:00:00.000,Niger,Sahel,Government of Nigeria,False,2,AFP,Niger army claims to have killed a Boko Haram leader,named
 591069,2025-08-15 00:00:00.000,Niger,Sahel,Government of Nigeria,False,2,AFP,Doubts over Niger claim that a Boko Haram leader killed,none
-591069,2025-08-15 00:00:00.000,Niger,Sahel,Government of Nigeria,False,2,AFP,Boko Haram denies Nigerien army claim to have killed leader,none
+591069,2025-08-15 00:00:00.000,Niger,Sahel,Government of Nigeria,False,2,AFP,Boko Haram denies Nigerien army claim to have killed leader,named
 591080,2025-08-19 00:00:00.000,Nigeria,Nigeria,Forces of Barbaru,True,32,Reuters,"Bandits kill at least 27 in northern Nigeria mosque attack, officials say",type only
 591080,2025-08-19 00:00:00.000,Nigeria,Nigeria,Forces of Barbaru,True,32,AFP,'Bandits' kill 13 in Nigeria despite recent peace deals,type only
 591080,2025-08-19 00:00:00.000,Nigeria,Nigeria,Forces of Barbaru,True,32,AFP,Death toll in Nigerian mosque attack jumps to at least 30,none

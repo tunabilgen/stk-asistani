@@ -8,7 +8,7 @@ import numpy as np
 import pandas as pd
 
 from src.config import ROOT
-from src.paper_code import wilson
+from src.paper_code import boot
 from src.paper_match import numbers
 
 REPS = 20000
@@ -22,7 +22,7 @@ def compare(d, name):
     null = np.array([(lambda q: q[:len(va)].mean() - q[len(va):].mean())(rng.permutation(z)) for _ in range(REPS)])
     row = {"check": name}
     for k, x, v in (("palestine", a, va), ("sudan", b, vb)):
-        row |= {f"{k}_n": len(x), f"{k}_named": round(x["named"].mean(), 3), f"{k}_ci": wilson(int(x["named"].sum()), len(x)),
+        row |= {f"{k}_n": len(x), f"{k}_named": round(x["named"].mean(), 3), f"{k}_ci": boot(x["named"], x["id"]),
                 f"{k}_events": len(v), f"{k}_event_mean": round(v.mean(), 3)}
     return row | {"event_gap": round(gap, 3), "p": round((1 + (abs(null) >= abs(gap) - 1e-12).sum()) / (1 + REPS), 5)}
 

@@ -14,7 +14,8 @@ import pandas as pd
 from scipy.stats import norm
 
 from src.config import PROCESSED, ROOT
-from src.paper_code import share, weapon
+from src.paper_code import only_paramilitary, share, weapon
+from src.paper_words import israelis_died
 
 GROUPS = ["Western", "Turkish", "Arab"]
 PLACE = {"Israel": "Palestine", "Sudan": "Sudan", "Ukraine": "Ukraine"}
@@ -27,11 +28,13 @@ def lang(t):
 def load():
     m = pd.read_parquet(PROCESSED / "paper/matched.parquet")
     m = m[m["party"].notna() & m["frame"].notna() & (m["party"] != "PAL")].copy()
+    m = m[~((m["party"] == "ISR") & m["text"].map(israelis_died))]
     m["conflict_area"] = m["country"].map(PLACE)
     m["lang"] = m["text"].map(lang)
     m["attack"] = m["source_headline"].fillna("").map(weapon)  # attack type from UCDP's sources, not from the headline under study
     m["key"] = m["text"].str.lower().str.replace(r"\W+|\d{5,}", " ", regex=True).str.strip()
-    return m.drop_duplicates(["dom", "key"])  # the same headline twice on one site counts once
+    # one headline about one event counts once, however many sites carry it
+    return m.drop_duplicates(["dom", "key"]).drop_duplicates(["event", "key"])
 
 
 def logit(d, cols, y, cluster, ridge=1e-3):
@@ -130,6 +133,7 @@ def main():
            "1_by_conflict": s(e, ["conflict_area"]), "1_by_party": s(e, ["conflict_area", "party", "evidence"]),
            "1_three_plus_deaths": s(e[e["best"] >= 3], ["conflict_area"]), "1_wider_match": s(m, ["conflict_area"]),
            "1_real_titles_only": s(e[e["from_title"]], ["conflict_area"]), "1_english_only": s(e[e["lang"] == "en"], ["conflict_area"]),
+           "1_paramilitary_as_type": s(e[e["conflict_area"] == "Sudan"].assign(frame=lambda x: x["frame"].mask([only_paramilitary(t, p) for t, p in zip(x["text"], x["party"])], "no_actor")), ["conflict_area", "party"]),
            "2_by_outlet": s(e[e["family"].isin(GROUPS)], ["conflict_area", "family"]), "2_same_event": same_event(e),
            "2_same_event_english": same_event(e[e["lang"] == "en"]), "2_language": s(e, ["conflict_area", "lang"]), "1_conflict_test": conflict_test(e), "3_drivers": drivers(e)}
     (ROOT / "reports/paper_results.json").write_text(json.dumps(res, indent=1, ensure_ascii=False, default=str), encoding="utf-8")

@@ -3,21 +3,21 @@
   {
    "context": "Palestine",
    "n": 329,
-   "named": 0.894,
+   "named": 0.884,
    "ci": [
-    0.856,
-    0.923
+    0.845,
+    0.922
    ],
-   "killed_no_actor": 0.055,
-   "agentless": 0.052
+   "killed_no_actor": 0.061,
+   "agentless": 0.055
   },
   {
    "context": "Sudan before the war (protests)",
    "n": 68,
    "named": 0.088,
    "ci": [
-    0.041,
-    0.179
+    0.029,
+    0.161
    ],
    "killed_no_actor": 0.868,
    "agentless": 0.044
@@ -27,8 +27,8 @@
    "n": 35,
    "named": 0.514,
    "ci": [
-    0.356,
-    0.67
+    0.314,
+    0.706
    ],
    "killed_no_actor": 0.4,
    "agentless": 0.086
@@ -39,13 +39,13 @@
    "context": "Palestine",
    "party": "ISR",
    "n": 329,
-   "named": 0.894,
+   "named": 0.884,
    "ci": [
-    0.856,
-    0.923
+    0.845,
+    0.922
    ],
-   "killed_no_actor": 0.055,
-   "agentless": 0.052
+   "killed_no_actor": 0.061,
+   "agentless": 0.055
   },
   {
    "context": "Sudan before the war (protests)",
@@ -53,8 +53,8 @@
    "n": 68,
    "named": 0.088,
    "ci": [
-    0.041,
-    0.179
+    0.029,
+    0.161
    ],
    "killed_no_actor": 0.868,
    "agentless": 0.044
@@ -65,8 +65,8 @@
    "n": 31,
    "named": 0.548,
    "ci": [
-    0.378,
-    0.708
+    0.333,
+    0.765
    ],
    "killed_no_actor": 0.355,
    "agentless": 0.097
@@ -77,8 +77,8 @@
    "n": 4,
    "named": 0.25,
    "ci": [
-    0.046,
-    0.699
+    0.0,
+    0.75
    ],
    "killed_no_actor": 0.75,
    "agentless": 0.0
@@ -87,64 +87,64 @@
  "drivers": [
   {
    "variable": "Sudan war",
-   "odds_ratio": 4.76,
+   "odds_ratio": 4.53,
    "ci": [
-    1.5,
-    15.1
+    1.44,
+    14.22
    ],
-   "p": 0.008
+   "p": 0.0098
   },
   {
    "variable": "Sudan protests",
-   "odds_ratio": 114.42,
+   "odds_ratio": 100.92,
    "ci": [
-    44.51,
-    294.16
+    39.0,
+    261.11
    ],
    "p": 0.0
   },
   {
    "variable": "deaths (per doubling)",
-   "odds_ratio": 1.11,
+   "odds_ratio": 1.09,
    "ci": [
-    0.93,
-    1.32
+    0.92,
+    1.29
    ],
-   "p": 0.2414
+   "p": 0.3179
   },
   {
    "variable": "AFP (vs Reuters)",
-   "odds_ratio": 2.52,
+   "odds_ratio": 2.77,
    "ci": [
-    1.27,
-    5.0
+    1.43,
+    5.35
    ],
-   "p": 0.0085
+   "p": 0.0024
   },
   {
    "variable": "attack: air/missile/drone",
-   "odds_ratio": 0.96,
+   "odds_ratio": 0.92,
    "ci": [
-    0.33,
-    2.73
+    0.32,
+    2.58
    ],
-   "p": 0.932
+   "p": 0.8681
   },
   {
    "variable": "attack: ground",
-   "odds_ratio": 0.64,
+   "odds_ratio": 0.67,
    "ci": [
-    0.31,
-    1.31
+    0.33,
+    1.36
    ],
-   "p": 0.2249
+   "p": 0.2667
   }
  ],
  "drivers_n": [
   {
    "n": 432,
    "events": 236,
-   "omitted_share": 0.264
+   "omitted_share": 0.271
   }
  ],
  "events_by_evidence": {
@@ -180,21 +180,21 @@
   {
    "party": "ISR",
    "n": 329,
-   "named": 0.894,
+   "named": 0.884,
    "ci": [
-    0.856,
-    0.923
+    0.845,
+    0.922
    ],
-   "killed_no_actor": 0.055,
-   "agentless": 0.052
+   "killed_no_actor": 0.061,
+   "agentless": 0.055
   },
   {
    "party": "PAL",
    "n": 57,
    "named": 0.351,
    "ci": [
-    0.24,
-    0.481
+    0.171,
+    0.52
    ],
    "killed_no_actor": 0.509,
    "agentless": 0.14
@@ -204,8 +204,8 @@
    "n": 31,
    "named": 0.548,
    "ci": [
-    0.378,
-    0.708
+    0.333,
+    0.765
    ],
    "killed_no_actor": 0.355,
    "agentless": 0.097
@@ -213,21 +213,21 @@
   {
    "party": "RUS",
    "n": 6,
-   "named": 0.667,
+   "named": 0.5,
    "ci": [
-    0.3,
-    0.903
+    0.167,
+    0.833
    ],
    "killed_no_actor": 0.333,
-   "agentless": 0.0
+   "agentless": 0.167
   },
   {
    "party": "SAF",
    "n": 72,
    "named": 0.097,
    "ci": [
-    0.048,
-    0.187
+    0.039,
+    0.171
    ],
    "killed_no_actor": 0.861,
    "agentless": 0.042
@@ -237,12 +237,12 @@
   {
    "party": "ISR",
    "n": 94,
-   "named": 0.936,
+   "named": 0.926,
    "ci": [
-    0.868,
-    0.97
+    0.863,
+    0.978
    ],
-   "killed_no_actor": 0.064,
+   "killed_no_actor": 0.074,
    "agentless": 0.0
   },
   {
@@ -250,8 +250,8 @@
    "n": 57,
    "named": 0.351,
    "ci": [
-    0.24,
-    0.481
+    0.171,
+    0.52
    ],
    "killed_no_actor": 0.509,
    "agentless": 0.14
@@ -261,8 +261,8 @@
    "n": 31,
    "named": 0.548,
    "ci": [
-    0.378,
-    0.708
+    0.333,
+    0.765
    ],
    "killed_no_actor": 0.355,
    "agentless": 0.097
@@ -283,8 +283,8 @@
    "n": 72,
    "named": 0.097,
    "ci": [
-    0.048,
-    0.187
+    0.039,
+    0.171
    ],
    "killed_no_actor": 0.861,
    "agentless": 0.042
@@ -295,13 +295,13 @@
    "agency": "AFP",
    "party": "ISR",
    "n": 167,
-   "named": 0.844,
+   "named": 0.826,
    "ci": [
-    0.782,
-    0.891
+    0.764,
+    0.885
    ],
-   "killed_no_actor": 0.072,
-   "agentless": 0.084
+   "killed_no_actor": 0.084,
+   "agentless": 0.09
   },
   {
    "agency": "AFP",
@@ -309,8 +309,8 @@
    "n": 35,
    "named": 0.286,
    "ci": [
-    0.163,
-    0.451
+    0.107,
+    0.463
    ],
    "killed_no_actor": 0.571,
    "agentless": 0.143
@@ -321,8 +321,8 @@
    "n": 24,
    "named": 0.667,
    "ci": [
-    0.467,
-    0.82
+    0.423,
+    0.905
    ],
    "killed_no_actor": 0.25,
    "agentless": 0.083
@@ -331,13 +331,13 @@
    "agency": "AFP",
    "party": "RUS",
    "n": 4,
-   "named": 0.75,
+   "named": 0.5,
    "ci": [
-    0.301,
-    0.954
+    0.0,
+    1.0
    ],
    "killed_no_actor": 0.25,
-   "agentless": 0.0
+   "agentless": 0.25
   },
   {
    "agency": "AFP",
@@ -346,7 +346,7 @@
    "named": 0.0,
    "ci": [
     0.0,
-    0.076
+    0.117
    ],
    "killed_no_actor": 0.979,
    "agentless": 0.021
@@ -357,8 +357,8 @@
    "n": 162,
    "named": 0.944,
    "ci": [
-    0.898,
-    0.971
+    0.903,
+    0.981
    ],
    "killed_no_actor": 0.037,
    "agentless": 0.019
@@ -369,8 +369,8 @@
    "n": 22,
    "named": 0.455,
    "ci": [
-    0.269,
-    0.653
+    0.21,
+    0.655
    ],
    "killed_no_actor": 0.409,
    "agentless": 0.136
@@ -381,8 +381,8 @@
    "n": 7,
    "named": 0.143,
    "ci": [
-    0.026,
-    0.513
+    0.0,
+    0.429
    ],
    "killed_no_actor": 0.714,
    "agentless": 0.143
@@ -393,8 +393,8 @@
    "n": 2,
    "named": 0.5,
    "ci": [
-    0.095,
-    0.905
+    0.0,
+    1.0
    ],
    "killed_no_actor": 0.5,
    "agentless": 0.0
@@ -405,8 +405,8 @@
    "n": 25,
    "named": 0.28,
    "ci": [
-    0.143,
-    0.476
+    0.114,
+    0.524
    ],
    "killed_no_actor": 0.64,
    "agentless": 0.08

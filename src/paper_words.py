@@ -49,6 +49,22 @@ def victim(t):
     return got.pop() if len(got) == 1 else None
 
 
+ISRAEL_KILLS = (r"\bisraelis? (?:\w+ ){0,2}?(?:kills?|killed (?:\d+|\w+ (?:palest|journ|child|people))|strikes?|airstrikes?|bombings?|bombardment|shelling|massacres?|missiles?|hit|drones?|raids?|attacks? (?:on|in) gaza|operation|fire)\b"
+                r"|\bidf (?:\w+ )?(?:kills?|killed|eliminates?|airstrikes?)\b|killed (?:by|in) (?:an )?israeli\b(?! (?:music|festival|town|kibbutz))")
+
+
+HOSTAGE_DEAD = (r"\b(?:bod(?:y|ies)|remains|coffins?)\b.*\bhostages?\b|\bhostages?\b(?: \w+){0,4} (?:bod(?:y|ies)|remains|dead|slain|died|killed|murdered)\b|\b(?:dead|deceased|slain|killed|deaths? of)(?: \w+){0,4} hostages?\b"
+                r"|(?:after|in|from|by|during) (?:the )?hamas(?: s)? (?:\w+ ){0,2}?(?:attacks?|assault|massacre)|hamas attack (?:on|in) (?:\w+ )?israel|\bisraelis (?:\w+ ){0,2}?(?:killed|dead|murdered|shot)\b"
+                r"|\bhostages?\b(?: \w+){0,12} are dead\b|(?:جثث|جثة|جثامين|رفات) (?:\S+ ){0,3}(?:رهائن|رهينة|أسرى إسرائيل|أسير إسرائيل)|rehine\w*(?: \w+){0,3} (?:ceset|cenaze|naaş)")
+PALESTINIANS_DIED = r"palestinians? (?:\w+ ){0,3}?(?:killed|dead|shot)|(?:kill\w*|dead|deaths?) (?:\w+ ){0,4}?(?:palestinian|gazan)"
+
+
+def israelis_died(t):
+    """The dead are Israelis, hostages or victims of 7 October: such a headline cannot belong to an event in which Israel killed Palestinians."""
+    t = re.sub(r"\W+", " ", t.lower())
+    return (victim(t) == "Israelis" or bool(re.search(HOSTAGE_DEAD, t))) and not re.search(ISRAEL_KILLS + "|" + PALESTINIANS_DIED, t)
+
+
 def load():
     a = pd.read_parquet(P / "long_articles.parquet", columns=["url", "dom", "family", "added", "slug", "countries"])
     a = a[a["added"] >= "20231007"].copy()
@@ -76,6 +92,11 @@ if __name__ == "__main__":
     for t, v in (("Israeli strike kills 5 in Gaza", "Palestinians"), ("Hamas killed 3 Israelis", "Israelis"), ("Two Israeli soldiers killed in Gaza", "Israelis"), ("Palestinian teen shot dead in West Bank", "Palestinians"),
                  ("Drone strike kills 36 in Sudan", "Sudanese"), ("Survivors of October 7 massacre speak", "Israelis"), ("Israeli forces kill Palestinian in Jenin", "Palestinians"), ("Russian attack kills 4 in Kharkiv", "Ukrainians")):
         assert victim(t) == v, (t, victim(t))
+    assert israelis_died("two israeli embassy staff killed in washington dc shooting") and not israelis_died("israeli missile strike kills three people in occupied west bank")
+    for t in ("bodies of four israeli hostages returned by hamas", "bodies of three nepali students killed in hamas attack on israel arrive home", "three israelis killed in west bank shooting attack", "israel confirms deaths of four more hostages in gaza"):
+        assert israelis_died(t), t
+    for t in ("over 270 palestinians killed in israeli raid that rescued 4 hostages", "hamas armed wing says israeli airstrike killed two hostages in rafah", "israeli strike kills 5 in gaza"):
+        assert not israelis_died(t), t
     a = load()
     a.to_parquet(P / "words.parquet")
     west = a[a["dom"].str.contains(MAINSTREAM)]

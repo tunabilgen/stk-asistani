@@ -71,16 +71,16 @@
    0.084,
    0.096
   ],
-  "stated_or_reported": 0.771,
+  "stated_or_reported": 0.77,
   "stated_or_reported_ci": [
    0.761,
-   0.78
+   0.779
   ],
-  "with_inference": 0.99,
+  "with_inference": 0.989,
   "events_with_death_headline": 6569,
-  "same_only_those": 0.894,
+  "same_only_those": 0.893,
   "civilians_in_fighting": 7178,
-  "of_these_reported": 0.752,
+  "of_these_reported": 0.751,
   "sources_per_event": 1.6
  },
  {
@@ -92,16 +92,16 @@
    0.353,
    0.398
   ],
-  "stated_or_reported": 0.536,
+  "stated_or_reported": 0.535,
   "stated_or_reported_ci": [
-   0.513,
-   0.559
+   0.512,
+   0.558
   ],
-  "with_inference": 0.536,
+  "with_inference": 0.535,
   "events_with_death_headline": 1112,
-  "same_only_those": 0.57,
+  "same_only_those": 0.569,
   "civilians_in_fighting": 1029,
-  "of_these_reported": 0.274,
+  "of_these_reported": 0.273,
   "sources_per_event": 2.1
  },
  {
@@ -134,16 +134,16 @@
    0.082,
    0.095
   ],
-  "stated_or_reported": 0.771,
+  "stated_or_reported": 0.77,
   "stated_or_reported_ci": [
-   0.762,
+   0.761,
    0.78
   ],
-  "with_inference": 0.991,
+  "with_inference": 0.99,
   "events_with_death_headline": 6521,
-  "same_only_those": 0.895,
+  "same_only_those": 0.894,
   "civilians_in_fighting": 7159,
-  "of_these_reported": 0.752,
+  "of_these_reported": 0.751,
   "sources_per_event": 1.6
  },
  {
@@ -155,16 +155,16 @@
    0.369,
    0.418
   ],
-  "stated_or_reported": 0.573,
+  "stated_or_reported": 0.572,
   "stated_or_reported_ci": [
-   0.548,
-   0.598
+   0.547,
+   0.597
   ],
-  "with_inference": 0.573,
+  "with_inference": 0.572,
   "events_with_death_headline": 971,
-  "same_only_those": 0.61,
+  "same_only_those": 0.609,
   "civilians_in_fighting": 860,
-  "of_these_reported": 0.314,
+  "of_these_reported": 0.313,
   "sources_per_event": 2.1
  },
  {
@@ -197,14 +197,14 @@
    0.016,
    0.027
   ],
-  "stated_or_reported": 0.663,
+  "stated_or_reported": 0.664,
   "stated_or_reported_ci": [
-   0.645,
-   0.681
+   0.646,
+   0.682
   ],
   "with_inference": 0.996,
   "events_with_death_headline": 2094,
-  "same_only_those": 0.853,
+  "same_only_those": 0.854,
   "civilians_in_fighting": 2662,
   "of_these_reported": 0.657,
   "sources_per_event": 1.8
@@ -218,16 +218,16 @@
    0.299,
    0.36
   ],
-  "stated_or_reported": 0.551,
+  "stated_or_reported": 0.55,
   "stated_or_reported_ci": [
-   0.519,
-   0.583
+   0.517,
+   0.582
   ],
-  "with_inference": 0.551,
+  "with_inference": 0.55,
   "events_with_death_headline": 655,
-  "same_only_those": 0.583,
+  "same_only_those": 0.582,
   "civilians_in_fighting": 549,
-  "of_these_reported": 0.359,
+  "of_these_reported": 0.357,
   "sources_per_event": 2.7
  },
  {

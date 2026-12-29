@@ -16,21 +16,14 @@ import pandas as pd
 
 from src.config import PROCESSED, ROOT
 from src.framing import slug
-from src.paper_code import is_death, perpetrator, wilson
+from src.paper_code import boot, is_death, only_paramilitary, perpetrator
 from src.paper_compare import killer, level
-from src.paper_match import DATE, family, match, off_target, reported
-from src.paper_words import victim
+from src.paper_match import DATE, family, match, off_target, place_name, reported
+from src.paper_words import israelis_died
 
 P = PROCESSED / "paper"
 FIPS = {"SU": "Sudan", "GZ": "Israel", "WE": "Israel", "IS": "Israel", "UP": "Ukraine", "CG": "DR Congo (Zaire)", "BM": "Myanmar (Burma)"}
 CAP = 6000
-ISRAEL_KILLS = (r"\bisraelis? (?:\w+ ){0,2}?(?:kills?|killed (?:\d+|\w+ (?:palest|journ|child|people))|strikes?|airstrikes?|bombings?|shelling|massacres?|missiles?|hit|drones?|raids?|attacks? (?:on|in) gaza|operation|fire)\b"
-                r"|\bidf (?:\w+ )?(?:kills?|killed|eliminates?|airstrikes?)\b|killed (?:by|in) (?:an )?israeli\b(?! (?:music|festival|town|kibbutz))")
-
-
-def israelis_died(t):
-    """The dead are Israelis or victims of 7 October: such a headline cannot belong to an event in which Israel killed Palestinians."""
-    return victim(t) == "Israelis" and not re.search(ISRAEL_KILLS, re.sub(r"\W+", " ", t.lower()))
 
 
 def prepare():
@@ -77,7 +70,7 @@ def events(country):
     if country == "Ukraine":
         e = e[e["deaths_civilians"] + e["deaths_unknown"] > 0].reset_index(drop=True)
     e["low"], e["high"] = np.maximum(e["low"], e["best"] / 2), np.minimum(e["high"].clip(lower=e["best"]), e["best"] * 2)
-    e["place"] = e["where_coordinates"].str.lower().str.replace(r"\b(?:town|city|village|state|raion|oblast|locality|refugee camp|direction|province|governorate|the|al-)\b|al-", " ", regex=True).str.strip()
+    e["place"] = place_name(e["where_coordinates"])
     return e
 
 
@@ -103,10 +96,14 @@ def result():
     m["conflict"] = m["country"].map({"Israel": "Palestine", "Sudan": "Sudan war", "DR Congo (Zaire)": "DR Congo", "Myanmar (Burma)": "Myanmar"}).fillna(m["country"])
     m["year"] = m["event_day"].dt.year
     rows = []
+    strict = m[m["party"] == "RSF"].copy()
+    strict.loc[[only_paramilitary(t, "RSF") for t in strict["text"]], "named"] = "type only"
+    m["reading"], strict["reading"] = "", "'paramilitary' counted as a type"
+    both = pd.concat([strict, m[m["party"] == "SAF"].assign(reading=strict["reading"].iloc[0])])
     for by in (["conflict"], ["conflict", "party"], ["conflict", "evidence"], ["conflict", "year"], ["conflict", "party", "family"]):
-        for k, x in m.groupby(by):
+        for k, x in [*m.groupby(by), *(both.groupby(by) if by[-1] in ("conflict", "party") else [])]:
             n, h = len(x), int((x["named"] == "named").sum())
-            rows.append({"by": "+".join(by), **dict(zip(by, k)), "headlines": n, "events": int(x["event"].nunique()), "named": round(h / n, 3), "ci": wilson(h, n),
+            rows.append({"by": "+".join(by), "reading": x["reading"].iloc[0], **dict(zip(by, k)), "headlines": n, "events": int(x["event"].nunique()), "named": round(h / n, 3), "ci": boot(x["named"] == "named", x["event"]),
                          "type_only": round((x["named"] == "type only").mean(), 3), "event_mean": round((x["named"] == "named").groupby(x["event"]).mean().mean(), 3)})
     (ROOT / "reports/paper_long.json").write_text(json.dumps(rows, indent=1, default=str), encoding="utf-8")
     m[["url", "dom", "family", "day", "text", "event", "event_day", "country", "place", "best", "violence", "conflict", "party", "evidence", "copies", "named"]].to_csv(ROOT / "reports/paper_long_headlines.csv", index=False, encoding="utf-8-sig")
@@ -114,5 +111,4 @@ def result():
 
 
 if __name__ == "__main__":
-    assert israelis_died("two israeli embassy staff killed in washington dc shooting") and not israelis_died("israeli missile strike kills three people in occupied west bank")
     {"prepare": prepare, "match": lambda: run(sys.argv[2]), "result": result}[sys.argv[1]]()

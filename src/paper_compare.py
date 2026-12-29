@@ -15,7 +15,7 @@ import numpy as np
 import pandas as pd
 
 from src.config import PROCESSED, ROOT
-from src.paper_code import ACTOR, SPEAK, VICTIM, is_death, low, names, wilson
+from src.paper_code import SPEAK, VICTIM, boot, is_death, low, names, only_paramilitary
 from src.paper_sources import AGENCY
 
 P = PROCESSED / "paper"
@@ -26,7 +26,9 @@ GROUP = {"IS": IS + r"|\badf\b|allied democratic|\biswap\b|boko haram", "JAS": r
          "Fulani": r"fulani|herders|herdsmen", "FLA": r"tuareg|\bfla\b", "VDP": r"wazalendo|\bvdp\b|pro-govt|pro-government", "Zaire self-defense group": r"\bzaire\b"}
 STATE = {"DR Congo (Zaire)": r"congo\w*|drc|uganda\w*", "Nigeria": r"nigerian?|multinational force|lake chad force", "Burkina Faso": r"burkina|france|french", "Mali": r"mali(?:an)?|france|french|wagner|russian",
          "Niger": r"niger", "Somalia": r"somali\w*|u\.?s\.?|american", "Myanmar (Burma)": r"myanmar|burm\w+|junta|tatmadaw"}
-FORCE = r"\b(?:junta|army|military|armed forces|security forces|police|troops|soldiers?|forces|air ?strikes?|drone strikes?|strikes?|air raids?)\b"
+# As for the army in Sudan: the state's forces name the state; a weapon alone ("airstrike kills five") does not, unless a country goes with it
+FORCE = r"\b(?:junta|army|military|armed forces|security forces|police|troops|soldiers?|forces)\b"
+STRIKE = r"(?:'?s| s)?(?: \w+)? (?:air ?strikes?|drone strikes?|strikes?|air raids?|bomb\w*|drones?)\b"
 TYPE = r"(?<!anti-)\b(?:rebels?|militants?|jihadi\w*|islamists?|insurgents?|extremists?|militia\w*|terrorists?|separatists?|bandits?|paramilitar\w*|fighters)\b"
 UNKNOWN = "XXX"
 
@@ -53,9 +55,9 @@ def level(t, k, country):
     else:
         state, t0 = k.startswith("Government"), low(t)
         if state:
-            c = STATE[country]
+            c = STATE.get(k.removeprefix("Government of "), re.escape(k.removeprefix("Government of ").lower()))
             t0 = re.sub(r"\b(?:soldiers?|troops|police(?:men|man| officers?)?)(?: \w+){0,2}? (?:killed|dead|die[sd]?|killed by)\b", " ", t0)
-            pat = rf"(?:{FORCE})"
+            pat = rf"(?:{FORCE}|\b(?:{c}){STRIKE})"
             said = rf"\b(?:{c})\b(?: army| military| government| govt)?,? (?:says?|claims?|said)(?: to have| it| army)?(?: has)? kill"
             hit = re.search(said, t0) or re.search(pat, re.sub(r"\b(?:army|military|forces|police|troops)(?:" + SPEAK + ")", " ", t0))
         else:
@@ -96,7 +98,7 @@ def table(x, label, reps=10000, hit=("named",)):
             z, d0 = np.concatenate([s, v]), s.mean() - v.mean()
             null = np.array([(lambda q: q[:len(s)].mean() - q[len(s):].mean())(rng.permutation(z)) for _ in range(reps)])
             p = round((1 + (abs(null) >= abs(d0) - 1e-12).sum()) / (1 + reps), 4)
-        rows.append({"sample": label, "conflict": a, "headlines": len(d), "events": len(v), "named": round(k / len(d), 3), "ci": wilson(k, len(d)),
+        rows.append({"sample": label, "conflict": a, "headlines": len(d), "events": len(v), "named": round(k / len(d), 3), "ci": boot(d["level"] == "named", d["id"]),
                      "type_only": round((d["level"] == "type only").mean(), 3), "none": round((d["level"] == "none").mean(), 3), "event_mean": round(v.mean(), 3), "p_vs_sudan": p})
     return rows
 
@@ -108,6 +110,9 @@ if __name__ == "__main__":
     assert level("Gunmen kill 24 in central Nigeria", "Fulani", "Nigeria") == "none" and level("Suicide blast kills 20 anti-jihadist fighters in Nigeria", "JAS", "Nigeria") == "none"
     assert level("Niger says army killed 40 jihadists", "Government of Niger", "Niger") == "named" and level("Eight soldiers killed in jihadist-torn Burkina", "Government of Burkina Faso", "Burkina Faso") == "none"
     assert level("More than 50 killed in rebel attacks in DR Congo", "IS", C) == "type only" and level("Somali, US forces kill Islamist with $10 million bounty", "Government of Somalia", "Somalia") == "named"
+    for c in ("Nigeria", "Mali", "Burkina Faso"):  # a weapon alone names nobody, as in Sudan and Palestine
+        assert level("Airstrike kills five civilians", f"Government of {c}", c) == "none"
+    assert level("Nigerian air strike kills 5", "Government of Nigeria", "Nigeria") == "named" and level("Army kills 5 villagers", "Government of Mali", "Mali") == "named"
     assert level("RSF attack kills 5", "SFA", "Sudan") == "named" and level("Drone strike kills 36 in Sudan", "RSF", "Sudan") == "none"
     x = load()
     civ = x[x["one_sided"]]
@@ -115,7 +120,7 @@ if __name__ == "__main__":
             + table(civ[civ["date_start"] >= "2023-04-15"], "civilians killed, since 15 Apr 2023"))
     # "paramilitary" may be read as a type, like "rebels", and not as a name for the RSF
     strict = civ.copy()
-    only = (strict["area"] == "Sudan war") & (strict["level"] == "named") & strict["killer"].isin(["RSF", "SFA"]) & ~strict["headline"].str.contains(r"\brsf|rapid support|hemedti|janjaweed", case=False)
+    only = np.array([only_paramilitary(h, k) for h, k in zip(strict["headline"], strict["killer"])])
     strict.loc[only, "level"] = "type only"
     rows += table(strict, "one-sided, 'paramilitary' counted as a type")
     rows += table(strict, "one-sided, event mean and p for named OR type", hit=("named", "type only"))

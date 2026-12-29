@@ -9,6 +9,7 @@ Sudan's RSF appears as "SFA" (Sudan Founding Alliance) in recent UCDP releases.
 """
 import re
 
+import numpy as np
 import pandas as pd
 
 RUS, UKR, ISR = "Government of Russia (Soviet Union)", "Government of Ukraine", "Government of Israel"
@@ -33,9 +34,26 @@ ACTOR = {
     "PAL": r"\b(?:hamas|palestinian (?:gunm[ae]n|militants?|attackers?|assailants?)|islamic jihad|al-qassam)\b|hamas|حماس|القسام",
 }
 # "Israel says", "army denies": the party speaks or answers, which does not name it as the killer
-SPEAK = (r"['\"]?\s+(?:(?:says?|said)(?! (?:it |they(?:'ve)? |its \w+ )?(?:has |have |had )?kill)|claims?|accuses?|denies|denied|confirms?|reports?|vows?|condemns?|urges?|calls|demands?|rejects?|announces?|mourns?)\b")
+SPEAK = (r"['\"]?\s+(?:(?:says?|said|claims?|confirms?|announces?)(?! (?:it |they(?:'ve)? |its \w+ |to )?(?:has |have |had )?kill)|accuses?|denies|denied|reports?|vows?|condemns?|urges?|calls|demands?|rejects?|mourns?)\b")
 # "RSF media official killed in airstrike": the party is the victim
 VICTIM = r"\s+(?:[\w-]+ ){0,2}?(?:officials?|fighters?|soldiers?|commanders?|leaders?|members?|spokes\w+|operatives?|militants?) (?:\w+ )?(?:killed|dead|dies|died|shot dead)\b"
+# A country that appears only as the place, the target, the name of the war or the nationality of the dead is not named as the killer
+_ACT = (r"(?:'s| s\b|(?: (?!hamas|palest)\w+){0,2} (?:air|(?:direct )?hit|(?:air)?strikes?|attacks?|raids?|bomb\w*|shell\w*|missiles?|rockets?|drones?|fire|gunfire|war|assault|offensive|operation|forces?|army|military|troops|soldiers?|police|tanks?|"
+        r"settlers?|genocid\w*|massacres?|siege|kill\w*|invasion|incursion|aggression|onslaught|snipers?|jets?|warplanes?|occupation)\b)")
+_C, _X = r"(?:israel|russia)", r"(?:hamas|gaza|palestin\w*|ukrain\w*)"
+_WAR = r"(?:war|conflict|crisis|ceasefire|truce|live|latest|news|updates?)\b"
+CONTEXT = "|".join([
+    rf"\b(?:israeli?|russian?|russo)[- –]+(?:and )?{_X}[- ]+(?:\w+ )?{_WAR}", rf"\b{_X}[- –]+(?:and )?(?:israeli?|russian?)[- ]+{_WAR}", r"\bisrael news\b",
+    rf"\b(?:war|conflict|fighting) (?:between|with) {_C}\b",
+    rf"\b(?:attacks?|assaults?|(?:air)?strikes?|raids?|rockets?|missiles?|fire[sd]?|barrage|ambush|war|massacre) (?:on|at|into|against|targeting) (?:the |an? |southern |northern |central |western )?{_C}(?:n|ns|i|is)?\b",
+    rf"\b(?:in|inside|into|near|across|around|within|outside|to|southern|northern|central) {_C}\b(?!{_ACT})",
+    r"\b(?:israeli|russian)(?: \w+)? (?:border|frontier)\b(?! (?:police|guards?|forces?|officers?))", r"\bisraeli (?:bus|embassy|town|city|village|kibbutz\w*|music festival|hostages?|captives?|civilians?)\b",
+    r"\bisraelis\b(?: \w+){0,2}? (?:killed|dead|die[sd]?|shot|murdered|wounded)\b",
+    rf"\b(?:kill(?:s|ed|ing)?|murder(?:s|ed)?|shot|shoots?|wound(?:s|ed)?) (?:(?!(?:by|in|as|after|from|when|during)\b)\w+ ){{0,3}}?israelis?\b(?!{_ACT})",
+    r"\bisrail'?(?:e|de|deki)\b", r"\b(?:israil|rusya)[- –]+(?:hamas|filistin|ukrayna) (?:savaş|çatışma)\w*", r"(?:على|في|داخل) (?:إسرائيل|اسرائيل)(?!ي)"])
+# "Israeli military says", "Israel's defence minister": the office of the speaker; "recovers": Israel brings back the dead
+ROLE = r"(?:(?:'?s| s)? (?:army|military|defen[cs]e|forces?|ministry|minister|pm|police|officials?|government|media|prime|foreign|authorities|ambassador|envoy|spokes\w+)){0,3}"
+RECOVER = r"\s+(?:recovers?|recovered|retrieves?|retrieved|identif(?:y|ies|ied)|receives?|received)\b"
 WEAPON = (r"\b(?:air ?strikes?|strikes?|drones?|shelling|shells?|bomb(?:s|ing|ings|ed|ardment)?|missiles?|rockets?|attack(?:s|ed)?|raids?|gunfire|shooting|fire)\b"
           r"|saldırı|bombard|hava harekat|füze|\biha\b|dron|kurşun|قصف|غارة|غارات|مسير|هجوم|صاروخ|نيران|رصاص")
 DRONE = r"\bdrones?\b|\buavs?\b|\bshaheds?\b|\biha\b|\bdron|insansız|مسير|مسيّر|درون"
@@ -57,7 +75,13 @@ def names(t, party):
     """True if the headline names this party, other than only as a speaker."""
     t = low(t)
     pat = f"(?:{ACTOR[party]})"
-    return bool(re.search(pat, re.sub(pat + "(?:" + SPEAK + "|" + VICTIM + ")", " ", t)))
+    t = re.sub(pat + ROLE + "(?:" + SPEAK + "|" + RECOVER + ")", " ", t)
+    return bool(re.search(pat, re.sub(CONTEXT, " ", re.sub(pat + VICTIM, " ", t))))
+
+
+def only_paramilitary(t, party):
+    """The RSF is named only as "paramilitaries", which many readers will take as a type and not as a name."""
+    return party in ("RSF", "SFA") and names(t, "RSF") and not names(re.sub(r"\bparamilitar\w*", " ", low(t)), "RSF")
 
 
 def frame(t, party):
@@ -115,15 +139,26 @@ def wilson(k, n, z=1.96):
     p = k / n
     d = 1 + z * z / n
     c, h = (p + z * z / (2 * n)) / d, z * (p * (1 - p) / n + z * z / (4 * n * n)) ** 0.5 / d
-    return round(c - h, 3), round(c + h, 3)
+    return round(max(c - h, 0.0), 3), round(min(c + h, 1.0), 3)
+
+
+def boot(y, event, reps=4000):
+    """95% interval of a share by resampling whole events, because the headlines of one event are not independent.
+    All or none named: resampling cannot vary, so the Wilson interval for the number of events."""
+    y = pd.Series(np.asarray(y, dtype=float)).groupby(np.asarray(event)).agg(["sum", "size"]).values
+    k, n = y.sum(axis=0)
+    if k in (0, n):
+        return wilson(len(y) if k else 0, len(y))
+    w = np.random.default_rng(0).multinomial(len(y), np.full(len(y), 1 / len(y)), reps) @ y
+    return tuple(round(float(q), 3) for q in np.quantile(w[:, 0] / w[:, 1], [0.025, 0.975]))
 
 
 def share(df, by):
-    """Share of headlines that name the perpetrator, per group, with a 95% Wilson interval."""
+    """Share of headlines that name the perpetrator, per group, with a 95% interval that resamples events."""
     rows = []
     for k, x in df.groupby(by):
         n, a = len(x), int((x["frame"] == "actor").sum())
-        rows.append({**dict(zip(by, k if isinstance(k, tuple) else (k,))), "n": n, "named": round(a / n, 3), "ci": wilson(a, n),
+        rows.append({**dict(zip(by, k if isinstance(k, tuple) else (k,))), "n": n, "named": round(a / n, 3), "ci": boot(x["frame"] == "actor", x["event" if "event" in x else "id"]),
                      "killed_no_actor": round((x["frame"] == "no_actor").mean(), 3), "agentless": round((x["frame"] == "agentless").mean(), 3)})
     return pd.DataFrame(rows)
 
@@ -147,6 +182,16 @@ if __name__ == "__main__":  # self-check
     assert frame("Sudanese drone attack killed over 150 people in Abyei market", "SAF") == "actor"
     assert frame("Israel says it killed two Hamas members in Gaza", "ISR") == "actor"
     assert frame("Sudan's army says they've killed RSF Darfur commander", "SAF") == "actor"
+    for t in ("Hamas attack on Israel kills 5", "Israel-Hamas war: 5 killed", "Five killed near the Israeli border", "israel recovers bodies of two hostages", "Three Israelis killed in West Bank",
+              "Israeli military says 4 killed in Gaza", "news israel news three dead in gaza", "Gunmen kill two Israelis"):
+        assert frame(t, "ISR") != "actor", t
+    for t in ("Israeli military says it killed 4 in Gaza", "israel s attack on gaza kills 9", "five killed in israel s strike on gaza", "Israel-Hamas war: Israeli strike kills 5", "Israeli border police kill teen in Jenin",
+              "3 palestinians killed israeli army raid", "Nine killed in Israel West Bank raid", "israeli army claims it killed five palestinians", "two staff killed israeli direct hit gaza", "5 killed in israel s ongoing ceasefire violations", "israel rescues 4 hostages in attacks that kill 200"):
+        assert frame(t, "ISR") == "actor", t
+    assert frame("Four dead in Kyiv, Russia-Ukraine war", "RUS") != "actor" and frame("Russian attack kills 4 in Kyiv", "RUS") == "actor"
+    assert only_paramilitary("Sudan paramilitaries kill 5", "RSF") and not only_paramilitary("Paramilitary RSF kills 5", "RSF") and not only_paramilitary("5 killed", "RSF")
+    lo, hi = boot([1, 1, 1, 0, 0, 1] * 20, sorted(list(range(12)) * 10)); assert lo < 0.667 < hi
+    assert boot([1] * 50, list(range(5)) * 10) == wilson(5, 5)
     assert weapon("Drone strike kills 36") == "drone"
     base = dict(country="Sudan", side_a="Government of Sudan", side_b="SFA", type_of_violence=1, deaths_a=0, deaths_b=0, deaths_civilians=5, deaths_unknown=0)
     assert perpetrator(base)[0] is None
