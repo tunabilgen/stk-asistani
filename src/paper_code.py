@@ -14,6 +14,9 @@ import pandas as pd
 RUS, UKR, ISR = "Government of Russia (Soviet Union)", "Government of Ukraine", "Government of Israel"
 PARTY = {RUS: "RUS", UKR: "UKR", ISR: "ISR", "RSF": "RSF", "SFA": "RSF", "Government of Sudan": "SAF",
          "Hamas": "PAL", "PIJ": "PAL"}
+# Civilians or unidentified dead inside Israel (UCDP adm_1 is an Israeli district): the inference "only Israel can have killed them" fails there,
+# e.g. 494422 is 163 dead on 7 October 2023. All such events in GED 26.1 and the 2026 candidates; check again when the data are updated.
+IN_ISRAEL = {457526, 477057, 477087, 494211, 494422, 496802, 504042, 504491, 533878, 544444, 555844, 564098, 569422, 583851}
 
 # ---------- headline vocabulary ----------
 KILL = (r"\b(?:kill(?:s|ed|ing|ings)?|massacre[sd]?|slaughter(?:s|ed)?|murder(?:s|ed)?|shot dead|gunned down|execut(?:es|ed|ing)|slain)\b"
@@ -88,6 +91,8 @@ def perpetrator(r):
     if da and db:
         return None, "both sides killed"
     if a == ISR and b in ("Hamas", "PIJ") and not da and r["country"] == "Israel":
+        if dc and r.get("id") in IN_ISRAEL:
+            return None, "unclear"
         return "ISR", "coded" if db and not dc else "inferred"
     if a == RUS and b == UKR:
         if r["country"] != "Ukraine":
@@ -124,6 +129,8 @@ def share(df, by):
 
 
 if __name__ == "__main__":  # self-check
+    ev = dict(side_a=ISR, side_b="Hamas", type_of_violence=1, deaths_a=0, deaths_b=0, deaths_civilians=0, deaths_unknown=163, country="Israel")
+    assert perpetrator(ev | {"id": 494422})[0] is None and perpetrator(ev | {"id": 1}) == ("ISR", "inferred")
     assert frame("Israeli strike kills 4 in Gaza", "ISR") == "actor"
     assert frame("Israel says 4 killed in Gaza", "ISR") == "no_actor"
     assert frame("Drone strike kills 36 in Sudan", "RSF") == "no_actor"

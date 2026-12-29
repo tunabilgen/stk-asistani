@@ -76,7 +76,7 @@
    0.761,
    0.78
   ],
-  "with_inference": 0.991,
+  "with_inference": 0.99,
   "events_with_death_headline": 6569,
   "same_only_those": 0.894,
   "civilians_in_fighting": 7178,
@@ -139,7 +139,7 @@
    0.762,
    0.78
   ],
-  "with_inference": 0.992,
+  "with_inference": 0.991,
   "events_with_death_headline": 6521,
   "same_only_those": 0.895,
   "civilians_in_fighting": 7159,
@@ -202,7 +202,7 @@
    0.645,
    0.681
   ],
-  "with_inference": 0.997,
+  "with_inference": 0.996,
   "events_with_death_headline": 2094,
   "same_only_those": 0.853,
   "civilians_in_fighting": 2662,

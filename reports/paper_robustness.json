@@ -2,14 +2,14 @@
  "checks": [
   {
    "check": "all",
-   "palestine_n": 356,
-   "palestine_named": 0.89,
+   "palestine_n": 329,
+   "palestine_named": 0.894,
    "palestine_ci": [
-    0.854,
-    0.919
+    0.856,
+    0.923
    ],
-   "palestine_events": 183,
-   "palestine_event_mean": 0.884,
+   "palestine_events": 178,
+   "palestine_event_mean": 0.887,
    "sudan_n": 35,
    "sudan_named": 0.514,
    "sudan_ci": [
@@ -18,8 +18,8 @@
    ],
    "sudan_events": 28,
    "sudan_event_mean": 0.536,
-   "event_gap": 0.348,
-   "p": 5e-05
+   "event_gap": 0.351,
+   "p": 0.00015
   },
   {
    "check": "UCDP-coded perpetrator only",
@@ -44,14 +44,14 @@
   },
   {
    "check": "headline gives a number",
-   "palestine_n": 258,
+   "palestine_n": 236,
    "palestine_named": 0.907,
    "palestine_ci": [
-    0.865,
-    0.937
+    0.863,
+    0.938
    ],
-   "palestine_events": 136,
-   "palestine_event_mean": 0.909,
+   "palestine_events": 133,
+   "palestine_event_mean": 0.907,
    "sudan_n": 23,
    "sudan_named": 0.652,
    "sudan_ci": [
@@ -60,8 +60,8 @@
    ],
    "sudan_events": 20,
    "sudan_event_mean": 0.6,
-   "event_gap": 0.309,
-   "p": 0.0003
+   "event_gap": 0.307,
+   "p": 0.0004
   },
   {
    "check": "number + coded",
@@ -86,14 +86,14 @@
   },
   {
    "check": "since 7 Oct 2023",
-   "palestine_n": 198,
-   "palestine_named": 0.859,
+   "palestine_n": 173,
+   "palestine_named": 0.855,
    "palestine_ci": [
-    0.803,
+    0.795,
     0.9
    ],
-   "palestine_events": 112,
-   "palestine_event_mean": 0.866,
+   "palestine_events": 109,
+   "palestine_event_mean": 0.863,
    "sudan_n": 32,
    "sudan_named": 0.562,
    "sudan_ci": [
@@ -102,8 +102,8 @@
    ],
    "sudan_events": 25,
    "sudan_event_mean": 0.6,
-   "event_gap": 0.266,
-   "p": 0.0013
+   "event_gap": 0.263,
+   "p": 0.0015
   },
   {
    "check": "since 2024",
@@ -149,14 +149,14 @@
   },
   {
    "check": "AFP only",
-   "palestine_n": 179,
+   "palestine_n": 167,
    "palestine_named": 0.844,
    "palestine_ci": [
-    0.783,
-    0.89
+    0.782,
+    0.891
    ],
-   "palestine_events": 127,
-   "palestine_event_mean": 0.85,
+   "palestine_events": 122,
+   "palestine_event_mean": 0.853,
    "sudan_n": 26,
    "sudan_named": 0.615,
    "sudan_ci": [
@@ -165,18 +165,18 @@
    ],
    "sudan_events": 20,
    "sudan_event_mean": 0.65,
-   "event_gap": 0.2,
-   "p": 0.0238
+   "event_gap": 0.203,
+   "p": 0.02385
   },
   {
    "check": "Reuters only",
-   "palestine_n": 177,
-   "palestine_named": 0.938,
+   "palestine_n": 162,
+   "palestine_named": 0.944,
    "palestine_ci": [
-    0.892,
-    0.965
+    0.898,
+    0.971
    ],
-   "palestine_events": 116,
+   "palestine_events": 114,
    "palestine_event_mean": 0.933,
    "sudan_n": 9,
    "sudan_named": 0.222,
@@ -186,19 +186,19 @@
    ],
    "sudan_events": 9,
    "sudan_event_mean": 0.222,
-   "event_gap": 0.71,
+   "event_gap": 0.711,
    "p": 5e-05
   },
   {
    "check": "Israel against RSF",
-   "palestine_n": 356,
-   "palestine_named": 0.89,
+   "palestine_n": 329,
+   "palestine_named": 0.894,
    "palestine_ci": [
-    0.854,
-    0.919
+    0.856,
+    0.923
    ],
-   "palestine_events": 183,
-   "palestine_event_mean": 0.884,
+   "palestine_events": 178,
+   "palestine_event_mean": 0.887,
    "sudan_n": 31,
    "sudan_named": 0.548,
    "sudan_ci": [
@@ -207,22 +207,22 @@
    ],
    "sudan_events": 24,
    "sudan_event_mean": 0.583,
-   "event_gap": 0.3,
-   "p": 0.0003
+   "event_gap": 0.303,
+   "p": 0.0002
   }
  ],
  "by_year": [
   {
    "context": "Palestine",
    "year": "2022",
-   "size": 50,
+   "size": 49,
    "sum": 42
   },
   {
    "context": "Palestine",
    "year": "2023",
-   "size": 273,
-   "sum": 242
+   "size": 247,
+   "sum": 219
   },
   {
    "context": "Palestine",

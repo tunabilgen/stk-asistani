@@ -6,6 +6,7 @@ Usage: python -m src.paper_long prepare; python -m src.paper_long match <country
        python -m src.paper_long result -> reports/paper_long.json, reports/paper_long_headlines.csv
 """
 import json
+import re
 import sys
 import zipfile
 from urllib.parse import unquote, urlparse
@@ -18,10 +19,18 @@ from src.framing import slug
 from src.paper_code import is_death, perpetrator, wilson
 from src.paper_compare import killer, level
 from src.paper_match import DATE, family, match, off_target, reported
+from src.paper_words import victim
 
 P = PROCESSED / "paper"
 FIPS = {"SU": "Sudan", "GZ": "Israel", "WE": "Israel", "IS": "Israel", "UP": "Ukraine", "CG": "DR Congo (Zaire)", "BM": "Myanmar (Burma)"}
 CAP = 6000
+ISRAEL_KILLS = (r"\bisraelis? (?:\w+ ){0,2}?(?:kills?|killed (?:\d+|\w+ (?:palest|journ|child|people))|strikes?|airstrikes?|bombings?|shelling|massacres?|missiles?|hit|drones?|raids?|attacks? (?:on|in) gaza|operation|fire)\b"
+                r"|\bidf (?:\w+ )?(?:kills?|killed|eliminates?|airstrikes?)\b|killed (?:by|in) (?:an )?israeli\b(?! (?:music|festival|town|kibbutz))")
+
+
+def israelis_died(t):
+    """The dead are Israelis or victims of 7 October: such a headline cannot belong to an event in which Israel killed Palestinians."""
+    return victim(t) == "Israelis" and not re.search(ISRAEL_KILLS, re.sub(r"\W+", " ", t.lower()))
 
 
 def prepare():
@@ -85,6 +94,7 @@ def run(country):
 def result():
     m = pd.concat([pd.read_parquet(P / f"long_{c.split()[0]}.parquet") for c in dict.fromkeys(FIPS.values())], ignore_index=True)
     m = m[(m["level"] == "event") & m["party"].notna() & (m["party"] != "PAL")].copy()
+    m = m[~((m["party"] == "ISR") & m["text"].map(israelis_died))]
     m["key"] = m["text"].str.lower().str.replace(r"\W+|\d{5,}", " ", regex=True).str.strip()
     m["copies"] = m.groupby(["event", "key"])["dom"].transform("nunique")
     m = m.drop_duplicates(["event", "key"])  # one wire story on fifty sites counts once
@@ -104,4 +114,5 @@ def result():
 
 
 if __name__ == "__main__":
+    assert israelis_died("two israeli embassy staff killed in washington dc shooting") and not israelis_died("israeli missile strike kills three people in occupied west bank")
     {"prepare": prepare, "match": lambda: run(sys.argv[2]), "result": result}[sys.argv[1]]()

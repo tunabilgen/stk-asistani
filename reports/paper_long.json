@@ -28,15 +28,15 @@
  {
   "by": "conflict",
   "conflict": "Palestine",
-  "headlines": 1145,
-  "events": 739,
-  "named": 0.818,
+  "headlines": 1057,
+  "events": 703,
+  "named": 0.824,
   "ci": [
-   0.795,
-   0.84
+   0.8,
+   0.846
   ],
   "type_only": 0.0,
-  "event_mean": 0.81
+  "event_mean": 0.815
  },
  {
   "by": "conflict",
@@ -152,15 +152,15 @@
   "by": "conflict+party",
   "conflict": "Palestine",
   "party": "ISR",
-  "headlines": 1145,
-  "events": 739,
-  "named": 0.818,
+  "headlines": 1057,
+  "events": 703,
+  "named": 0.824,
   "ci": [
-   0.795,
-   0.84
+   0.8,
+   0.846
   ],
   "type_only": 0.0,
-  "event_mean": 0.81
+  "event_mean": 0.815
  },
  {
   "by": "conflict+party",
@@ -236,29 +236,29 @@
   "by": "conflict+evidence",
   "conflict": "Palestine",
   "evidence": "coded",
-  "headlines": 59,
-  "events": 45,
-  "named": 0.847,
+  "headlines": 55,
+  "events": 42,
+  "named": 0.873,
   "ci": [
-   0.735,
-   0.918
+   0.76,
+   0.937
   ],
   "type_only": 0.0,
-  "event_mean": 0.851
+  "event_mean": 0.887
  },
  {
   "by": "conflict+evidence",
   "conflict": "Palestine",
   "evidence": "inferred",
-  "headlines": 1086,
-  "events": 694,
-  "named": 0.817,
+  "headlines": 1002,
+  "events": 661,
+  "named": 0.821,
   "ci": [
-   0.793,
-   0.839
+   0.796,
+   0.844
   ],
   "type_only": 0.0,
-  "event_mean": 0.807
+  "event_mean": 0.811
  },
  {
   "by": "conflict+evidence",
@@ -390,43 +390,43 @@
   "by": "conflict+year",
   "conflict": "Palestine",
   "year": 2023,
-  "headlines": 238,
-  "events": 141,
-  "named": 0.773,
+  "headlines": 212,
+  "events": 128,
+  "named": 0.769,
   "ci": [
-   0.716,
-   0.822
+   0.708,
+   0.821
   ],
   "type_only": 0.0,
-  "event_mean": 0.748
+  "event_mean": 0.745
  },
  {
   "by": "conflict+year",
   "conflict": "Palestine",
   "year": 2024,
-  "headlines": 570,
-  "events": 357,
-  "named": 0.809,
+  "headlines": 523,
+  "events": 341,
+  "named": 0.818,
   "ci": [
-   0.774,
-   0.839
+   0.783,
+   0.849
   ],
   "type_only": 0.0,
-  "event_mean": 0.794
+  "event_mean": 0.802
  },
  {
   "by": "conflict+year",
   "conflict": "Palestine",
   "year": 2025,
-  "headlines": 290,
-  "events": 208,
-  "named": 0.852,
+  "headlines": 275,
+  "events": 201,
+  "named": 0.855,
   "ci": [
-   0.806,
-   0.888
+   0.808,
+   0.891
   ],
   "type_only": 0.0,
-  "event_mean": 0.853
+  "event_mean": 0.855
  },
  {
   "by": "conflict+year",
@@ -709,15 +709,15 @@
   "conflict": "Palestine",
   "party": "ISR",
   "family": "Arab",
-  "headlines": 148,
-  "events": 139,
-  "named": 0.824,
+  "headlines": 145,
+  "events": 137,
+  "named": 0.821,
   "ci": [
-   0.755,
-   0.877
+   0.75,
+   0.875
   ],
   "type_only": 0.0,
-  "event_mean": 0.818
+  "event_mean": 0.816
  },
  {
   "by": "conflict+party+family",
@@ -739,15 +739,15 @@
   "conflict": "Palestine",
   "party": "ISR",
   "family": "Israeli",
-  "headlines": 11,
-  "events": 11,
-  "named": 0.727,
+  "headlines": 9,
+  "events": 9,
+  "named": 0.667,
   "ci": [
-   0.434,
-   0.903
+   0.354,
+   0.879
   ],
   "type_only": 0.0,
-  "event_mean": 0.727
+  "event_mean": 0.667
  },
  {
   "by": "conflict+party+family",
@@ -769,30 +769,30 @@
   "conflict": "Palestine",
   "party": "ISR",
   "family": "Western",
-  "headlines": 188,
-  "events": 174,
-  "named": 0.723,
+  "headlines": 165,
+  "events": 154,
+  "named": 0.721,
   "ci": [
-   0.655,
-   0.782
+   0.648,
+   0.784
   ],
   "type_only": 0.0,
-  "event_mean": 0.726
+  "event_mean": 0.723
  },
  {
   "by": "conflict+party+family",
   "conflict": "Palestine",
   "party": "ISR",
   "family": "other",
-  "headlines": 722,
-  "events": 496,
-  "named": 0.831,
+  "headlines": 662,
+  "events": 465,
+  "named": 0.84,
   "ci": [
-   0.802,
-   0.857
+   0.81,
+   0.866
   ],
   "type_only": 0.0,
-  "event_mean": 0.827
+  "event_mean": 0.837
  },
  {
   "by": "conflict+party+family",

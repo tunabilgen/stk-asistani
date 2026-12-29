@@ -119,7 +119,6 @@
 453873,2022-11-03 00:00:00.000,Israel,Government of Israel,PIJ,2,ISR,inferred,Palestine,Reuters,"Israeli forces kill four Palestinians in West Bank, Jerusalem clashes, medics say",actor
 457519,2022-11-21 00:00:00.000,Israel,Government of Israel,PIJ,1,ISR,inferred,Palestine,AFP,Palestinian man killed in Israeli army West Bank raid,actor
 457519,2022-11-21 00:00:00.000,Israel,Government of Israel,PIJ,1,ISR,inferred,Palestine,Reuters,Israeli troops kill Palestinian high-schooler in West Bank clash,actor
-457526,2022-11-23 00:00:00.000,Israel,Government of Israel,Hamas,2,ISR,inferred,Palestine,AFP,Teen killed in twin Jerusalem bus stop bombings,no_actor
 457535,2022-11-29 00:00:00.000,Israel,Government of Israel,PIJ,2,ISR,coded,Palestine,AFP,"Two Palestinians killed, including militant, in Israel raid",actor
 457585,2022-12-08 00:00:00.000,Israel,Government of Israel,PIJ,3,ISR,inferred,Palestine,AFP,Israel troops kill 4 Palestinians in West Bank unrest,actor
 457585,2022-12-08 00:00:00.000,Israel,Government of Israel,PIJ,3,ISR,inferred,Palestine,Reuters,Israeli forces kill 4 Palestinians in West Bank clashes,actor
@@ -174,7 +173,6 @@
 477051,2023-05-11 00:00:00.000,Israel,Government of Israel,PIJ,3,ISR,coded,Palestine,AFP,Islamic Jihad says military leader killed in fresh Israeli strike in Gaza,actor
 477051,2023-05-11 00:00:00.000,Israel,Government of Israel,PIJ,3,ISR,coded,Palestine,Reuters,"ISRAELI AIR STRIKE KILLS HEAD OF ISLAMIC JIHAD ROCKET-LAUNCHING UNIT, MILITARY AND MILITANT GROUP SAY",actor
 477055,2023-05-11 00:00:00.000,Israel,Government of Israel,PIJ,1,ISR,coded,Palestine,Reuters,Israeli air strike in Gaza kills a commander of Islamic Jihad armed wing,actor
-477057,2023-05-11 00:00:00.000,Israel,Government of Israel,PIJ,1,ISR,inferred,Palestine,AFP,Rocket fired from Gaza kills one in central Israel: police,actor
 477070,2023-05-12 00:00:00.000,Israel,Government of Israel,PIJ,2,ISR,coded,Palestine,Reuters,UPDATE 2-Top Islamic Jihad leader killed in latest Israeli strike in Gaza -official,actor
 477070,2023-05-12 00:00:00.000,Israel,Government of Israel,PIJ,2,ISR,coded,Palestine,AFP,Islamic Jihad says commander killed in Israeli strike on central Gaza,actor
 477091,2023-05-09 00:00:00.000,Israel,Government of Israel,PIJ,2,ISR,inferred,Palestine,AFP,Gaza ceasefire takes effect after five days of deadly fighting,agentless
@@ -246,33 +244,10 @@
 491771,2023-09-29 00:00:00.000,Israel,Government of Israel,Hamas,1,ISR,coded,Palestine,AFP,Hamas militant killed by Israeli troops in West Bank,actor
 494192,2023-10-05 00:00:00.000,Israel,Government of Israel,Hamas,2,ISR,coded,Palestine,AFP,Israeli forces kill 2 Palestinians in West Bank: ministry,actor
 494192,2023-10-05 00:00:00.000,Israel,Government of Israel,Hamas,2,ISR,coded,Palestine,AFP,Israeli forces kill 2 Palestinian militants in West Bank,actor
-494211,2023-10-07 00:00:00.000,Israel,Government of Israel,Hamas,1,ISR,inferred,Palestine,AFP,One woman killed in Israel from Gaza rocket fire: medics,actor
-494211,2023-10-07 00:00:00.000,Israel,Government of Israel,Hamas,1,ISR,inferred,Palestine,AFP,"Rocket barrages from Gaza hit Israel, killing at least one",actor
 494328,2023-10-07 00:00:00.000,Israel,Government of Israel,Hamas,8,ISR,inferred,Palestine,AFP,At least 9 killed in Gaza as conflict flares with Israel: AFP,actor
 494338,2023-10-07 00:00:00.000,Israel,Government of Israel,Hamas,24,ISR,coded,Palestine,Reuters,ISRAELI MILITARY SAYS NAVY FORCES HAVE KILLED DOZENS OF PALESTINIAN MILITANTS TRYING TO INFILTRATE ISRAEL BY SEA,actor
 494340,2023-10-07 00:00:00.000,Israel,Government of Israel,Hamas,1,ISR,inferred,Palestine,Reuters,"NURSE, AMBULANCE DRIVER KILLED IN ISRAELI STRIKES ON TWO HOSPITALS IN GAZA - MEDICAL AID GROUP MSF",actor
 494340,2023-10-07 00:00:00.000,Israel,Government of Israel,Hamas,1,ISR,inferred,Palestine,Reuters,"Nurse, ambulance driver killed in Israeli strikes in Gaza -Medecins Sans Frontieres",actor
-494422,2023-10-07 00:00:00.000,Israel,Government of Israel,Hamas,163,ISR,inferred,Palestine,Reuters,Israel vows 'mighty vengeance' after surprise attack by Hamas kills hundreds,no_actor
-494422,2023-10-07 00:00:00.000,Israel,Government of Israel,Hamas,163,ISR,inferred,Palestine,Reuters,UPDATE 17-Israel vows 'mighty vengeance' after surprise attack by Hamas kills hundreds,no_actor
-494422,2023-10-07 00:00:00.000,Israel,Government of Israel,Hamas,163,ISR,inferred,Palestine,AFP,"Almost 1,000 killed in Israel war with Hamas",actor
-494422,2023-10-07 00:00:00.000,Israel,Government of Israel,Hamas,163,ISR,inferred,Palestine,Reuters,"ISRAELI DEATH TOLL FROM HAMAS ATTACK OVER 400, MORE THAN 2,000 WOUNDED -ISRAELI TV STATIONS",actor
-494422,2023-10-07 00:00:00.000,Israel,Government of Israel,Hamas,163,ISR,inferred,Palestine,Reuters,ISRAELI TV REPORTS PUT ISRAELI DEATH TOLL FROM HAMAS ATTACK AT 500-600,actor
-494422,2023-10-07 00:00:00.000,Israel,Government of Israel,Hamas,163,ISR,inferred,Palestine,AFP,"Israel says over 600 dead, more than 100 'prisoners' in war with Hamas",agentless
-494422,2023-10-07 00:00:00.000,Israel,Government of Israel,Hamas,163,ISR,inferred,Palestine,Reuters,"AT LEAST 700 ISRAELIS KILLED IN HAMAS ATTACK, ISRAEL'S N12 NEWS REPORTS",actor
-494422,2023-10-07 00:00:00.000,Israel,Government of Israel,Hamas,163,ISR,inferred,Palestine,AFP,12 Thais killed in Israel-Gaza violence: government,actor
-494422,2023-10-07 00:00:00.000,Israel,Government of Israel,Hamas,163,ISR,inferred,Palestine,Reuters,"GUTERRES: OVER 800 ISRAELIS DEAD AND MORE THAN 2,500 INJURED",actor
-494422,2023-10-07 00:00:00.000,Israel,Government of Israel,Hamas,163,ISR,inferred,Palestine,Reuters,AT LEAST 900 PEOPLE DEAD IN HAMAS ATTACK ON ISRAEL -ISRAELI TV CHANNELS REPORT,actor
-494422,2023-10-07 00:00:00.000,Israel,Government of Israel,Hamas,163,ISR,inferred,Palestine,AFP,Death toll rises to 800 in Israel war with Hamas: govt,actor
-494422,2023-10-07 00:00:00.000,Israel,Government of Israel,Hamas,163,ISR,inferred,Palestine,Reuters,ISRAEL KAN TV: DEATH TOLL FROM HAMAS ATTACK THAT BEGAN ON SATURDAY RISES TO 800,actor
-494422,2023-10-07 00:00:00.000,Israel,Government of Israel,Hamas,163,ISR,inferred,Palestine,Reuters,"U.S. says nine Americans killed in Israel, others still missing",actor
-494422,2023-10-07 00:00:00.000,Israel,Government of Israel,Hamas,163,ISR,inferred,Palestine,Reuters,ISRAELI EMBASSY IN U.S.: ISRAELI DEATH TOLL FROM HAMAS ATTACK ON SATURDAY RISES TO MORE THAN 1000,actor
-494422,2023-10-07 00:00:00.000,Israel,Government of Israel,Hamas,163,ISR,inferred,Palestine,Reuters,"DEATH TOLL FROM HAMAS ATTACK IN ISRAEL RISES TO 1,200 -ISRAEL'S PUBLIC BROADCASTER KAN",actor
-494422,2023-10-07 00:00:00.000,Israel,Government of Israel,Hamas,163,ISR,inferred,Palestine,Reuters,"ISRAELI DEATH TOLL RISES TO AT LEAST 1,300 SINCE HAMAS ATTACK ON SATURDAY -ISRAEL'S PUBLIC BROADCASTER KAN",actor
-494422,2023-10-07 00:00:00.000,Israel,Government of Israel,Hamas,163,ISR,inferred,Palestine,Reuters,"At least 1,300 Israelis killed since Hamas attack on Saturday - Kan broadcaster",actor
-494422,2023-10-07 00:00:00.000,Israel,Government of Israel,Hamas,163,ISR,inferred,Palestine,Reuters,"ISRAELI MILITARY SPOKESMAN CONFIRMS DEATH TOLL AT 1,200 WITH MORE THAN 2,700 WOUNDED",actor
-494422,2023-10-07 00:00:00.000,Israel,Government of Israel,Hamas,163,ISR,inferred,Palestine,AFP,"Israeli death toll rises above 1,000 in war with Hamas: army",actor
-494422,2023-10-07 00:00:00.000,Israel,Government of Israel,Hamas,163,ISR,inferred,Palestine,AFP,"Israel death toll in war with Hamas rises to over 1,300: army",actor
-494422,2023-10-07 00:00:00.000,Israel,Government of Israel,Hamas,163,ISR,inferred,Palestine,AFP,Israel social security data reveals true picture of Oct 7 deaths,actor
 494650,2023-10-07 00:00:00.000,Israel,Hamas,Civilians,366,PAL,coded,other,AFP,British man killed in Hamas attack in Israel: family,actor
 494650,2023-10-07 00:00:00.000,Israel,Hamas,Civilians,366,PAL,coded,other,Reuters,"London-born man killed in Israel, another UK citizen missing",no_actor
 494650,2023-10-07 00:00:00.000,Israel,Hamas,Civilians,366,PAL,coded,other,AFP,250 dead at site of music festival attacked by Hamas: Israeli NGO,actor
@@ -419,8 +394,6 @@
 503623,2023-12-01 00:00:00.000,Israel,Government of Israel,PIJ,13,ISR,inferred,Palestine,AFP,Deadly fighting resumes in Gaza as truce expires,agentless
 503706,2023-12-01 00:00:00.000,Israel,Government of Israel,Hamas,10,ISR,inferred,Palestine,AFP,Hamas-run Gaza health ministry: 29 killed after truce ends,no_actor
 503818,2023-12-03 00:00:00.000,Israel,Government of Israel,Hamas,26,ISR,inferred,Palestine,Reuters,Seven killed in Israeli raid on house in southern Gaza - Hamas-led interior ministry,actor
-504042,2023-11-30 00:00:00.000,Israel,Government of Israel,Hamas,1,ISR,inferred,Palestine,Reuters,Police say soldier fatally shot Israeli mistaken for Palestinian attacker,actor
-504042,2023-11-30 00:00:00.000,Israel,Government of Israel,Hamas,1,ISR,inferred,Palestine,AFP,'Why did they shoot?': Israeli soldiers kill man who stopped attack,actor
 504043,2023-11-30 00:00:00.000,Israel,Hamas,Civilians,3,PAL,coded,other,Reuters,Police say soldier fatally shot Israeli mistaken for Palestinian attacker,actor
 504128,2023-12-04 00:00:00.000,Israel,Government of Israel,Hamas,152,ISR,inferred,Palestine,Reuters,WAFA news agency: 50 Palestinians killed in Israeli strike on two north Gaza schools,actor
 504128,2023-12-04 00:00:00.000,Israel,Government of Israel,Hamas,152,ISR,inferred,Palestine,Reuters,AT LEAST 50 PALESTINIANS KILLED IN AN ISRAELI AIR STRIKE THAT HIT TWO SCHOOLS SHELTERING THE DISPLACED IN GAZA'S NEIGHBORHOOD OF DARAJ- WAFA,actor

@@ -2,14 +2,14 @@
  "by_context": [
   {
    "context": "Palestine",
-   "n": 356,
-   "named": 0.89,
+   "n": 329,
+   "named": 0.894,
    "ci": [
-    0.854,
-    0.919
+    0.856,
+    0.923
    ],
-   "killed_no_actor": 0.059,
-   "agentless": 0.051
+   "killed_no_actor": 0.055,
+   "agentless": 0.052
   },
   {
    "context": "Sudan before the war (protests)",
@@ -38,14 +38,14 @@
   {
    "context": "Palestine",
    "party": "ISR",
-   "n": 356,
-   "named": 0.89,
+   "n": 329,
+   "named": 0.894,
    "ci": [
-    0.854,
-    0.919
+    0.856,
+    0.923
    ],
-   "killed_no_actor": 0.059,
-   "agentless": 0.051
+   "killed_no_actor": 0.055,
+   "agentless": 0.052
   },
   {
    "context": "Sudan before the war (protests)",
@@ -87,64 +87,64 @@
  "drivers": [
   {
    "variable": "Sudan war",
-   "odds_ratio": 4.63,
+   "odds_ratio": 4.76,
    "ci": [
-    1.55,
-    13.84
+    1.5,
+    15.1
    ],
-   "p": 0.006
+   "p": 0.008
   },
   {
    "variable": "Sudan protests",
-   "odds_ratio": 111.61,
+   "odds_ratio": 114.42,
    "ci": [
-    43.73,
-    284.83
+    44.51,
+    294.16
    ],
    "p": 0.0
   },
   {
    "variable": "deaths (per doubling)",
-   "odds_ratio": 1.12,
+   "odds_ratio": 1.11,
    "ci": [
-    0.98,
-    1.28
+    0.93,
+    1.32
    ],
-   "p": 0.1005
+   "p": 0.2414
   },
   {
    "variable": "AFP (vs Reuters)",
-   "odds_ratio": 2.38,
+   "odds_ratio": 2.52,
    "ci": [
-    1.25,
-    4.52
+    1.27,
+    5.0
    ],
-   "p": 0.0083
+   "p": 0.0085
   },
   {
    "variable": "attack: air/missile/drone",
-   "odds_ratio": 0.85,
+   "odds_ratio": 0.96,
    "ci": [
-    0.31,
-    2.37
+    0.33,
+    2.73
    ],
-   "p": 0.7623
+   "p": 0.932
   },
   {
    "variable": "attack: ground",
-   "odds_ratio": 0.62,
+   "odds_ratio": 0.64,
    "ci": [
-    0.32,
-    1.21
+    0.31,
+    1.31
    ],
-   "p": 0.1647
+   "p": 0.2249
   }
  ],
  "drivers_n": [
   {
-   "n": 459,
-   "events": 241,
-   "omitted_share": 0.257
+   "n": 432,
+   "events": 236,
+   "omitted_share": 0.264
   }
  ],
  "events_by_evidence": {
@@ -152,9 +152,9 @@
    "both sides killed": 16,
    "civilians in two-sided fighting": 87,
    "coded": 763,
-   "inferred": 7193,
+   "inferred": 7181,
    "other actor": 14,
-   "unclear": 96,
+   "unclear": 108,
    "unknown to UCDP": 0
   },
   "Sudan": {
@@ -179,14 +179,14 @@
  "agency_by_party": [
   {
    "party": "ISR",
-   "n": 356,
-   "named": 0.89,
+   "n": 329,
+   "named": 0.894,
    "ci": [
-    0.854,
-    0.919
+    0.856,
+    0.923
    ],
-   "killed_no_actor": 0.059,
-   "agentless": 0.051
+   "killed_no_actor": 0.055,
+   "agentless": 0.052
   },
   {
    "party": "PAL",
@@ -294,13 +294,13 @@
   {
    "agency": "AFP",
    "party": "ISR",
-   "n": 179,
+   "n": 167,
    "named": 0.844,
    "ci": [
-    0.783,
-    0.89
+    0.782,
+    0.891
    ],
-   "killed_no_actor": 0.073,
+   "killed_no_actor": 0.072,
    "agentless": 0.084
   },
   {
@@ -354,14 +354,14 @@
   {
    "agency": "Reuters",
    "party": "ISR",
-   "n": 177,
-   "named": 0.938,
+   "n": 162,
+   "named": 0.944,
    "ci": [
-    0.892,
-    0.965
+    0.898,
+    0.971
    ],
-   "killed_no_actor": 0.045,
-   "agentless": 0.017
+   "killed_no_actor": 0.037,
+   "agentless": 0.019
   },
   {
    "agency": "Reuters",
